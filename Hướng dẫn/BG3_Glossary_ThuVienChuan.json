@@ -35,11 +35,11 @@
     "hostileVi": "Ả Githyanki Lae'zel",
     "indifferentVi": "Lae'zel",
     "category": "Nhân vật",
-    "description": "Nữ chiến binh Githyanki đến từ Crèche K'liir, kỷ luật sắt đá, kiêu hãnh, thẳng thừng. Hay đệm tiếng tặc lưỡi \"Ch'k!\", chửi thề \"T'sk'va!\" và gọi người ngoài là \"istik\" (kẻ ngoại tộc). Xưng \"ta\" - gọi \"ngươi / kẻ ngoại tộc (istik)\" (với Nữ hoàng Vlaakith, Voss, Orpheus: xưng \"tôi / thuộc hạ\" - gọi \"Nữ hoàng Bất tử / Ngài / Điện hạ\").",
+    "description": "Nữ chiến binh Githyanki đến từ Crèche K'liir, kỷ luật sắt đá, kiêu hãnh, thẳng thừng. Hay đệm tiếng tặc lưỡi \"Ch'k!\", chửi thề \"T'sk'va!\" và gọi người ngoài là \"istik\" (kẻ ngoại tộc). Xưng \"ta\" - gọi \"ngươi / kẻ ngoại tộc (istik)\" (với Nữ hoàng Vlaakith, Voss, Orpheus: xưng \"tôi / bề tôi\" - gọi \"Nữ hoàng Bất tử / Ngài / Điện hạ\").",
     "addedAt": "Mặc định",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "bg3-4",
@@ -49,14 +49,14 @@
     "hostileVi": "Gã Pháp Sư Kiêu Ngạo Gale",
     "indifferentVi": "Gale",
     "category": "Nhân vật",
-    "description": "Đại Pháp sư Nhân loại từ Thành Waterdeep, từng là người tình và Cố nhân của Nữ thần Phép thuật Mystra, mang quả cầu hủy diệt Netherese Orb trong ngực. Lịch thiệp, uyên bác, dí dỏm. Xưng \"tôi\" - gọi \"bạn / người bạn của tôi\" (với Elminster: \"tôi / hậu bối - Ngài Elminster\"; với Mystra: \"tôi / thần - Nữ thần Mystra\").",
+    "description": "Đại Pháp sư Nhân loại từ Thành Waterdeep, từng là người tình và Cố nhân của Nữ thần Phép thuật Mystra, mang quả cầu hủy diệt Netherese Orb trong ngực. Lịch thiệp, uyên bác, dí dỏm. Xưng \"tôi\" - gọi \"bạn / người bạn của tôi\" (với Elminster: \"tôi / học trò - Ngài Elminster\"; với Mystra: \"tôi / thần - Nữ thần Mystra\").",
     "addedAt": "Mặc định",
     "aliasesEn": [
       "Gale of Waterdeep"
     ],
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Gale xứ Waterdeep"
     ],
@@ -343,11 +343,11 @@
     "hostileVi": "Ả Ngụy Thần Xác Khô Vlaakith",
     "indifferentVi": "Nữ Hoàng Lich Vlaakith",
     "category": "Nhân vật",
-    "description": "Nữ hoàng Bất tử (Lich Queen) đời thứ 157 cai trị tộc Githyanki từ thành Tu'narath. Ngạo mạn tột đỉnh, tự coi mình là Thần linh: xưng \"Ta / Bổn cung\" - gọi \"ngươi / kẻ bề tôi / sâu bọ\".",
+    "description": "Nữ hoàng Bất tử (Lich Queen) đời thứ 157 cai trị tộc Githyanki từ thành Tu'narath. Ngạo mạn tột đỉnh, tự coi mình là Thần linh: xưng \"Ta / Nữ hoàng Ta\" - gọi \"ngươi / kẻ bề tôi / sâu bọ\".",
     "addedAt": "Mặc định",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Nữ Hoàng Vlaakith"
     ],
@@ -1430,19 +1430,20 @@
   {
     "id": "bg3-67-2",
     "termEnZh": "Eldritch Blast",
-    "translationVi": "Luồng năng lượng huyền bí",
+    "translationVi": "Tia huyền bí",
     "category": "Kỹ năng / Chức năng",
     "description": "Các kỹ năng và phép thuật biểu tượng nhất của Paladin, Warlock và Pháp sư trong BG3.",
     "addedAt": "Mặc định",
-    "friendlyVi": "Luồng năng lượng huyền bí",
-    "hostileVi": "Luồng năng lượng huyền bí",
-    "indifferentVi": "Luồng năng lượng huyền bí",
+    "friendlyVi": "Tia huyền bí",
+    "hostileVi": "Tia huyền bí",
+    "indifferentVi": "Tia huyền bí",
     "priority": "core",
     "uiFixed": true,
     "deprecatedVi": [
-      "Luồng Chưởng Huyền Bí"
+      "Luồng Chưởng Huyền Bí",
+      "Luồng năng lượng huyền bí"
     ],
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-12-03 (Tooltip Terms QA)"
   },
   {
     "id": "bg3-67-3",
@@ -1499,11 +1500,11 @@
     "hostileVi": "Tên Tay Sai Chân Hồn",
     "indifferentVi": "Chân Hồn",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Những chỉ huy cấp cao của Giáo Phái Tuyệt Đối mang Ấu Trùng Illithid trong đầu. Khi Goblin hoặc tín đồ cấp dưới gọi người chơi là True Soul: dịch là \"Chân Hồn Đại Nhân / Ngài Chân Hồn\".",
+    "description": "Những chỉ huy cấp cao của Giáo Phái Tuyệt Đối mang Ấu Trùng Illithid trong đầu. Khi Goblin hoặc tín đồ cấp dưới gọi người chơi là True Soul: dịch là \"Ngài Chân Hồn\".",
     "addedAt": "Mặc định",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Chân Linh"
     ]
@@ -1553,7 +1554,7 @@
     "translationVi": "Ấu trùng",
     "friendlyVi": "Ký Sinh Trùng",
     "hostileVi": "Con Giòi Đoạt Tâm",
-    "indifferentVi": "Nòng nọc Illithid",
+    "indifferentVi": "Ấu trùng Illithid",
     "category": "Xưng hô / Thành ngữ",
     "description": "Ấu trùng kẻ hút não được cấy qua hốc mắt nạn nhân để thực hiện quá trình hóa illithid (Ceremorphosis).",
     "addedAt": "Mặc định",
@@ -1562,7 +1563,7 @@
     ],
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": []
   },
   {
@@ -1652,8 +1653,8 @@
     "id": "bg3-76",
     "termEnZh": "Flaming Fist",
     "translationVi": "Nắm Đấm Lửa",
-    "friendlyVi": "Chiến Sĩ Thiết Quyền",
-    "hostileVi": "Lũ Chó Săn Thiết Quyền",
+    "friendlyVi": "Lính Nắm Đấm Lửa",
+    "hostileVi": "Lũ Chó Săn Nắm Đấm Lửa",
     "indifferentVi": "Nắm Đấm Lửa",
     "category": "Xưng hô / Thành ngữ",
     "description": "Lực lượng quân đội - trị an chính thức bảo vệ Thành Baldur's Gate dưới quyền Đại Công tước Ravengard.",
@@ -1668,7 +1669,7 @@
       "Flaming Fists",
       "Flaming Fist"
     ],
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "bg3-77",
@@ -2803,16 +2804,19 @@
   {
     "id": "prescan-1793190567355-mtol",
     "termEnZh": "Cunning Action: Disengage",
-    "translationVi": "Hành động xảo quyệt: Thoát khỏi vòng chiến",
+    "translationVi": "Hành động mưu trí: Thoát khỏi vòng chiến",
     "category": "Kỹ năng / Chức năng",
     "description": "Tùy chọn Hành Động Phụ của lớp Rogue, cho phép rời khỏi tầm khống chế của đối phương mà không sinh ra đòn tấn công cơ hội. Thuộc nhóm cơ chế chiến đấu D&D 5e, hiển thị trên thanh kỹ năng khi đã đạt cấp Rogue tương ứng.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Hành động xảo quyệt: Thoát khỏi vòng chiến",
-    "hostileVi": "Hành động xảo quyệt: Thoát khỏi vòng chiến",
-    "indifferentVi": "Hành động xảo quyệt: Thoát khỏi vòng chiến",
+    "friendlyVi": "Hành động mưu trí: Thoát khỏi vòng chiến",
+    "hostileVi": "Hành động mưu trí: Thoát khỏi vòng chiến",
+    "indifferentVi": "Hành động mưu trí: Thoát khỏi vòng chiến",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Hành động xảo quyệt: Thoát khỏi vòng chiến"
+    ]
   },
   {
     "id": "prescan-1793190567355-6cwj",
@@ -2834,16 +2838,19 @@
   {
     "id": "prescan-1793190567355-pcm3",
     "termEnZh": "Metamagic: Subtle Spell",
-    "translationVi": "Siêu pháp thuật: Phép kín đáo",
+    "translationVi": "Siêu pháp thuật: Phép thầm lặng",
     "category": "Kỹ năng / Chức năng",
     "description": "Tùy chọn Siêu Phép của Sorcerer, thi triển phép mà không cần cử chỉ hay lời niệm, khiến đối phương khó phát hiện kẻ gây phép. Tiêu hao điểm Sorcery Point và hữu ích khi thao túng hội thoại đông người.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Siêu pháp thuật: Phép kín đáo",
-    "hostileVi": "Siêu pháp thuật: Phép kín đáo",
-    "indifferentVi": "Siêu pháp thuật: Phép kín đáo",
+    "friendlyVi": "Siêu pháp thuật: Phép thầm lặng",
+    "hostileVi": "Siêu pháp thuật: Phép thầm lặng",
+    "indifferentVi": "Siêu pháp thuật: Phép thầm lặng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Siêu pháp thuật: Phép kín đáo"
+    ]
   },
   {
     "id": "prescan-1793190589954-kbxe",
@@ -3144,7 +3151,7 @@
     "translationVi": "Thành Cổ Canh Gác",
     "friendlyVi": "Thành Cổ Canh Gác, căn cứ của các ngươi",
     "hostileVi": "Cái ổ của lũ Nắm Đấm Sắt đó",
-    "indifferentVi": "Watch Citadel, pháo đài của Đội Nắm Đấm Rực Lửa",
+    "indifferentVi": "Watch Citadel, pháo đài của Đội Nắm Đấm Lửa",
     "category": "Địa danh",
     "description": "Pháo đài chỉ huy của Flaming Fist nằm ở khu Thượng Thành Baldur's Gate, gắn với các phiên tòa, giam giữ và điều hành quân sự của thành phố trong Act III. Tên gồm 'Watch' (lực lượng canh phòng) và 'Citadel' (thành lũy trung tâm), dịch thoát nghĩa để giữ hình ảnh kiên cố.",
     "addedAt": "Pre-Scan Engine",
@@ -3153,7 +3160,7 @@
     "deprecatedVi": [
       "Thành Cổ Canh Gác (Watch Citadel)"
     ],
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C+E Sync)"
   },
   {
     "id": "prescan-1793190834105-wis5",
@@ -3709,11 +3716,11 @@
     "id": "prescan-1793191031149-kjob",
     "termEnZh": "Fist",
     "translationVi": "Nắm Đấm Lửa",
-    "friendlyVi": "Vệ Quyền",
-    "hostileVi": "Tên Vệ Quyền",
+    "friendlyVi": "Lính Nắm Đấm Lửa",
+    "hostileVi": "Tên lính Nắm Đấm Lửa",
     "indifferentVi": "Nắm Đấm Lửa",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Danh xưng dành cho thành viên Flaming Fist; thường dùng như cấp hiệu hoặc cách gọi lực lượng chấp pháp của Baldur's Gate.",
+    "description": "Cấp bậc / danh xưng dành cho thành viên lực lượng Nắm Đấm Lửa (Flaming Fist) của Baldur's Gate (khác với danh từ thường 'nắm đấm' khi chỉ bàn tay hoặc đòn đánh tay không).",
     "addedAt": "Pre-Scan Engine",
     "priority": "core",
     "uiFixed": false,
@@ -3726,7 +3733,7 @@
       "Flaming Fists",
       "Flaming Fist"
     ],
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793191031149-dk95",
@@ -6758,14 +6765,14 @@
     "termEnZh": "Stillness of Mind",
     "translationVi": "Tâm trí tĩnh lặng",
     "category": "Kỹ năng / Chức năng",
-    "description": "Năng lực cấp 7 của lớp Monk trong D&D 5e và Baldur's Gate 3, cho phép dùng hành động để tự chấm dứt trạng thái Frightened hoặc Charmed đang đè lên bản thân; xuất hiện trong bảng năng lực nhân vật khi chọn đường tu luyện tu sĩ.",
+    "description": "Năng lực cấp 7 của lớp Monk trong D&D 5e và Baldur's Gate 3, cho phép dùng hành động để tự chấm dứt trạng thái Frightened hoặc Charmed đang đè lên bản thân; xuất hiện trong bảng năng lực nhân vật khi chọn đường rèn luyện tu sĩ.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Tâm trí tĩnh lặng",
     "hostileVi": "Tâm trí tĩnh lặng",
     "indifferentVi": "Tâm trí tĩnh lặng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793192555186-hyk3",
@@ -6788,7 +6795,7 @@
   {
     "id": "prescan-1793192555187-evxz",
     "termEnZh": "Drow",
-    "translationVi": "Người Drow",
+    "translationVi": "Drow",
     "friendlyVi": "đồng hương Drow của ta",
     "hostileVi": "bọn Drow bẩn thỉu",
     "indifferentVi": "người Drow",
@@ -6797,9 +6804,10 @@
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
-      "Người Drow (Tiên Hắc Ám)"
+      "Người Drow (Tiên Hắc Ám)",
+      "Người Drow"
     ],
     "reviewNote": "QA v2: da_phuong_an"
   },
@@ -7688,18 +7696,19 @@
   {
     "id": "prescan-1793193010652-gspr",
     "termEnZh": "Stormheart Nova",
-    "translationVi": "Vụ nổ bão tâm",
+    "translationVi": "Vụ nổ trái tim bão tố",
     "category": "Kỹ năng / Chức năng",
     "description": "Năng lực bùng nổ diện rộng phóng luồng sấm sét ra xung quanh người thi triển, thường gắn với dòng sức mạnh bão tố hoặc sinh vật hệ sét.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Vụ nổ bão tâm",
-    "hostileVi": "Vụ nổ bão tâm",
-    "indifferentVi": "Vụ nổ bão tâm",
+    "friendlyVi": "Vụ nổ trái tim bão tố",
+    "hostileVi": "Vụ nổ trái tim bão tố",
+    "indifferentVi": "Vụ nổ trái tim bão tố",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Tân Tinh Lôi Tâm"
+      "Tân Tinh Lôi Tâm",
+      "Vụ nổ bão tâm"
     ],
     "reviewNote": "QA v2: hanviet"
   },
@@ -9507,11 +9516,11 @@
     "hostileVi": "Kẻ cầm quyền Githyanki kia",
     "indifferentVi": "Kith'rak",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Tước hiệu quân sự của người Githyanki, hàm chỉ huy một đội kỵ sĩ rồng đỏ. Trong hội thoại, thuộc hạ và người ngoài đều phải gọi trước tước hiệu rồi mới tới tên riêng; dùng sai trật tự bị xem là bất kính.",
+    "description": "Tước hiệu quân sự của người Githyanki, hàm chỉ huy một đội kỵ sĩ rồng đỏ. Trong hội thoại, cấp dưới và người ngoài đều phải gọi trước tước hiệu rồi mới tới tên riêng; dùng sai trật tự bị xem là bất kính.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Kith'rak (chỉ huy kỵ sĩ rồng Githyanki)"
     ],
@@ -9571,18 +9580,18 @@
   {
     "id": "prescan-1793193944374-x1z3",
     "termEnZh": "Arcane Shot: Seeking Arrow",
-    "translationVi": "Bắn tầm xa bí thuật: Mũi tên truy đuổi",
-    "friendlyVi": "Mũi Tên Truy Đuổi",
-    "hostileVi": "Mũi tên ma thuật bám dai",
-    "indifferentVi": "Bắn tầm xa bí thuật: Mũi tên truy đuổi",
+    "translationVi": "Phát bắn bí thuật: Mũi tên truy đuổi",
+    "friendlyVi": "Phát bắn bí thuật: Mũi tên truy đuổi",
+    "hostileVi": "Phát bắn bí thuật: Mũi tên truy đuổi",
+    "indifferentVi": "Phát bắn bí thuật: Mũi tên truy đuổi",
     "category": "Kỹ năng / Chức năng",
     "description": "Một lựa chọn của Xạ Thủ Ma Thuật (Arcane Archer), dùng điểm Xạ Kích Ma Thuật để bắn mũi tên tự động đổi hướng tìm mục tiêu và gây sát thương lực. Không tiêu tốn ô phép, hồi lại sau Nghỉ Ngắn.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Phát bắn bí thuật: Mũi tên truy đuổi"
+      "Bắn tầm xa bí thuật: Mũi tên truy đuổi"
     ]
   },
   {
@@ -10818,18 +10827,18 @@
   {
     "id": "prescan-1793194299417-tlsv",
     "termEnZh": "Dirty Trick: Sand Toss",
-    "translationVi": "Mẹo bẩn: Hất cát",
+    "translationVi": "Mánh khóe bẩn: Hất cát",
     "category": "Kỹ năng / Chức năng",
     "description": "Kỹ năng chiến đấu phi truyền thống, ném cát vào mắt kẻ địch để gây trạng thái Blinded hoặc Disadvantage trong lượt tiếp theo.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Mẹo bẩn: Hất cát",
-    "hostileVi": "Mẹo bẩn: Hất cát",
-    "indifferentVi": "Mẹo bẩn: Hất cát",
+    "friendlyVi": "Mánh khóe bẩn: Hất cát",
+    "hostileVi": "Mánh khóe bẩn: Hất cát",
+    "indifferentVi": "Mánh khóe bẩn: Hất cát",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Mánh khóe bẩn: Hất cát"
+      "Mẹo bẩn: Hất cát"
     ]
   },
   {
@@ -10966,14 +10975,14 @@
     "termEnZh": "Sword of Justice",
     "translationVi": "Kiếm công lý",
     "category": "Vật phẩm",
-    "description": "Vũ khí huyền thoại của Đội trưởng Anders thuộc biên chế Nắm Đấm Rực Lửa, gắn liền với nhiệm vụ săn lùng Karlach. Thánh vật biểu tượng cho lý tưởng công lý nhưng cũng là công cụ của sự cuồng tín.",
+    "description": "Vũ khí huyền thoại của Đội trưởng Anders thuộc biên chế Nắm Đấm Lửa, gắn liền với nhiệm vụ săn lùng Karlach. Thánh vật biểu tượng cho lý tưởng công lý nhưng cũng là công cụ của sự cuồng tín.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Kiếm công lý",
     "hostileVi": "Kiếm công lý",
     "indifferentVi": "Kiếm công lý",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C+E Sync)"
   },
   {
     "id": "prescan-1793194347096-mv18",
@@ -11262,19 +11271,20 @@
   {
     "id": "prescan-1793194455598-9tp7",
     "termEnZh": "Elixir of Resistance: Thunder",
-    "translationVi": "Thuốc cường hóa kháng sấm",
+    "translationVi": "Thuốc cường hóa kháng: Sấm",
     "category": "Vật phẩm",
     "description": "Loại Elixir cung cấp Kháng cự sát thương Sấm (Thunder Resistance), giảm 50% sát thương từ phép thuật và tấn công thuộc tính sấm.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Thuốc cường hóa kháng sấm",
-    "hostileVi": "Thuốc cường hóa kháng sấm",
-    "indifferentVi": "Thuốc cường hóa kháng sấm",
+    "friendlyVi": "Thuốc cường hóa kháng: Sấm",
+    "hostileVi": "Thuốc cường hóa kháng: Sấm",
+    "indifferentVi": "Thuốc cường hóa kháng: Sấm",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
       "Linh Dược Kháng Sấm",
-      "Thuốc cường hóa kháng sấm sét"
+      "Thuốc cường hóa kháng sấm sét",
+      "Thuốc cường hóa kháng sấm"
     ],
     "reviewNote": "QA v2: sai_nghia"
   },
@@ -12477,16 +12487,19 @@
   {
     "id": "prescan-1793194829959-jdip",
     "termEnZh": "Fighting Style: Protection",
-    "translationVi": "Trường phái chiến đấu: Bảo vệ",
+    "translationVi": "Phong cách chiến đấu: Bảo vệ",
     "category": "Kỹ năng / Chức năng",
     "description": "Kỹ năng thụ động cho Fighter, Paladin, Ranger trong D&D 5e, cho phép dùng Reaction để áp đặt Disadvantage lên kẻ tấn công đồng minh gần bạn.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Trường phái chiến đấu: Bảo vệ",
-    "hostileVi": "Trường phái chiến đấu: Bảo vệ",
-    "indifferentVi": "Trường phái chiến đấu: Bảo vệ",
+    "friendlyVi": "Phong cách chiến đấu: Bảo vệ",
+    "hostileVi": "Phong cách chiến đấu: Bảo vệ",
+    "indifferentVi": "Phong cách chiến đấu: Bảo vệ",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Trường phái chiến đấu: Bảo vệ"
+    ]
   },
   {
     "id": "prescan-1793194829959-mk9k",
@@ -12623,19 +12636,20 @@
   {
     "id": "prescan-1793194859449-i382",
     "termEnZh": "Elixir of Resistance: Force",
-    "translationVi": "Thuốc cường hóa kháng sát thương lực trường",
+    "translationVi": "Thuốc cường hóa kháng: Lực trường",
     "category": "Vật phẩm",
     "description": "Thuốc cường hóa giả kim tạo khả năng kháng sát thương Sức mạnh, dùng trong các tình huống chiến đấu có nguồn sát thương tương ứng.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Thuốc cường hóa kháng sát thương lực trường",
-    "hostileVi": "Thuốc cường hóa kháng sát thương lực trường",
-    "indifferentVi": "Thuốc cường hóa kháng sát thương lực trường",
+    "friendlyVi": "Thuốc cường hóa kháng: Lực trường",
+    "hostileVi": "Thuốc cường hóa kháng: Lực trường",
+    "indifferentVi": "Thuốc cường hóa kháng: Lực trường",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
       "Linh dược Kháng lực: Sức mạnh",
-      "Thuốc cường hóa kháng sát thương lực"
+      "Thuốc cường hóa kháng sát thương lực",
+      "Thuốc cường hóa kháng sát thương lực trường"
     ],
     "reviewNote": "QA v2: sai_nghia"
   },
@@ -13696,18 +13710,19 @@
   {
     "id": "prescan-1793195153895-acmw",
     "termEnZh": "Agonising Blast",
-    "translationVi": "Tia huyền bí đau đớn",
+    "translationVi": "Tia huyền bí thống khổ",
     "category": "Kỹ năng / Chức năng",
     "description": "Eldritch Invocation của Warlock cho phép thêm Charisma modifier vào sát thương của phép Eldritch Blast.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Tia huyền bí đau đớn",
-    "hostileVi": "Tia huyền bí đau đớn",
-    "indifferentVi": "Tia huyền bí đau đớn",
+    "friendlyVi": "Tia huyền bí thống khổ",
+    "hostileVi": "Tia huyền bí thống khổ",
+    "indifferentVi": "Tia huyền bí thống khổ",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-12-03 (Tooltip Terms QA)",
     "deprecatedVi": [
-      "Vụ Nổ Đau Đớn"
+      "Vụ Nổ Đau Đớn",
+      "Tia huyền bí đau đớn"
     ],
     "reviewNote": "QA v2: sai_nghia"
   },
@@ -15282,15 +15297,15 @@
     "id": "prescan-1793195688085-3x54",
     "termEnZh": "Flaming Fist Guisarmier",
     "translationVi": "Nắm Đấm Lửa Cầm Guisarme",
-    "friendlyVi": "Chiến binh Thiết Quyền / Vệ sĩ Flaming Fist",
-    "hostileVi": "Lính đánh thuê Thiết Quyền / Tên lính đánh thuê",
-    "indifferentVi": "Vệ Quyền / Binh sĩ Flaming Fist",
+    "friendlyVi": "Chiến binh Nắm Đấm Lửa",
+    "hostileVi": "Lính đánh thuê Nắm Đấm Lửa",
+    "indifferentVi": "Nắm Đấm Lửa Cầm Guisarme",
     "category": "Nhân vật",
     "description": "Binh sĩ thuộc lực lượng đánh thuê Flaming Fist tại Baldur's Gate, trang bị vũ khí guisarme (loại móc thương dài), thường làm nhiệm vụ tuần tra và giữ trật tự.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Vệ Quyền Cầm Guisarme"
     ],
@@ -16258,12 +16273,12 @@
     "category": "Vật phẩm",
     "description": "Vật phẩm đặc biệt trong BG3 liên quan đến sức mạnh Illithid, có thể mang lại hiệu ứng bảo vệ hoặc tăng cường năng lực liên kết với ấu trùng tâm linh.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Bùa hộ mệnh nòng nọc",
-    "hostileVi": "Bùa hộ mệnh nòng nọc",
-    "indifferentVi": "Bùa hộ mệnh nòng nọc",
+    "friendlyVi": "Sức quyến rũ ấu trùng",
+    "hostileVi": "Sức quyến rũ ấu trùng",
+    "indifferentVi": "Sức quyến rũ ấu trùng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Bùa hộ mệnh ấu trùng"
     ]
@@ -17464,11 +17479,11 @@
     "hostileVi": "Kẻ Githzerai",
     "indifferentVi": "Người Githzerai",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Chủng tộc tâm linh sống ở Limbo, anh em thù địch với Githyanki. Githzerai tu luyện kỷ luật tâm trí, tách biệt khỏi Vlaakith và Mind Flayer, theo triết lý của Zerthimon.",
+    "description": "Chủng tộc tâm linh sống ở Limbo, anh em thù địch với Githyanki. Githzerai rèn luyện kỷ luật tâm trí, tách biệt khỏi Vlaakith và Mind Flayer, theo triết lý của Zerthimon.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793196499134-if2k",
@@ -18855,12 +18870,12 @@
     "category": "Vật phẩm",
     "description": "Biến thể đặc biệt của Ấu Trùng Illithid, mang năng lực vượt trội so với Tadpole thông thường. Xuất hiện trong ngữ cảnh liên quan đến The Absolute và các True Soul, hàm ý một cấp độ kiểm soát hay tiến hóa cao hơn trong chuỗi nhiễm ký sinh của người chơi.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Nòng nọc tối cao",
-    "hostileVi": "Nòng nọc tối cao",
-    "indifferentVi": "Nòng nọc tối cao",
+    "friendlyVi": "Ấu trùng tối cao",
+    "hostileVi": "Ấu trùng tối cao",
+    "indifferentVi": "Ấu trùng tối cao",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793707888067-a5uh",
@@ -19299,14 +19314,14 @@
     "termEnZh": "Fist Defender",
     "translationVi": "Hộ vệ nắm đấm",
     "friendlyVi": "Vệ Sĩ Nắm Đấm Lửa",
-    "hostileVi": "Tên lính Thiết Quyền",
+    "hostileVi": "Tên lính Nắm Đấm Lửa",
     "indifferentVi": "Hộ vệ nắm đấm",
     "category": "Xưng hô / Thành ngữ",
     "description": "Chức danh của lính thuộc Flaming Fist đảm nhiệm vai trò phòng thủ và bảo vệ khu vực quan trọng.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Vệ Sĩ Thiết Quyền",
       "Vệ Sĩ Nắm Đấm Lửa"
@@ -19521,18 +19536,19 @@
   {
     "id": "prescan-1793708034741-tac8",
     "termEnZh": "Fey Presence: Beguiling",
-    "translationVi": "Hiện diện cõi tiên: Mê hoặc",
+    "translationVi": "Hào quang Fey: Mê hoặc",
     "category": "Kỹ năng / Chức năng",
     "description": "Năng lực của Warlock patron The Archfey, tỏa hào quang mê hoặc hoặc khiến kẻ địch hoảng sợ trong phạm vi gần; dùng một lần mỗi lần nghỉ ngắn.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Hiện diện cõi tiên: Mê hoặc",
-    "hostileVi": "Hiện diện cõi tiên: Mê hoặc",
-    "indifferentVi": "Hiện diện cõi tiên: Mê hoặc",
+    "friendlyVi": "Hào quang Fey: Mê hoặc",
+    "hostileVi": "Hào quang Fey: Mê hoặc",
+    "indifferentVi": "Hào quang Fey: Mê hoặc",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Uy Lực Tiên Giới: Mê Hoặc"
+      "Uy Lực Tiên Giới: Mê Hoặc",
+      "Hiện diện cõi tiên: Mê hoặc"
     ],
     "reviewNote": "QA v2: hanviet"
   },
@@ -20350,7 +20366,7 @@
     "termEnZh": "Monk",
     "translationVi": "Tu sĩ",
     "category": "Kỹ năng / Chức năng",
-    "description": "Lớp nhân vật sử dụng nội công Ki để tấn công tay không, di chuyển nhanh và triển khai các kỹ thuật võ thuật đặc biệt",
+    "description": "Lớp nhân vật sử dụng nội lực Khí (Ki) để tấn công tay không, di chuyển nhanh và triển khai các kỹ thuật võ thuật đặc biệt",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Tu sĩ",
     "hostileVi": "Tu sĩ",
@@ -20365,7 +20381,7 @@
       "Nhà sư",
       "Hòa thượng"
     ],
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793708227524-f80v",
@@ -21107,14 +21123,14 @@
     "termEnZh": "Succubus",
     "translationVi": "Succubus",
     "friendlyVi": "Nàng Succubus",
-    "hostileVi": "Con Yêu Ma",
+    "hostileVi": "Con Quỷ Dục Vọng",
     "indifferentVi": "Succubus",
     "category": "Xưng hô / Thành ngữ",
     "description": "Loại ác quỷ nữ từ Nine Hells hoặc Abyss, chuyên quyến rũ và chiếm đoạt sinh lực nạn nhân trong vũ trụ D&D.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Ma Mỵ"
     ],
@@ -21235,18 +21251,19 @@
   {
     "id": "prescan-1793708426613-8zbj",
     "termEnZh": "Mantle of Majesty: Command",
-    "translationVi": "Quyền uy đế vương: Mệnh lệnh",
+    "translationVi": "Áo choàng uy nghi: Mệnh lệnh",
     "category": "Kỹ năng / Chức năng",
     "description": "Kỹ năng đặc biệt của Bard (College of Glamour), cho phép thi triển phép Command miễn phí khi kích hoạt trạng thái Mantle of Majesty.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Quyền uy đế vương: Mệnh lệnh",
-    "hostileVi": "Quyền uy đế vương: Mệnh lệnh",
-    "indifferentVi": "Quyền uy đế vương: Mệnh lệnh",
+    "friendlyVi": "Áo choàng uy nghi: Mệnh lệnh",
+    "hostileVi": "Áo choàng uy nghi: Mệnh lệnh",
+    "indifferentVi": "Áo choàng uy nghi: Mệnh lệnh",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Uy nghi hoàng gia: Mệnh lệnh"
+      "Uy nghi hoàng gia: Mệnh lệnh",
+      "Quyền uy đế vương: Mệnh lệnh"
     ]
   },
   {
@@ -22280,12 +22297,12 @@
     "category": "Vật phẩm",
     "description": "Ấu trùng Illithid đã chết, vật phẩm nhiệm vụ hoặc nguyên liệu nghiên cứu, không còn khả năng lây nhiễm nhưng có giá trị nghiên cứu.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Xác nòng nọc Illithid chết",
-    "hostileVi": "Xác nòng nọc Illithid chết",
-    "indifferentVi": "Xác nòng nọc Illithid chết",
+    "friendlyVi": "Xác ấu trùng Illithid chết",
+    "hostileVi": "Xác ấu trùng Illithid chết",
+    "indifferentVi": "Xác ấu trùng Illithid chết",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793708757486-6kj9",
@@ -24966,14 +24983,14 @@
     "termEnZh": "The Nautiloid Adventurers",
     "translationVi": "Những nhà thám hiểm từ tàu nautiloid",
     "friendlyVi": "Những Người Sống Sót Nautiloid",
-    "hostileVi": "Bọn nhiễm Nòng Nọc",
+    "hostileVi": "Bọn nhiễm Ấu Trùng",
     "indifferentVi": "Các nạn nhân Nautiloid",
     "category": "Xưng hô / Thành ngữ",
     "description": "Xưng hô chung cho nhóm nhân vật chính (Player & Companions) - những người sống sót sau vụ bắt cóc trên Chiến Hạm Nautiloid và bị cấy Ấu Trùng Illithid.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Hội phiêu lưu gia Nautiloid"
     ]
@@ -25040,16 +25057,19 @@
   {
     "id": "prescan-1793709590481-dyi4",
     "termEnZh": "Cunning Action: Dash",
-    "translationVi": "Hành động xảo quyệt: Lao nhanh",
+    "translationVi": "Hành động mưu trí: Bứt tốc",
     "category": "Kỹ năng / Chức năng",
     "description": "Biến thể của năng lực lớp Rogue (Rascal/Thief) trong Baldur's Gate 3, cho phép dùng Hành Động Phụ để lao thêm một quãng đường bằng tốc độ di chuyển. Xuất hiện trong thanh kỹ năng khi nhân vật đạt cấp độ 2 lớp Rogue và là công cụ cơ động cốt lõi khi áp sát, rút lui hoặc nhảy lên vị trí cao để giành lợi thế tấn công.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Hành động xảo quyệt: Lao nhanh",
-    "hostileVi": "Hành động xảo quyệt: Lao nhanh",
-    "indifferentVi": "Hành động xảo quyệt: Lao nhanh",
+    "friendlyVi": "Hành động mưu trí: Bứt tốc",
+    "hostileVi": "Hành động mưu trí: Bứt tốc",
+    "indifferentVi": "Hành động mưu trí: Bứt tốc",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Hành động xảo quyệt: Lao nhanh"
+    ]
   },
   {
     "id": "prescan-1793709590481-7its",
@@ -26249,16 +26269,19 @@
   {
     "id": "prescan-1793709994853-f2dg",
     "termEnZh": "Draconic Ancestry: Blue (Lightning)",
-    "translationVi": "Dòng máu rồng: Xanh dương (sét)",
+    "translationVi": "Dòng máu rồng: Rồng xanh dương (sét)",
     "category": "Kỹ năng / Chức năng",
     "description": "Phân nhánh Huyết Thống Rồng dành cho Dragonborn, cấp kháng sét và khả năng sử dụng hơi thở sét (Lightning Breath Weapon).",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Dòng máu rồng: Xanh dương (sét)",
-    "hostileVi": "Dòng máu rồng: Xanh dương (sét)",
-    "indifferentVi": "Dòng máu rồng: Xanh dương (sét)",
+    "friendlyVi": "Dòng máu rồng: Rồng xanh dương (sét)",
+    "hostileVi": "Dòng máu rồng: Rồng xanh dương (sét)",
+    "indifferentVi": "Dòng máu rồng: Rồng xanh dương (sét)",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Dòng máu rồng: Xanh dương (sét)"
+    ]
   },
   {
     "id": "prescan-1793709994853-ii1w",
@@ -27601,16 +27624,19 @@
   {
     "id": "prescan-1793710463767-k1ke",
     "termEnZh": "Flurry of Moths: Teleport",
-    "translationVi": "Bão bướm: Dịch chuyển",
+    "translationVi": "Bầy bướm đêm cuồng loạn: Dịch chuyển",
     "category": "Kỹ năng / Chức năng",
     "description": "Năng lực dịch chuyển gắn với bầy bướm huyễn hoặc, cho phép nhân vật biến mất trong làn cánh bướm rồi tái xuất ở vị trí khác. Xuất hiện trong giao diện hành động của các sinh vật mang sắc thái mộng ảo hoặc phù phép; dùng để né đòn và tái định vị chiến thuật.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Bão bướm: Dịch chuyển",
-    "hostileVi": "Bão bướm: Dịch chuyển",
-    "indifferentVi": "Bão bướm: Dịch chuyển",
+    "friendlyVi": "Bầy bướm đêm cuồng loạn: Dịch chuyển",
+    "hostileVi": "Bầy bướm đêm cuồng loạn: Dịch chuyển",
+    "indifferentVi": "Bầy bướm đêm cuồng loạn: Dịch chuyển",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Bão bướm: Dịch chuyển"
+    ]
   },
   {
     "id": "prescan-1793710463767-ydhm",
@@ -27648,14 +27674,14 @@
     "termEnZh": "Fistbreaker Helm",
     "translationVi": "Mũ phá nắm đấm",
     "category": "Vật phẩm",
-    "description": "Mũ giáp có tên riêng mang hàm ý chế giễu Nắm Đấm Rực Lửa, món trang bị bảo vệ phần đầu và củng cố phòng thủ cho người đội. Xuất hiện trong chiến lợi phẩm hoặc kho hàng của phe đối lập tại Baldur's Gate.",
+    "description": "Mũ giáp có tên riêng mang hàm ý chế giễu Nắm Đấm Lửa, món trang bị bảo vệ phần đầu và củng cố phòng thủ cho người đội. Xuất hiện trong chiến lợi phẩm hoặc kho hàng của phe đối lập tại Baldur's Gate.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Mũ phá nắm đấm",
     "hostileVi": "Mũ phá nắm đấm",
     "indifferentVi": "Mũ phá nắm đấm",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C+E Sync)",
     "deprecatedVi": [
       "Mũ giáp bẻ gãy nắm đấm"
     ]
@@ -28114,12 +28140,12 @@
     "category": "Kỹ năng / Chức năng",
     "description": "Phân nhánh Cleric (Linh Mục) trong D&D 5e, tập trung vào quyền năng tử vong và năng lực hủy diệt. Cleric thuộc Death Domain thờ phụng các thần tử thần như Kelemvor, Myrkul hoặc Jergal, có khả năng triệu hồi undead và gây sát thương hoại tử.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Miền tử thần",
-    "hostileVi": "Miền tử thần",
-    "indifferentVi": "Miền tử thần",
+    "friendlyVi": "Quyền năng Tử Thần",
+    "hostileVi": "Quyền năng Tử Thần",
+    "indifferentVi": "Quyền năng Tử Thần",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Lĩnh Vực Tử Vong"
     ],
@@ -28405,16 +28431,19 @@
   {
     "id": "prescan-1793710684189-vdmk",
     "termEnZh": "Lunar Mend: Level 6",
-    "translationVi": "Chữa lành mặt trăng: Cấp 6",
+    "translationVi": "Hàn gắn ánh trăng: Cấp 6",
     "category": "Kỹ năng / Chức năng",
     "description": "Phép thuật hoặc năng lực hồi phục liên kết với Selûne, cấp độ 6 (tương đương Spell Slot 6), có khả năng chữa lành bầy tướng trong phạm vi lớn hoặc hồi sinh thành viên.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Chữa lành mặt trăng: Cấp 6",
-    "hostileVi": "Chữa lành mặt trăng: Cấp 6",
-    "indifferentVi": "Chữa lành mặt trăng: Cấp 6",
+    "friendlyVi": "Hàn gắn ánh trăng: Cấp 6",
+    "hostileVi": "Hàn gắn ánh trăng: Cấp 6",
+    "indifferentVi": "Hàn gắn ánh trăng: Cấp 6",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Chữa lành mặt trăng: Cấp 6"
+    ]
   },
   {
     "id": "prescan-1793710684189-qzdc",
@@ -32171,16 +32200,19 @@
   {
     "id": "prescan-1793712115186-610u",
     "termEnZh": "Heightened Spell",
-    "translationVi": "Phép tăng cường",
-    "friendlyVi": "Phép tăng cường",
-    "hostileVi": "Phép tăng cường",
-    "indifferentVi": "Phép tăng cường",
+    "translationVi": "Phép nâng cao",
+    "friendlyVi": "Phép nâng cao",
+    "hostileVi": "Phép nâng cao",
+    "indifferentVi": "Phép nâng cao",
     "category": "Kỹ năng / Chức năng",
     "description": "Metamagic của Sorcerer, tiêu tốn 3 Sorcery Points để buộc một mục tiêu thực hiện Saving Throw chống lại phép thuật với Disadvantage, tăng đáng kể khả năng phép thuật thành công.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Phép tăng cường"
+    ]
   },
   {
     "id": "prescan-1793712115186-62a6",
@@ -37106,7 +37138,7 @@
   {
     "id": "prescan-1793713719908-x7ai",
     "termEnZh": "Wild Shape",
-    "translationVi": "Hóa Thân Hoang Dã",
+    "translationVi": "Hóa thân hoang dã",
     "category": "Kỹ năng / Chức năng",
     "description": "Năng lực đặc trưng của lớp Druid trong D&D 5e/Baldur's Gate 3, cho phép biến hình thành các sinh vật hoang dã với thống kê và kỹ năng riêng. Halsin sử dụng kỹ năng này.",
     "addedAt": "Pre-Scan Engine",
@@ -37115,8 +37147,10 @@
     "indifferentVi": "Hóa thân hoang dã",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
-    "deprecatedVi": []
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Hóa hình hoang dã"
+    ]
   },
   {
     "id": "prescan-1793713719908-jq7c",
@@ -38330,18 +38364,18 @@
   {
     "id": "prescan-1793714243618-ql0s",
     "termEnZh": "Arcane Shot: Grasping Arrow",
-    "translationVi": "Bắn tầm xa bí thuật: Mũi tên xiềng xích",
+    "translationVi": "Phát bắn bí thuật: Mũi tên xiềng xích",
     "category": "Kỹ năng / Chức năng",
     "description": "Kỹ năng đặc trưng phân nhánh Arcane Archer (Fighter), mũi tên bắn ra tạo dây leo ma thuật trói chặt mục tiêu, gây sát thương độc và hạn chế di chuyển.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Bắn tầm xa bí thuật: Mũi tên xiềng xích",
-    "hostileVi": "Bắn tầm xa bí thuật: Mũi tên xiềng xích",
-    "indifferentVi": "Bắn tầm xa bí thuật: Mũi tên xiềng xích",
+    "friendlyVi": "Phát bắn bí thuật: Mũi tên xiềng xích",
+    "hostileVi": "Phát bắn bí thuật: Mũi tên xiềng xích",
+    "indifferentVi": "Phát bắn bí thuật: Mũi tên xiềng xích",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Phát bắn bí thuật: Mũi tên xiềng xích"
+      "Bắn tầm xa bí thuật: Mũi tên xiềng xích"
     ]
   },
   {
@@ -39064,16 +39098,19 @@
   {
     "id": "prescan-1793714454642-6c64",
     "termEnZh": "Ithbank",
-    "translationVi": "Ithbank",
-    "category": "Địa danh",
-    "description": "Địa điểm trong thế giới Faerûn thuộc BG3, mang âm hưởng ngôn ngữ Githyanki hoặc dân tộc cổ đại. Ngữ cảnh xuất hiện liên quan đến các khu vực hẻo lánh hoặc tàn tích lịch sử trên Sword Coast.",
+    "translationVi": "Vang Ithbank",
+    "category": "Vật phẩm",
+    "description": "Loại rượu vang quen thuộc của vùng Faerûn xuất hiện dưới dạng vật phẩm đồ uống trong Baldur's Gate 3 (hiển thị trong game là 'Vang Ithbank').",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Ithbank",
-    "hostileVi": "Ithbank",
-    "indifferentVi": "Ithbank",
+    "friendlyVi": "Vang Ithbank",
+    "hostileVi": "Vang Ithbank",
+    "indifferentVi": "Vang Ithbank",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Ithbank"
+    ]
   },
   {
     "id": "prescan-1793714454642-hpf7",
@@ -41432,16 +41469,19 @@
   {
     "id": "prescan-1793715219846-j307",
     "termEnZh": "Divine Strike on Critical: Necrotic",
-    "translationVi": "Đòn thần thánh khi chí mạng: Hoại tử",
+    "translationVi": "Đòn đánh thần thánh khi chí mạng: Hoại tử",
     "category": "Kỹ năng / Chức năng",
     "description": "Kỹ năng tăng sát thương Hoại Tử (Necrotic) khi tấn công chí mạng (Critical Hit), thường là năng lực của Cleric hoặc Paladin theo đuổi thần linh bóng tối.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Đòn thần thánh khi chí mạng: Hoại tử",
-    "hostileVi": "Đòn thần thánh khi chí mạng: Hoại tử",
-    "indifferentVi": "Đòn thần thánh khi chí mạng: Hoại tử",
+    "friendlyVi": "Đòn đánh thần thánh khi chí mạng: Hoại tử",
+    "hostileVi": "Đòn đánh thần thánh khi chí mạng: Hoại tử",
+    "indifferentVi": "Đòn đánh thần thánh khi chí mạng: Hoại tử",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Đòn thần thánh khi chí mạng: Hoại tử"
+    ]
   },
   {
     "id": "prescan-1793715219846-sfd7",
@@ -42187,16 +42227,19 @@
   {
     "id": "prescan-1793715608105-u0ce",
     "termEnZh": "Kythorn",
-    "translationVi": "Kythorn",
+    "translationVi": "Tháng Kythorn",
     "category": "Xưng hô / Thành ngữ",
     "description": "Tên tháng thứ sáu trong lịch Faerûnian (tháng 6). Tương đương với mùa hè đầu, thường gắn với lễ hội và thời tiết ấm áp trong thế giới Forgotten Realms.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Kythorn",
-    "hostileVi": "Kythorn",
-    "indifferentVi": "Kythorn",
+    "friendlyVi": "Tháng Kythorn",
+    "hostileVi": "Tháng Kythorn",
+    "indifferentVi": "Tháng Kythorn",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Kythorn"
+    ]
   },
   {
     "id": "prescan-1793715608105-ru31",
@@ -44903,14 +44946,14 @@
     "termEnZh": "Kata: Forward Energy",
     "translationVi": "Kata: Dồn lực tiến công",
     "category": "Kỹ năng / Chức năng",
-    "description": "Thức võ (kata) theo lối tu luyện khí của Monk, dồn nội lực về phía trước để tung đòn áp sát. Xuất hiện dưới dạng tên hành động/chiêu thức trong thanh kỹ năng khi chiến đấu tay không.",
+    "description": "Thức võ (kata) theo lối rèn luyện khí của Tu sĩ (Monk), dồn nội lực về phía trước để tung đòn áp sát. Xuất hiện dưới dạng tên hành động/chiêu thức trong thanh kỹ năng khi chiến đấu tay không.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Kata: Dồn lực tiến công",
     "hostileVi": "Kata: Dồn lực tiến công",
     "indifferentVi": "Kata: Dồn lực tiến công",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793800608906-x2kk",
@@ -45583,12 +45626,12 @@
     "category": "Vật phẩm",
     "description": "Nguyên liệu giả kim độc tố dùng để chế tạo thuốc, thuốc độc hoặc phủ vũ khí.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Vitriol",
-    "hostileVi": "Vitriol",
-    "indifferentVi": "Vitriol",
+    "friendlyVi": "Dịch axit",
+    "hostileVi": "Dịch axit",
+    "indifferentVi": "Dịch axit",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Vitriol (Nguyên Liệu Giả Kim)"
     ],
@@ -46213,16 +46256,19 @@
   {
     "id": "prescan-1793801195411-lmay",
     "termEnZh": "Dilophosaurus",
-    "translationVi": "Khủng long dilophosaurus",
+    "translationVi": "Khủng long hai mào",
     "hostileVi": "Con thú mào quái dị",
-    "indifferentVi": "Dilophosaurus",
+    "indifferentVi": "Khủng long hai mào",
     "category": "Xưng hô / Thành ngữ",
     "description": "Loài khủng long mào đôi hiếm gặp, xuất hiện như sinh vật hoang dã hoặc thú triệu hồi. Tên khoa học giữ nguyên; khi nhân vật thù địch nói về nó thì gọi bằng từ chỉ thú hoang.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Khủng long dilophosaurus",
+    "friendlyVi": "Khủng long hai mào",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Khủng long dilophosaurus"
+    ]
   },
   {
     "id": "prescan-1793801225509-t6gu",
@@ -48351,14 +48397,14 @@
     "termEnZh": "Rite of the Timeless Body",
     "translationVi": "Nghi thức thân thể vượt thời gian",
     "category": "Kỹ năng / Chức năng",
-    "description": "Nghi thức tu luyện giúp thân thể ngưng lão hóa, không còn chịu đói khát và miễn nhiễm hiệu ứng rút cạn tuổi thọ, phản ánh kỷ luật khổ hạnh trong truyền thống tu sĩ cùng các giáo đoàn khắc kỷ của Faerûn.",
+    "description": "Nghi thức rèn luyện giúp thân thể ngưng lão hóa, không còn chịu đói khát và miễn nhiễm hiệu ứng rút cạn tuổi thọ, phản ánh kỷ luật khổ hạnh trong truyền thống tu sĩ cùng các giáo đoàn khắc kỷ của Faerûn.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Nghi thức thân thể vượt thời gian",
     "hostileVi": "Nghi thức thân thể vượt thời gian",
     "indifferentVi": "Nghi thức thân thể vượt thời gian",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Nghi lễ thân thể không già"
     ]
@@ -49577,15 +49623,15 @@
     "id": "prescan-1793803038525-1b21",
     "termEnZh": "The Closed Fist of Bane",
     "translationVi": "Nắm đấm siết chặt của Bane",
-    "friendlyVi": "Thiết Quyền của Đức Bane",
+    "friendlyVi": "Nắm đấm siết chặt của Đức Bane",
     "hostileVi": "cái nắm đấm bạo ngược của Bane",
     "indifferentVi": "Nắm đấm siết chặt của Bane",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Biểu tượng và tín điều của Bane, Chúa Tể Bạo Ngược: bàn tay nắm lại tượng trưng cho sự khuất phục tuyệt đối trước quyền lực. Tín đồ Banite và thủ hạ của Enver Gortash, Chosen of Bane, viện dẫn cụm này khi tuyên thệ hoặc đe dọa. Tín đồ gọi kèm kính ngữ, người ngoài đạo dùng giọng khinh miệt.",
+    "description": "Biểu tượng và tín điều của Bane, Chúa Tể Bạo Ngược: bàn tay nắm lại tượng trưng cho sự khuất phục tuyệt đối trước quyền lực. Tín đồ Banite và tay sai của Enver Gortash, Chosen of Bane, viện dẫn cụm này khi tuyên thệ hoặc đe dọa. Tín đồ gọi kèm kính ngữ, người ngoài đạo dùng giọng khinh miệt.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793803038525-jdm5",
@@ -50547,7 +50593,7 @@
     "termEnZh": "Lickspittle's Alertness",
     "translationVi": "Sự cảnh giác của kẻ bợ đỡ",
     "category": "Kỹ năng / Chức năng",
-    "description": "Tên một đặc tính bị động (passive) mang sắc thái châm biếm dành cho hạng tôi tớ xu nịnh luôn phải dè dặt dò xét chủ nhân. Hiệu ứng ban khả năng đề phòng, giúp nhân vật khó bị đánh úp và nhạy hơn khi dò xét hiểm nguy. Khi dịch giữ nguyên hàm ý hạ thấp của chữ 'Lickspittle' (kẻ liếm gót, kẻ bợ đỡ).",
+    "description": "Tên một kỹ năng nội tại (passive) mang sắc thái châm biếm dành cho hạng tôi tớ xu nịnh luôn phải dè dặt dò xét chủ nhân. Hiệu ứng ban khả năng đề phòng, giúp nhân vật khó bị đánh úp và nhạy hơn khi dò xét hiểm nguy. Khi dịch giữ nguyên hàm ý hạ thấp của chữ 'Lickspittle' (kẻ liếm gót, kẻ bợ đỡ).",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Sự cảnh giác của kẻ bợ đỡ",
     "hostileVi": "Sự cảnh giác của kẻ bợ đỡ",
@@ -51259,7 +51305,7 @@
     "termEnZh": "Melee Attack Bonus (Off-Hand)",
     "translationVi": "Điểm thưởng tấn công cận chiến (tay phụ)",
     "category": "Kỹ năng / Chức năng",
-    "description": "Chỉ số điều chỉnh Attack Roll khi thực hiện đòn tấn công cận chiến bằng vũ khí tay phụ trong hệ thống hai vũ khí (dual-wielding) của D&D 5e.",
+    "description": "Hệ số điều chỉnh Attack Roll khi thực hiện đòn tấn công cận chiến bằng vũ khí tay phụ trong hệ thống hai vũ khí (dual-wielding) của D&D 5e.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Điểm thưởng tấn công cận chiến (tay phụ)",
     "hostileVi": "Điểm thưởng tấn công cận chiến (tay phụ)",
@@ -54503,19 +54549,20 @@
   {
     "id": "prescan-1793805806224-3lbt",
     "termEnZh": "Lionheart Outfit",
-    "translationVi": "Trang phục sư tử tâm",
+    "translationVi": "Trang phục trái tim sư tử",
     "category": "Vật phẩm",
     "description": "Bộ y phục quý tộc mang biểu tượng lòng dũng cảm, thuộc nhóm trang phục không giáp dùng trong hội thoại và dạ tiệc tại Baldur's Gate.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Trang phục sư tử tâm",
-    "hostileVi": "Trang phục sư tử tâm",
-    "indifferentVi": "Trang phục sư tử tâm",
+    "friendlyVi": "Trang phục trái tim sư tử",
+    "hostileVi": "Trang phục trái tim sư tử",
+    "indifferentVi": "Trang phục trái tim sư tử",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
       "Y Phục Tâm Sư Tử",
-      "Trang phục tim sư tử"
+      "Trang phục tim sư tử",
+      "Trang phục sư tử tâm"
     ],
     "reviewNote": "QA v2: hanviet"
   },
@@ -55588,18 +55635,19 @@
   {
     "id": "prescan-1793806479643-a4yy",
     "termEnZh": "Eleasis",
-    "translationVi": "Eleasis",
+    "translationVi": "Tháng Eleasis",
     "friendlyVi": "tháng Eleasis",
-    "indifferentVi": "Eleasis",
+    "indifferentVi": "Tháng Eleasis",
     "category": "Xưng hô / Thành ngữ",
     "description": "Tên tháng thứ tám trong Lịch Harptos của Faerûn, còn gọi là Highsun. Xuất hiện trong thư từ, nhật ký, văn bia và tờ báo khổ lớn ở Baldur's Gate để ghi mốc thời gian. Khi dịch giữ nguyên tên gốc, thêm chữ 'tháng' phía trước nếu câu cần rõ nghĩa.",
     "addedAt": "Pre-Scan Engine",
-    "hostileVi": "Eleasis",
+    "hostileVi": "Tháng Eleasis",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
-      "Eleasis (tháng Tám)"
+      "Eleasis (tháng Tám)",
+      "Eleasis"
     ],
     "reviewNote": "QA v2: da_phuong_an"
   },
@@ -57343,7 +57391,7 @@
     "termEnZh": "Fancy Footwork",
     "translationVi": "Bước chân hoa mỹ",
     "category": "Kỹ năng / Chức năng",
-    "description": "Đặc tính bị động của nhánh Swashbuckler (Lớp Rogue) trong D&D 5e và Baldur's Gate 3: sau khi tấn công cận chiến một mục tiêu, mục tiêu đó không thể thực hiện Đòn Đánh Cơ Hội (Opportunity Attack) nhắm vào bạn trong lượt này. Thuộc nhóm cơ chế, dịch theo nghĩa kỹ năng.",
+    "description": "Kỹ năng nội tại của nhánh Swashbuckler (Lớp Rogue) trong D&D 5e và Baldur's Gate 3: sau khi tấn công cận chiến một mục tiêu, mục tiêu đó không thể thực hiện Đòn Đánh Cơ Hội (Opportunity Attack) nhắm vào bạn trong lượt này. Thuộc nhóm cơ chế, dịch theo nghĩa kỹ năng.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Bước chân hoa mỹ",
     "hostileVi": "Bước chân hoa mỹ",
@@ -57879,14 +57927,14 @@
     "termEnZh": "Great Weapon Master",
     "translationVi": "Bậc thầy vũ khí lớn",
     "category": "Kỹ năng / Chức năng",
-    "description": "Kỳ công (Feat) trong Baldur's Gate 3: cho phép đánh cược chính xác để nhận thêm sát thương lớn khi dùng vũ khí hai tay hoặc vũ khí nặng, và nhận một Đòn Tấn Công Phụ khi hạ gục mục tiêu hay tung đòn chí mạng. Xuất hiện ở màn chọn kỳ công khi lên cấp. Dịch thống nhất là Đại Sư Vũ Khí Hạng Nặng để phân biệt với Weapon Master.",
+    "description": "Kỳ công (Feat) trong Baldur's Gate 3: cho phép đánh cược chính xác để nhận thêm sát thương lớn khi dùng vũ khí hai tay hoặc vũ khí nặng, và nhận một Đòn Tấn Công Phụ khi hạ gục mục tiêu hay tung đòn chí mạng. Xuất hiện ở màn chọn kỳ công khi lên cấp. Dịch thống nhất là Bậc thầy vũ khí lớn để phân biệt với Weapon Master.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Bậc thầy vũ khí lớn",
     "hostileVi": "Bậc thầy vũ khí lớn",
     "indifferentVi": "Bậc thầy vũ khí lớn",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Đại Sư Vũ Khí Hạng Nặng"
     ],
@@ -58853,16 +58901,19 @@
   {
     "id": "prescan-1793808596305-504r",
     "termEnZh": "Repelling Blast",
-    "translationVi": "Vụ nổ đẩy lui",
+    "translationVi": "Tia huyền bí đẩy lùi",
     "category": "Kỹ năng / Chức năng",
     "description": "Eldritch Invocation của Warlock trong D&D 5e, cho phép Eldritch Blast đẩy mục tiêu lui xa 10 feet mỗi khi trúng đòn, mang lại khả năng kiểm soát chiến trường hiệu quả.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Vụ nổ đẩy lui",
-    "hostileVi": "Vụ nổ đẩy lui",
-    "indifferentVi": "Vụ nổ đẩy lui",
+    "friendlyVi": "Tia huyền bí đẩy lùi",
+    "hostileVi": "Tia huyền bí đẩy lùi",
+    "indifferentVi": "Tia huyền bí đẩy lùi",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-03 (Tooltip Terms QA)",
+    "deprecatedVi": [
+      "Vụ nổ đẩy lui"
+    ]
   },
   {
     "id": "prescan-1793808596306-dn5a",
@@ -61513,16 +61564,19 @@
   {
     "id": "prescan-1793809929092-ipf8",
     "termEnZh": "Second-Story Work",
-    "translationVi": "Công việc tầng hai",
+    "translationVi": "Trèo tường khoét vách",
     "category": "Kỹ năng / Chức năng",
     "description": "Đặc điểm của phân nhánh Thief (Rogue subclass) trong D&D 5e, cho phép leo trèo nhanh hơn và nhảy xa hơn khi di chuyển.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Công việc tầng hai",
-    "hostileVi": "Công việc tầng hai",
-    "indifferentVi": "Công việc tầng hai",
+    "friendlyVi": "Trèo tường khoét vách",
+    "hostileVi": "Trèo tường khoét vách",
+    "indifferentVi": "Trèo tường khoét vách",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Công việc tầng hai"
+    ]
   },
   {
     "id": "prescan-1793809929092-1ola",
@@ -62730,7 +62784,7 @@
     "termEnZh": "Amorphous",
     "translationVi": "Vô định hình",
     "category": "Kỹ năng / Chức năng",
-    "description": "Đặc tính bị động của các sinh vật thân nhão như Ooze, Slime và Mimic: cơ thể không cố định hình dạng nên có thể lách qua kẽ hẹp, khó bị trói buộc hay bẻ gãy. Thường đi kèm khả năng kháng hiệu ứng vật lý nhắm vào cấu trúc cơ thể.",
+    "description": "Kỹ năng nội tại của các sinh vật thân nhão như Ooze, Slime và Mimic: cơ thể không cố định hình dạng nên có thể lách qua kẽ hẹp, khó bị trói buộc hay bẻ gãy. Thường đi kèm khả năng kháng hiệu ứng vật lý nhắm vào cấu trúc cơ thể.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Vô định hình",
     "hostileVi": "Vô định hình",
@@ -63690,10 +63744,10 @@
   {
     "id": "prescan-1793811241244-wa3h",
     "termEnZh": "Narrator",
-    "translationVi": "Người dẫn chuyện",
+    "translationVi": "Người dẫn truyện",
     "friendlyVi": "Giọng Dẫn Truyện",
     "hostileVi": "Giọng vô hình lắm lời",
-    "indifferentVi": "Người dẫn chuyện",
+    "indifferentVi": "Người dẫn truyện",
     "category": "Nhân vật",
     "description": "Nhãn người nói của giọng kể chuyện bao trùm toàn bộ Baldur's Gate 3, thuật lại kết quả đổ xúc xắc, mô tả cảnh vật và nội tâm nhân vật. Không phải NPC đối thoại trực tiếp nên thường chỉ dùng cách gọi trung tính 'Người Dẫn Truyện' trong phụ đề và bản dịch.",
     "addedAt": "Pre-Scan Engine",
@@ -65099,12 +65153,12 @@
     "category": "Kỹ năng / Chức năng",
     "description": "Nhóm năng lực illithid được mở khóa thông qua ấu trùng trong não nhân vật.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Năng lực nòng nọc",
-    "hostileVi": "Năng lực nòng nọc",
-    "indifferentVi": "Năng lực nòng nọc",
+    "friendlyVi": "Năng lực ấu trùng",
+    "hostileVi": "Năng lực ấu trùng",
+    "indifferentVi": "Năng lực ấu trùng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793894331970-jlhj",
@@ -65433,7 +65487,7 @@
     "termEnZh": "Dexterity Check",
     "translationVi": "Kiểm tra khéo léo",
     "category": "Kỹ năng / Chức năng",
-    "description": "Cơ chế Ability Check theo chỉ số Dexterity trong D&D 5e: tung d20 cộng chỉ số điều chỉnh để vượt Độ Khó (DC). Dùng cho leo trèo, giữ thăng bằng, tháo bẫy, trộm đồ và các thao tác đòi hỏi nhanh nhẹn.",
+    "description": "Cơ chế Ability Check theo chỉ số Dexterity trong D&D 5e: tung d20 cộng hệ số điều chỉnh để vượt Độ Khó (DC). Dùng cho leo trèo, giữ thăng bằng, tháo bẫy, trộm đồ và các thao tác đòi hỏi nhanh nhẹn.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Kiểm tra khéo léo",
     "hostileVi": "Kiểm tra khéo léo",
@@ -66043,16 +66097,19 @@
   {
     "id": "prescan-1793895009425-ni7p",
     "termEnZh": "Baldurian",
-    "translationVi": "Người Baldur",
-    "friendlyVi": "Người Baldur",
-    "hostileVi": "Đồ Baldur",
-    "indifferentVi": "Người đến từ Baldur's Gate",
+    "translationVi": "Người Baldur's Gate",
+    "friendlyVi": "Người Baldur's Gate",
+    "hostileVi": "Đồ dân Baldur's Gate",
+    "indifferentVi": "Người Baldur's Gate",
     "category": "Xưng hô / Thành ngữ",
     "description": "Danh từ chỉ người đến từ Baldur's Gate; cách gọi mang tính mô tả, không phải tên một phe phái.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Người Baldur"
+    ]
   },
   {
     "id": "prescan-1793895009425-gq5t",
@@ -66412,18 +66469,19 @@
   {
     "id": "prescan-1793895263665-rtn7",
     "termEnZh": "Radiant Vulnerability",
-    "translationVi": "Dễ bị tổn thương bởi sát thương ánh sáng",
+    "translationVi": "Dễ bị tổn thương bởi sát thương thánh quang",
     "category": "Kỹ năng / Chức năng",
     "description": "Trạng thái khiến mục tiêu chịu thêm sát thương thánh quang.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Dễ bị tổn thương bởi sát thương ánh sáng",
-    "hostileVi": "Dễ bị tổn thương bởi sát thương ánh sáng",
-    "indifferentVi": "Dễ bị tổn thương bởi sát thương ánh sáng",
+    "friendlyVi": "Dễ bị tổn thương bởi sát thương thánh quang",
+    "hostileVi": "Dễ bị tổn thương bởi sát thương thánh quang",
+    "indifferentVi": "Dễ bị tổn thương bởi sát thương thánh quang",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
-      "Dễ Bị Tổn Thương bởi Sát Thương Thánh Quang"
+      "Dễ Bị Tổn Thương bởi Sát Thương Thánh Quang",
+      "Dễ bị tổn thương bởi sát thương ánh sáng"
     ],
     "reviewNote": "QA v2: hanviet"
   },
@@ -66486,30 +66544,36 @@
   {
     "id": "prescan-1793895263665-iv59",
     "termEnZh": "Piercing Vulnerability",
-    "translationVi": "Dễ bị tổn thương bởi sát thương xuyên phá",
+    "translationVi": "Dễ bị tổn thương bởi sát thương đâm",
     "category": "Kỹ năng / Chức năng",
     "description": "Trạng thái khiến mục tiêu chịu thêm sát thương đâm.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Dễ bị tổn thương bởi sát thương xuyên phá",
-    "hostileVi": "Dễ bị tổn thương bởi sát thương xuyên phá",
-    "indifferentVi": "Dễ bị tổn thương bởi sát thương xuyên phá",
+    "friendlyVi": "Dễ bị tổn thương bởi sát thương đâm",
+    "hostileVi": "Dễ bị tổn thương bởi sát thương đâm",
+    "indifferentVi": "Dễ bị tổn thương bởi sát thương đâm",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Dễ bị tổn thương bởi sát thương xuyên phá"
+    ]
   },
   {
     "id": "prescan-1793895263665-y9s9",
     "termEnZh": "Bludgeoning Vulnerability",
-    "translationVi": "Dễ bị tổn thương bởi sát thương đập bầm",
+    "translationVi": "Dễ bị tổn thương bởi sát thương đập",
     "category": "Kỹ năng / Chức năng",
     "description": "Trạng thái khiến mục tiêu chịu thêm sát thương đập.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Dễ bị tổn thương bởi sát thương đập bầm",
-    "hostileVi": "Dễ bị tổn thương bởi sát thương đập bầm",
-    "indifferentVi": "Dễ bị tổn thương bởi sát thương đập bầm",
+    "friendlyVi": "Dễ bị tổn thương bởi sát thương đập",
+    "hostileVi": "Dễ bị tổn thương bởi sát thương đập",
+    "indifferentVi": "Dễ bị tổn thương bởi sát thương đập",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Dễ bị tổn thương bởi sát thương đập bầm"
+    ]
   },
   {
     "id": "prescan-1793895263665-gj5x",
@@ -66528,16 +66592,19 @@
   {
     "id": "prescan-1793895263665-awdo",
     "termEnZh": "Thunder Vulnerability",
-    "translationVi": "Dễ bị tổn thương bởi sát thương sấm sét",
+    "translationVi": "Dễ bị tổn thương bởi sát thương sấm",
     "category": "Kỹ năng / Chức năng",
     "description": "Trạng thái khiến mục tiêu chịu thêm sát thương sấm sét.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Dễ bị tổn thương bởi sát thương sấm sét",
-    "hostileVi": "Dễ bị tổn thương bởi sát thương sấm sét",
-    "indifferentVi": "Dễ bị tổn thương bởi sát thương sấm sét",
+    "friendlyVi": "Dễ bị tổn thương bởi sát thương sấm",
+    "hostileVi": "Dễ bị tổn thương bởi sát thương sấm",
+    "indifferentVi": "Dễ bị tổn thương bởi sát thương sấm",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Dễ bị tổn thương bởi sát thương sấm sét"
+    ]
   },
   {
     "id": "prescan-1793895263665-u846",
@@ -66570,30 +66637,36 @@
   {
     "id": "prescan-1793895263665-qli9",
     "termEnZh": "Lightning Vulnerability",
-    "translationVi": "Dễ bị tổn thương bởi sát thương sấm chớp",
+    "translationVi": "Dễ bị tổn thương bởi sát thương sét",
     "category": "Kỹ năng / Chức năng",
     "description": "Trạng thái khiến mục tiêu chịu thêm sát thương sấm chớp.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Dễ bị tổn thương bởi sát thương sấm chớp",
-    "hostileVi": "Dễ bị tổn thương bởi sát thương sấm chớp",
-    "indifferentVi": "Dễ bị tổn thương bởi sát thương sấm chớp",
+    "friendlyVi": "Dễ bị tổn thương bởi sát thương sét",
+    "hostileVi": "Dễ bị tổn thương bởi sát thương sét",
+    "indifferentVi": "Dễ bị tổn thương bởi sát thương sét",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Dễ bị tổn thương bởi sát thương sấm chớp"
+    ]
   },
   {
     "id": "prescan-1793895263665-gjdm",
     "termEnZh": "Cold Vulnerability",
-    "translationVi": "Dễ bị tổn thương bởi sát thương băng giá",
+    "translationVi": "Dễ bị tổn thương bởi sát thương băng",
     "category": "Kỹ năng / Chức năng",
     "description": "Trạng thái khiến mục tiêu chịu thêm sát thương băng.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Dễ bị tổn thương bởi sát thương băng giá",
-    "hostileVi": "Dễ bị tổn thương bởi sát thương băng giá",
-    "indifferentVi": "Dễ bị tổn thương bởi sát thương băng giá",
+    "friendlyVi": "Dễ bị tổn thương bởi sát thương băng",
+    "hostileVi": "Dễ bị tổn thương bởi sát thương băng",
+    "indifferentVi": "Dễ bị tổn thương bởi sát thương băng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Dễ bị tổn thương bởi sát thương băng giá"
+    ]
   },
   {
     "id": "prescan-1793895293732-3rqv",
@@ -66646,16 +66719,19 @@
   {
     "id": "prescan-1793895307674-shtj",
     "termEnZh": "Strongheart",
-    "translationVi": "Quả cảm",
-    "friendlyVi": "Quả cảm",
-    "hostileVi": "Tên Halfling Quả Cảm",
-    "indifferentVi": "Quả cảm",
+    "translationVi": "Halfling quả cảm",
+    "friendlyVi": "Halfling quả cảm",
+    "hostileVi": "Tên Halfling quả cảm",
+    "indifferentVi": "Halfling quả cảm",
     "category": "Xưng hô / Thành ngữ",
     "description": "Phân nhánh chủng tộc Halfling trong D&D 5e; dùng để chỉ một nhân vật thuộc nhánh này.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Quả cảm"
+    ]
   },
   {
     "id": "prescan-1793895307674-k9u1",
@@ -66759,12 +66835,12 @@
     "category": "Vật phẩm",
     "description": "Thuốc độc chế từ ấu trùng Illithid, liên quan tới chuỗi nhiệm vụ biến đổi ký sinh trong não nhân vật. Giữ thuật ngữ 'Ấu Trùng' thống nhất với Tadpole trong thư viện.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Thuốc cường hóa nòng nọc",
-    "hostileVi": "Thuốc cường hóa nòng nọc",
-    "indifferentVi": "Thuốc cường hóa nòng nọc",
+    "friendlyVi": "Thuốc cường hóa ấu trùng",
+    "hostileVi": "Thuốc cường hóa ấu trùng",
+    "indifferentVi": "Thuốc cường hóa ấu trùng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793895354763-kos4",
@@ -67949,16 +68025,19 @@
   {
     "id": "prescan-1793896325801-9w89",
     "termEnZh": "Passive Feature",
-    "translationVi": "Đặc tính bị động",
+    "translationVi": "Kỹ năng nội tại",
     "category": "Kỹ năng / Chức năng",
     "description": "Nhãn giao diện dành cho năng lực luôn hoạt động hoặc không cần kích hoạt trực tiếp; không phải tên một phép hay lớp nhân vật cụ thể.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Đặc tính bị động",
-    "hostileVi": "Đặc tính bị động",
-    "indifferentVi": "Đặc tính bị động",
+    "friendlyVi": "Kỹ năng nội tại",
+    "hostileVi": "Kỹ năng nội tại",
+    "indifferentVi": "Kỹ năng nội tại",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-03 (Tooltip Terms QA)",
+    "deprecatedVi": [
+      "Đặc tính bị động"
+    ]
   },
   {
     "id": "prescan-1793896325801-jo4x",
@@ -68145,7 +68224,7 @@
     "termEnZh": "Halfling Luck",
     "translationVi": "Vận may Halfling",
     "category": "Kỹ năng / Chức năng",
-    "description": "Đặc tính chủng tộc của Halfling theo D&D 5e: khi xúc xắc d20 ra mặt 1 trong đòn tấn công, kiểm tra năng lực hoặc cứu nguy, nhân vật được đổ lại và dùng kết quả mới. Dịch cố định làm đặc tính bị động, không chuyển thành động từ.",
+    "description": "Đặc tính chủng tộc của Halfling theo D&D 5e: khi xúc xắc d20 ra mặt 1 trong đòn tấn công, kiểm tra năng lực hoặc cứu nguy, nhân vật được đổ lại và dùng kết quả mới. Dịch cố định làm kỹ năng nội tại, không chuyển thành động từ.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Vận may Halfling",
     "hostileVi": "Vận may Halfling",
@@ -68474,16 +68553,19 @@
   {
     "id": "prescan-1793896567145-dhqu",
     "termEnZh": "Tempestuous Magic: Flight",
-    "translationVi": "Ma thuật cuồng phong: Bay lượn",
+    "translationVi": "Phép thuật bão tố: Bay lượn",
     "category": "Kỹ năng / Chức năng",
     "description": "Năng lực lớp Phù thủy cho phép bay trong thời gian ngắn sau khi thi triển phép.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Ma thuật cuồng phong: Bay lượn",
-    "hostileVi": "Ma thuật cuồng phong: Bay lượn",
-    "indifferentVi": "Ma thuật cuồng phong: Bay lượn",
+    "friendlyVi": "Phép thuật bão tố: Bay lượn",
+    "hostileVi": "Phép thuật bão tố: Bay lượn",
+    "indifferentVi": "Phép thuật bão tố: Bay lượn",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Ma thuật cuồng phong: Bay lượn"
+    ]
   },
   {
     "id": "prescan-1793896567145-7kru",
@@ -71006,14 +71088,14 @@
     "termEnZh": "Armour of Landfall",
     "translationVi": "Giáp chạm đất",
     "category": "Vật phẩm",
-    "description": "Bộ giáp có tên riêng, gợi điển tích cuộc đổ bộ lập nên vùng Bờ Kiếm. Dịch theo nghĩa lore, không phiên âm.",
+    "description": "Bộ giáp có tên riêng, gợi điển tích cuộc đổ bộ lập nên vùng Bờ Biển Kiếm. Dịch theo nghĩa lore, không phiên âm.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Giáp chạm đất",
     "hostileVi": "Giáp chạm đất",
     "indifferentVi": "Giáp chạm đất",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C+E Sync)",
     "deprecatedVi": [
       "Giáp đổ bộ"
     ]
@@ -71054,14 +71136,14 @@
     "termEnZh": "Electrified Blood",
     "translationVi": "Máu nhiễm điện",
     "category": "Kỹ năng / Chức năng",
-    "description": "Trạng thái khiến dòng máu mục tiêu dẫn điện, gây sát thương Lôi Điện lan sang kẻ đánh cận chiến hoặc khuếch đại đòn điện nhận vào.",
+    "description": "Trạng thái khiến dòng máu mục tiêu dẫn điện, gây sát thương sét lan sang kẻ đánh cận chiến hoặc khuếch đại đòn điện nhận vào.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Máu nhiễm điện",
     "hostileVi": "Máu nhiễm điện",
     "indifferentVi": "Máu nhiễm điện",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793898346004-o0f5",
@@ -72291,7 +72373,7 @@
     "termEnZh": "Tenacity",
     "translationVi": "Kiên trì",
     "category": "Kỹ năng / Chức năng",
-    "description": "Hành động vũ khí (Weapon Action) dành cho vũ khí cùn như Club và Mace: ngay cả khi Attack Roll trượt, đòn đánh vẫn gây sát thương bằng chỉ số điều chỉnh Sức Mạnh. Tiêu hao Weapon Action Point, cần mở khóa thông qua thành thạo loại vũ khí tương ứng.",
+    "description": "Hành động vũ khí (Weapon Action) dành cho vũ khí cùn như Club và Mace: ngay cả khi Attack Roll trượt, đòn đánh vẫn gây sát thương bằng hệ số điều chỉnh Sức Mạnh. Tiêu hao Weapon Action Point, cần mở khóa thông qua thành thạo loại vũ khí tương ứng.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Kiên trì",
     "hostileVi": "Kiên trì",
@@ -74917,11 +74999,11 @@
     "hostileVi": "lão công tước",
     "indifferentVi": "vị Công Tước",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Danh hiệu quý tộc cai trị thành Baldur's Gate. Trong BG3, cách gọi tắt này gần như luôn chỉ Đại Công Tước Ulder Ravengard, thống soái Flaming Fist bị Giáo Phái Absolute bắt giữ và biến thành True Soul ở Moonrise Towers. Thuộc hạ Flaming Fist gọi kính cẩn là Ngài Công Tước, kẻ thù dùng giọng khinh mạn.",
+    "description": "Danh hiệu quý tộc cai trị thành Baldur's Gate. Trong BG3, cách gọi tắt này gần như luôn chỉ Đại Công Tước Ulder Ravengard, thống soái Flaming Fist bị Giáo Phái Absolute bắt giữ và biến thành True Soul ở Moonrise Towers. Binh sĩ Nắm Đấm Lửa gọi kính cẩn là Ngài Công Tước, kẻ thù dùng giọng khinh mạn.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Công Tước (chỉ Đại Công Tước Ulder Ravengard)"
     ],
@@ -75607,16 +75689,19 @@
   {
     "id": "prescan-1793900503366-nncw",
     "termEnZh": "Bolstering Magic: Boon",
-    "translationVi": "Phép tăng cường: Ơn huệ",
+    "translationVi": "Phép thuật tăng cường: Ơn huệ",
     "category": "Kỹ năng / Chức năng",
     "description": "Phép thuật hỗ trợ (Buff) cấp cho đồng minh hiệu ứng Boon - tăng cường sức mạnh tạm thời qua bonus vào kiểm định hoặc tấn công. Thuộc nhóm phép tăng cường (Bolstering) trong cơ chế D&D 5e.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Phép tăng cường: Ơn huệ",
-    "hostileVi": "Phép tăng cường: Ơn huệ",
-    "indifferentVi": "Phép tăng cường: Ơn huệ",
+    "friendlyVi": "Phép thuật tăng cường: Ơn huệ",
+    "hostileVi": "Phép thuật tăng cường: Ơn huệ",
+    "indifferentVi": "Phép thuật tăng cường: Ơn huệ",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Phép tăng cường: Ơn huệ"
+    ]
   },
   {
     "id": "prescan-1793900503366-qhti",
@@ -75826,12 +75911,12 @@
     "category": "Vật phẩm",
     "description": "Nguyên liệu giả kim bậc cao trong hệ thống bào chế của Baldur's Gate 3, thuộc nhóm Dịch axit, dùng để tổng hợp thuốc độc và chất phủ vũ khí mang năng lượng thần thánh. Giữ nguyên thuật ngữ 'Dịch axit' theo chuẩn giả kim đã thống nhất.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Vitriol chướng khí thần thánh",
-    "hostileVi": "Vitriol chướng khí thần thánh",
-    "indifferentVi": "Vitriol chướng khí thần thánh",
+    "friendlyVi": "Dịch axit chướng khí thần linh",
+    "hostileVi": "Dịch axit chướng khí thần linh",
+    "indifferentVi": "Dịch axit chướng khí thần linh",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": []
   },
   {
@@ -75953,12 +76038,12 @@
     "category": "Kỹ năng / Chức năng",
     "description": "Hiệu ứng/tùy chọn phát sinh từ việc mang Ấu Trùng Illithid, cho phép nhân vật đồng cảm và tạo liên kết tâm trí với kẻ cùng bị nhiễm ấu trùng trong hội thoại.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Đồng cảm nòng nọc",
-    "hostileVi": "Đồng cảm nòng nọc",
-    "indifferentVi": "Đồng cảm nòng nọc",
+    "friendlyVi": "Đồng cảm ấu trùng",
+    "hostileVi": "Đồng cảm ấu trùng",
+    "indifferentVi": "Đồng cảm ấu trùng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793900809919-jeov",
@@ -76769,15 +76854,15 @@
     "id": "prescan-1793901367611-gq1n",
     "termEnZh": "Flaming Fist Quartermaster",
     "translationVi": "Quản đốc hậu cần Nắm Đấm Lửa",
-    "friendlyVi": "Ngài Quản Đốc Thiết Quyền",
-    "hostileVi": "Gã quản kho Thiết Quyền béo bở",
+    "friendlyVi": "Ngài Quản Đốc Nắm Đấm Lửa",
+    "hostileVi": "Gã quản kho Nắm Đấm Lửa béo bở",
     "indifferentVi": "Viên quản đốc hậu cần của Nắm Đấm Lửa",
     "category": "Xưng hô / Thành ngữ",
     "description": "Chức vụ trong lực lượng Flaming Fist của Baldur's Gate, phụ trách quân nhu và giao dịch trang bị. Dùng làm tên hiển thị khi tương tác buôn bán; giữ cấu trúc 'Quản Đốc + tên phe' để đồng nhất với Quartermaster Talli.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793901367611-ig2r",
@@ -77907,12 +77992,12 @@
     "category": "Vật phẩm",
     "description": "Nguyên liệu giả kim bậc trung, chiết từ Hoa Trúc Đào qua công đoạn chiết xuất Dịch axit. Dùng ở Bàn Giả Kim để pha chế các loại thuốc độc và thuốc bôi độc tính. Giữ nguyên cấu trúc tên nguyên liệu để khớp hệ thống chế tác.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Vitriol hoa trúc đào",
-    "hostileVi": "Vitriol hoa trúc đào",
-    "indifferentVi": "Vitriol hoa trúc đào",
+    "friendlyVi": "Dịch axit trúc đào",
+    "hostileVi": "Dịch axit trúc đào",
+    "indifferentVi": "Dịch axit trúc đào",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": []
   },
   {
@@ -78028,14 +78113,14 @@
     "termEnZh": "Flaming Fist Duty Officer",
     "translationVi": "Sĩ quan trực ban Nắm Đấm Lửa",
     "friendlyVi": "Sĩ quan trực ban",
-    "hostileVi": "Lũ trực ban Thiết Quyền",
+    "hostileVi": "Lũ trực ban Nắm Đấm Lửa",
     "indifferentVi": "Viên sĩ quan trực ban của Nắm Đấm Lửa",
     "category": "Xưng hô / Thành ngữ",
     "description": "Chức danh trong lực lượng Nắm Đấm Lửa, người tiếp nhận báo cáo và đơn trình tại trạm gác. Thường xuất hiện ở đầu thư tín và công văn quân vụ.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793902312753-wv3s",
@@ -78776,18 +78861,18 @@
   {
     "id": "prescan-1793902773900-qq8w",
     "termEnZh": "Tempestuous Magic: Avoidance",
-    "translationVi": "Ma thuật bão tố: Né tránh",
+    "translationVi": "Phép thuật bão tố: Né tránh",
     "category": "Kỹ năng / Chức năng",
     "description": "Biến thể của năng lực Tempestuous Magic thuộc Sorcerer dòng Storm, dùng Bonus Action để bay vọt lên giúp rút khỏi tầm đánh mà không bị tấn công cơ hội.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Ma thuật bão tố: Né tránh",
-    "hostileVi": "Ma thuật bão tố: Né tránh",
-    "indifferentVi": "Ma thuật bão tố: Né tránh",
+    "friendlyVi": "Phép thuật bão tố: Né tránh",
+    "hostileVi": "Phép thuật bão tố: Né tránh",
+    "indifferentVi": "Phép thuật bão tố: Né tránh",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Phép Thuật Bão Tố: Né Tránh"
+      "Ma thuật bão tố: Né tránh"
     ],
     "reviewNote": "QA v2: thong_nhat"
   },
@@ -78992,11 +79077,11 @@
     "hostileVi": "Thằng Gur Zambomba",
     "indifferentVi": "Người Gur tên Zambomba",
     "category": "Nhân vật",
-    "description": "NPC thợ săn thuộc tộc Gur, xuất hiện ở khu trại ven Đường Trỗi Dậy (Risen Road) trong Hồi 1, thường bàn chuyện truy sát yêu ma. Tên riêng giữ nguyên, chỉ thay đổi tiền tố xưng hô theo thái độ hội thoại.",
+    "description": "NPC thợ săn thuộc tộc Gur, xuất hiện ở khu trại ven Đường Trỗi Dậy (Risen Road) trong Hồi 1, thường bàn chuyện truy sát quái vật. Tên riêng giữ nguyên, chỉ thay đổi tiền tố xưng hô theo thái độ hội thoại.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793903009855-9ny7",
@@ -80032,11 +80117,11 @@
     "hostileVi": "Con mụ Olodan",
     "indifferentVi": "Người tên Olodan",
     "category": "Nhân vật",
-    "description": "NPC nữ nắm vai trò cấp trên, được thuộc hạ gọi kèm danh hiệu Mistress thể hiện quan hệ phục tùng - thường gặp trong hàng ngũ tín đồ Shar và các tổ chức có thứ bậc nghiêm ngặt. Giữ tên riêng, chỉ dịch danh hiệu.",
+    "description": "NPC nữ nắm vai trò cấp trên, được cấp dưới gọi kèm danh hiệu Mistress thể hiện quan hệ phục tùng - thường gặp trong hàng ngũ tín đồ Shar và các tổ chức có thứ bậc nghiêm ngặt. Giữ tên riêng, chỉ dịch danh hiệu.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793903780977-w3f4",
@@ -84098,15 +84183,15 @@
     "id": "prescan-1793907618133-sjql",
     "termEnZh": "Flaming Fist Archer",
     "translationVi": "Cung thủ Nắm Đấm Lửa",
-    "friendlyVi": "Cung thủ Vệ Quyền",
-    "hostileVi": "Lũ bắn cung của Thiết Quyền",
+    "friendlyVi": "Cung thủ Nắm Đấm Lửa",
+    "hostileVi": "Lũ bắn cung Nắm Đấm Lửa",
     "indifferentVi": "Cung thủ thuộc Nắm Đấm Lửa",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Đơn vị tác chiến tầm xa của Flaming Fist, lực lượng quân sự giữ trật tự tại Baldur's Gate và vùng Bờ Kiếm. Xuất hiện ở Rivington, Wyrm's Rock và Hạ Thành. Khi thân thiện gọi là 'cung thủ Vệ Quyền'; khi đối địch dùng sắc thái khinh miệt 'lũ bắn cung của Thiết Quyền'.",
+    "description": "Đơn vị tác chiến tầm xa của Flaming Fist, lực lượng quân sự giữ trật tự tại Baldur's Gate và vùng Bờ Biển Kiếm. Xuất hiện ở Rivington, Wyrm's Rock và Hạ Thành. Khi thân thiện gọi là 'cung thủ Nắm Đấm Lửa'; khi đối địch dùng sắc thái khinh miệt 'lũ bắn cung Nắm Đấm Lửa'.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793907618133-3oxc",
@@ -84288,7 +84373,7 @@
     "termEnZh": "Cindersnap Reflexes",
     "translationVi": "Phản xạ chớp than",
     "category": "Kỹ năng / Chức năng",
-    "description": "Đặc tính bị động, trạng thái mang chủ đề than lửa, giúp chủ nhân phản ứng nhanh nhạy hơn trước đòn tấn công. Tên xuất hiện trong mô tả vật phẩm hoặc bảng năng lực; khi dịch cần giữ hình ảnh tàn than bén lửa thay vì dịch thoát thành Phản Xạ Nhanh.",
+    "description": "Kỹ năng nội tại, trạng thái mang chủ đề than lửa, giúp chủ nhân phản ứng nhanh nhạy hơn trước đòn tấn công. Tên xuất hiện trong mô tả vật phẩm hoặc bảng năng lực; khi dịch cần giữ hình ảnh tàn than bén lửa thay vì dịch thoát thành Phản Xạ Nhanh.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Phản xạ chớp than",
     "hostileVi": "Phản xạ chớp than",
@@ -84674,18 +84759,19 @@
   {
     "id": "prescan-1793907982788-vzss",
     "termEnZh": "Planar Ally: Djinni",
-    "translationVi": "Đồng minh cõi khác: Djinni",
+    "translationVi": "Triệu hồi đồng minh cõi giới: Djinni",
     "category": "Kỹ năng / Chức năng",
     "description": "Biến thể của phép Đồng Minh Dị Giới, triệu hồi một djinni hỗ trợ chiến đấu.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Đồng minh cõi khác: Djinni",
-    "hostileVi": "Đồng minh cõi khác: Djinni",
-    "indifferentVi": "Đồng minh cõi khác: Djinni",
+    "friendlyVi": "Triệu hồi đồng minh cõi giới: Djinni",
+    "hostileVi": "Triệu hồi đồng minh cõi giới: Djinni",
+    "indifferentVi": "Triệu hồi đồng minh cõi giới: Djinni",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Đồng minh cõi ngoài: Djinni"
+      "Đồng minh cõi ngoài: Djinni",
+      "Đồng minh cõi khác: Djinni"
     ]
   },
   {
@@ -85302,16 +85388,19 @@
   {
     "id": "prescan-1793908495965-x3rj",
     "termEnZh": "Cave-In",
-    "translationVi": "Sập hang",
+    "translationVi": "Đống đá sập",
     "category": "Kỹ năng / Chức năng",
     "description": "Sự kiện môi trường kiểu cạm bẫy: vòm đá đổ sụp gây sát thương Bludgeoning diện rộng và có thể khiến mục tiêu Prone hoặc bị chôn vùi. Hay gặp ở Underdark, Grymforge và các đường hầm khai thác của Ironhand Gnomes.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Sập hang",
-    "hostileVi": "Sập hang",
-    "indifferentVi": "Sập hang",
+    "friendlyVi": "Đống đá sập",
+    "hostileVi": "Đống đá sập",
+    "indifferentVi": "Đống đá sập",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Sập hang"
+    ]
   },
   {
     "id": "prescan-1793908495965-h2t9",
@@ -86277,12 +86366,12 @@
     "category": "Vật phẩm",
     "description": "Nguyên liệu giả kim nhóm Dịch axit, chiết từ U Thối Rữa qua bàn giả kim. Dùng để pha chế thuốc độc và lớp phủ vũ khí; thuật ngữ thuần cơ chế chế tạo, không có sắc thái xưng hô.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Vitriol u thối rữa",
-    "hostileVi": "Vitriol u thối rữa",
-    "indifferentVi": "Vitriol u thối rữa",
+    "friendlyVi": "Dịch axit khối u thối rữa",
+    "hostileVi": "Dịch axit khối u thối rữa",
+    "indifferentVi": "Dịch axit khối u thối rữa",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": []
   },
   {
@@ -87326,14 +87415,14 @@
     "termEnZh": "Neverwinter",
     "translationVi": "Neverwinter",
     "category": "Địa danh",
-    "description": "Thành phố lớn ở Bờ Kiếm, được nhắc đến trong lời thoại; giữ nguyên tên địa danh.",
+    "description": "Thành phố lớn ở Bờ Biển Kiếm, được nhắc đến trong lời thoại; giữ nguyên tên địa danh.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Neverwinter",
     "hostileVi": "Neverwinter",
     "indifferentVi": "Neverwinter",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C+E Sync)"
   },
   {
     "id": "prescan-1793909841081-asnz",
@@ -88294,12 +88383,12 @@
     "category": "Kỹ năng / Chức năng",
     "description": "Giáo sĩ thuộc phân nhánh Light Domain, sử dụng ánh sáng và phép lửa. Phân biệt tên phân nhánh này với phép Light đã có trong thư viện. ([bg3.wiki](https://bg3.wiki/wiki/Cleric?utm_source=openai))",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Giáo sĩ miền ánh sáng",
-    "hostileVi": "Giáo sĩ miền ánh sáng",
-    "indifferentVi": "Giáo sĩ miền ánh sáng",
+    "friendlyVi": "Giáo sĩ Quyền năng Ánh Sáng",
+    "hostileVi": "Giáo sĩ Quyền năng Ánh Sáng",
+    "indifferentVi": "Giáo sĩ Quyền năng Ánh Sáng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Giáo sĩ Miền Ánh Sáng"
     ],
@@ -89320,44 +89409,53 @@
   {
     "id": "prescan-1793911093065-z4w9",
     "termEnZh": "Healing Immunity",
-    "translationVi": "Miễn nhiễm hồi phục",
+    "translationVi": "Miễn nhiễm hồi máu",
     "category": "Kỹ năng / Chức năng",
     "description": "Hiệu ứng ngăn mục tiêu nhận hồi phục từ phép thuật, kỹ năng hoặc vật phẩm.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Miễn nhiễm hồi phục",
-    "hostileVi": "Miễn nhiễm hồi phục",
-    "indifferentVi": "Miễn nhiễm hồi phục",
+    "friendlyVi": "Miễn nhiễm hồi máu",
+    "hostileVi": "Miễn nhiễm hồi máu",
+    "indifferentVi": "Miễn nhiễm hồi máu",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Miễn nhiễm hồi phục"
+    ]
   },
   {
     "id": "prescan-1793911093065-2qp3",
     "termEnZh": "Piercing Immunity",
-    "translationVi": "Miễn nhiễm sát thương xuyên phá",
+    "translationVi": "Miễn nhiễm sát thương đâm",
     "category": "Kỹ năng / Chức năng",
     "description": "Cơ chế miễn nhiễm hoàn toàn với sát thương đâm.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Miễn nhiễm sát thương xuyên phá",
-    "hostileVi": "Miễn nhiễm sát thương xuyên phá",
-    "indifferentVi": "Miễn nhiễm sát thương xuyên phá",
+    "friendlyVi": "Miễn nhiễm sát thương đâm",
+    "hostileVi": "Miễn nhiễm sát thương đâm",
+    "indifferentVi": "Miễn nhiễm sát thương đâm",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Miễn nhiễm sát thương xuyên phá"
+    ]
   },
   {
     "id": "prescan-1793911093065-d6vq",
     "termEnZh": "Bludgeoning Immunity",
-    "translationVi": "Miễn nhiễm sát thương đập bầm",
+    "translationVi": "Miễn nhiễm sát thương đập",
     "category": "Kỹ năng / Chức năng",
     "description": "Cơ chế miễn nhiễm hoàn toàn với sát thương đập.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Miễn nhiễm sát thương đập bầm",
-    "hostileVi": "Miễn nhiễm sát thương đập bầm",
-    "indifferentVi": "Miễn nhiễm sát thương đập bầm",
+    "friendlyVi": "Miễn nhiễm sát thương đập",
+    "hostileVi": "Miễn nhiễm sát thương đập",
+    "indifferentVi": "Miễn nhiễm sát thương đập",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Miễn nhiễm sát thương đập bầm"
+    ]
   },
   {
     "id": "prescan-1793911093065-ryxg",
@@ -89376,16 +89474,19 @@
   {
     "id": "prescan-1793911093065-a8nu",
     "termEnZh": "Thunder Immunity",
-    "translationVi": "Miễn nhiễm sát thương sấm sét",
+    "translationVi": "Miễn nhiễm sát thương sấm",
     "category": "Kỹ năng / Chức năng",
     "description": "Cơ chế miễn nhiễm với sát thương sấm sét trong chiến đấu.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Miễn nhiễm sát thương sấm sét",
-    "hostileVi": "Miễn nhiễm sát thương sấm sét",
-    "indifferentVi": "Miễn nhiễm sát thương sấm sét",
+    "friendlyVi": "Miễn nhiễm sát thương sấm",
+    "hostileVi": "Miễn nhiễm sát thương sấm",
+    "indifferentVi": "Miễn nhiễm sát thương sấm",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Miễn nhiễm sát thương sấm sét"
+    ]
   },
   {
     "id": "prescan-1793911093065-4l85",
@@ -89432,16 +89533,19 @@
   {
     "id": "prescan-1793911093065-xuqp",
     "termEnZh": "Cold Immunity",
-    "translationVi": "Miễn nhiễm sát thương lạnh",
+    "translationVi": "Miễn nhiễm sát thương băng",
     "category": "Kỹ năng / Chức năng",
     "description": "Khả năng vô hiệu hóa sát thương lạnh từ phép thuật, vũ khí hoặc môi trường.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Miễn nhiễm sát thương lạnh",
-    "hostileVi": "Miễn nhiễm sát thương lạnh",
-    "indifferentVi": "Miễn nhiễm sát thương lạnh",
+    "friendlyVi": "Miễn nhiễm sát thương băng",
+    "hostileVi": "Miễn nhiễm sát thương băng",
+    "indifferentVi": "Miễn nhiễm sát thương băng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "deprecatedVi": [
+      "Miễn nhiễm sát thương lạnh"
+    ]
   },
   {
     "id": "prescan-1793911093065-79jn",
@@ -89846,11 +89950,11 @@
     "hostileVi": "lũ tín đồ bóng tối",
     "indifferentVi": "những Tín Đồ Bóng Tối của Shar",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Nhóm tu sĩ - pháp sư phụng sự Shar, tu luyện phép thuật bóng tối và phục vụ dưới trướng Kẻ Mang Màn Đêm, cùng hàng ngũ với Dark Justiciar. Cấp bậc 'Adept' tương đồng với NPC Adept Ghulen. Đồng đạo gọi kèm kính ngữ 'các vị'; phe thù địch gọi là 'lũ'; trung lập dùng Môn Đồ Bóng Tối.",
+    "description": "Nhóm tu sĩ - pháp sư phụng sự Shar, rèn luyện phép thuật bóng tối và phục vụ dưới trướng Kẻ Mang Màn Đêm, cùng hàng ngũ với Dark Justiciar. Cấp bậc 'Adept' tương đồng với NPC Adept Ghulen. Đồng đạo gọi kèm kính ngữ 'các vị'; phe thù địch gọi là 'lũ'; trung lập dùng Môn Đồ Bóng Tối.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793911408145-fzlu",
@@ -90803,14 +90907,14 @@
     "termEnZh": "Jolted",
     "translationVi": "Tê giật",
     "category": "Kỹ năng / Chức năng",
-    "description": "Trạng thái (Condition) do hiệu ứng điện gây ra, khiến mục tiêu chịu bất lợi hoặc sát thương Lôi điện bổ sung khi bị đánh tiếp theo.",
+    "description": "Trạng thái (Condition) do hiệu ứng điện gây ra, khiến mục tiêu chịu bất lợi hoặc sát thương sét bổ sung khi bị đánh tiếp theo.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Tê giật",
     "hostileVi": "Tê giật",
     "indifferentVi": "Tê giật",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Bị giật điện"
     ]
@@ -91503,10 +91607,10 @@
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Trung Tâm Cấy Ấu Trùng",
     "hostileVi": "Trung Tâm Cấy Ấu Trùng",
-    "indifferentVi": "Trung Tâm Cấy Nòng Nọc",
+    "indifferentVi": "Trung Tâm Cấy Ấu Trùng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Trung tâm Cấy Nòng Nọc"
     ],
@@ -92022,14 +92126,14 @@
     "termEnZh": "Minions of Chaos",
     "translationVi": "Tay sai hỗn loạn",
     "category": "Kỹ năng / Chức năng",
-    "description": "Hiệu ứng triệu hồi thuộc hệ Hỗn Loạn (Chaos) trong D&D 5e và Baldur's Gate 3, gắn với Wild Magic của Sorcerer: gọi ra sinh vật không chịu kiểm soát của người thi triển. Dịch 'Minions' là 'Thuộc Hạ' để phân biệt với 'Summon' (Triệu Hồi) đã chuẩn hóa.",
+    "description": "Hiệu ứng triệu hồi thuộc hệ Hỗn Loạn (Chaos) trong D&D 5e và Baldur's Gate 3, gắn với Wild Magic của Sorcerer: gọi ra sinh vật không chịu kiểm soát của người thi triển. Dịch 'Minions' là 'Tay sai' để phân biệt với 'Summon' (Triệu Hồi) đã chuẩn hóa.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Tay sai hỗn loạn",
     "hostileVi": "Tay sai hỗn loạn",
     "indifferentVi": "Tay sai hỗn loạn",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793912887048-8thm",
@@ -92570,16 +92674,19 @@
   {
     "id": "prescan-1793913439840-w766",
     "termEnZh": "Tiger Piercings",
-    "translationVi": "Khuyên tai hổ",
+    "translationVi": "Khuyên hình hổ",
     "category": "Vật phẩm",
     "description": "Trang sức có tên riêng, phụ kiện tai mang hiệu ứng nhỏ; xuất hiện trong kho trang bị ngẫu nhiên.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Khuyên tai hổ",
-    "hostileVi": "Khuyên tai hổ",
-    "indifferentVi": "Khuyên tai hổ",
+    "friendlyVi": "Khuyên hình hổ",
+    "hostileVi": "Khuyên hình hổ",
+    "indifferentVi": "Khuyên hình hổ",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Khuyên tai hổ"
+    ]
   },
   {
     "id": "prescan-1793913439840-e789",
@@ -93306,18 +93413,19 @@
   {
     "id": "prescan-1793913885531-5fo3",
     "termEnZh": "Blackstaff",
-    "translationVi": "Trượng blackstaff",
+    "translationVi": "Vang Blackstaff",
     "category": "Vật phẩm",
-    "description": "Tên riêng của cây quyền trượng Blackstaff trong bối cảnh Forgotten Realms; dịch danh xưng, không nhầm với một tổ chức hay địa danh.",
+    "description": "Loại rượu vang nổi tiếng có nguồn gốc từ Waterdeep trong Baldur's Gate 3 (đặt theo tên danh hiệu Blackstaff; trong game hiển thị là vật phẩm đồ uống 'Vang Blackstaff').",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Trượng blackstaff",
-    "hostileVi": "Trượng blackstaff",
-    "indifferentVi": "Trượng blackstaff",
+    "friendlyVi": "Vang Blackstaff",
+    "hostileVi": "Vang Blackstaff",
+    "indifferentVi": "Vang Blackstaff",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
-      "Gậy Đen"
+      "Gậy Đen",
+      "Trượng blackstaff"
     ],
     "reviewNote": "QA v2: ten_rieng"
   },
@@ -93488,14 +93596,14 @@
     "termEnZh": "Flaming Fist Cuirass",
     "translationVi": "Giáp thân Nắm Đấm Lửa",
     "category": "Vật phẩm",
-    "description": "Giáp ngực kim loại thuộc quân trang chuẩn của lực lượng Nắm Đấm Lửa (Flaming Fist) - đội quân trị an Thành Baldur's Gate. Xuất hiện trên xác binh sĩ, trong doanh trại Wyrm's Rock và các kho quân nhu; mặc bộ giáp này có thể khiến lính Thiết Quyền hoặc dân thành phố phản ứng khác đi. Giữ nguyên danh xưng phe phái 'Nắm Đấm Lửa' khi dịch tên trang bị.",
+    "description": "Giáp ngực kim loại thuộc quân trang chuẩn của lực lượng Nắm Đấm Lửa (Flaming Fist) - đội quân trị an Thành Baldur's Gate. Xuất hiện trên xác binh sĩ, trong doanh trại Wyrm's Rock và các kho quân nhu; mặc bộ giáp này có thể khiến lính Nắm Đấm Lửa hoặc dân thành phố phản ứng khác đi. Giữ nguyên danh xưng phe phái 'Nắm Đấm Lửa' khi dịch tên trang bị.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Giáp thân Nắm Đấm Lửa",
     "hostileVi": "Giáp thân Nắm Đấm Lửa",
     "indifferentVi": "Giáp thân Nắm Đấm Lửa",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Giáp Ngực Nắm Đấm Lửa",
       "Giáp ngực lính Nắm Đấm Lửa"
@@ -95996,7 +96104,7 @@
     "termEnZh": "Strength in Numbers",
     "translationVi": "Sức mạnh đám đông",
     "category": "Kỹ năng / Chức năng",
-    "description": "Đặc tính bị động cộng thêm sức mạnh cho sinh vật khi có đồng minh đứng sát bên, hiệu ứng tăng dần theo số lượng kẻ vây quanh. Thường thấy ở các toán goblin, gnoll và lính phàm của Cult of the Absolute, nên tách nhóm địch trước khi giao chiến để triệt tiêu lợi thế.",
+    "description": "Kỹ năng nội tại cộng thêm sức mạnh cho sinh vật khi có đồng minh đứng sát bên, hiệu ứng tăng dần theo số lượng kẻ vây quanh. Thường thấy ở các toán goblin, gnoll và lính phàm của Cult of the Absolute, nên tách nhóm địch trước khi giao chiến để triệt tiêu lợi thế.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Sức mạnh đám đông",
     "hostileVi": "Sức mạnh đám đông",
@@ -97356,14 +97464,14 @@
     "termEnZh": "Bryanne",
     "translationVi": "Bryanne",
     "friendlyVi": "Vệ quyền Bryanne",
-    "hostileVi": "Con chó săn Thiết Quyền Bryanne",
-    "indifferentVi": "Lính Thiết Quyền Bryanne",
+    "hostileVi": "Con chó săn Nắm Đấm Lửa Bryanne",
+    "indifferentVi": "Lính Nắm Đấm Lửa Bryanne",
     "category": "Nhân vật",
     "description": "NPC đặc danh thuộc lực lượng Nắm Đấm Lửa, đội quân trị an của Baldur's Gate. Tên riêng giữ nguyên, chỉ dịch cấp bậc phía trước. Khi thân thiện gọi theo cấp bậc tôn trọng 'Vệ quyền Bryanne'; khi thù địch dùng lối mắng nhiếc dành cho tay sai của Steel Watch và Gortash.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Bryanne (lính Nắm Đấm Lửa)"
     ],
@@ -97916,14 +98024,14 @@
     "termEnZh": "Way of the Profane Ki",
     "translationVi": "Con đường khí ô uế",
     "category": "Kỹ năng / Chức năng",
-    "description": "Tên một nhánh tu luyện của Monk, nhấn mạnh việc vận dụng khí theo hướng tà dị; không phải tên phân nhánh Monk chuẩn trong BG3.",
+    "description": "Tên một nhánh rèn luyện của Tu sĩ (Monk), nhấn mạnh việc vận dụng khí theo hướng tà dị; không phải tên phân nhánh Monk chuẩn trong BG3.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Con đường khí ô uế",
     "hostileVi": "Con đường khí ô uế",
     "indifferentVi": "Con đường khí ô uế",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Đạo Khí Uế Tạp"
     ],
@@ -99931,12 +100039,12 @@
     "category": "Kỹ năng / Chức năng",
     "description": "Năng lực Ấu Trùng Illithid dùng quyền năng tâm trí để can thiệp hoặc chiếm quyền kiểm soát. Dùng như tên năng lực, không dịch thành tên vật phẩm.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Chiếm đoạt nòng nọc",
-    "hostileVi": "Chiếm đoạt nòng nọc",
-    "indifferentVi": "Chiếm đoạt nòng nọc",
+    "friendlyVi": "Chiếm đoạt ấu trùng",
+    "hostileVi": "Chiếm đoạt ấu trùng",
+    "indifferentVi": "Chiếm đoạt ấu trùng",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793918970233-gezi",
@@ -101149,11 +101257,11 @@
     "hostileVi": "tay sai của Đấng Tuyệt Đối",
     "indifferentVi": "một đặc vụ của Đấng Tuyệt Đối",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Danh hiệu dành cho thuộc hạ thi hành mệnh lệnh của Cult of the Absolute, đứng dưới True Soul. Gặp ở Goblin Camp, Moonrise Towers và mạng lưới nội gián trong thành. Khi nhập vai tín đồ thì dùng sắc thái tôn kính, khi đối đầu thì hạ thành \"tay sai\".",
+    "description": "Danh hiệu dành cho cấp dưới thi hành mệnh lệnh của Cult of the Absolute, đứng dưới True Soul. Gặp ở Goblin Camp, Moonrise Towers và mạng lưới nội gián trong thành. Khi nhập vai tín đồ thì dùng sắc thái tôn kính, khi đối đầu thì hạ thành \"tay sai\".",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C+E Sync)"
   },
   {
     "id": "prescan-1793919991380-peul",
@@ -101634,7 +101742,7 @@
     "termEnZh": "Antimagic Susceptibility",
     "translationVi": "Nhược điểm phản pháp",
     "category": "Kỹ năng / Chức năng",
-    "description": "Đặc tính bị động của các tạo vật sinh ra từ phép thuật như Animated Armour hay Helmed Horror: khi hứng Dispel Magic hoặc bước vào vùng Antimagic Field, sinh vật mất khả năng hành động và đổ sụp xuống đất. Là điểm yếu then chốt để hạ các khối giáp sống trong hầm ngục.",
+    "description": "Kỹ năng nội tại của các tạo vật sinh ra từ phép thuật như Animated Armour hay Helmed Horror: khi hứng Dispel Magic hoặc bước vào vùng Antimagic Field, sinh vật mất khả năng hành động và đổ sụp xuống đất. Là điểm yếu then chốt để hạ các khối giáp sống trong hầm ngục.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Nhược điểm phản pháp",
     "hostileVi": "Nhược điểm phản pháp",
@@ -103229,18 +103337,19 @@
   {
     "id": "prescan-1793921376616-cgzs",
     "termEnZh": "Empowered Spell",
-    "translationVi": "Phép thuật tăng cường",
+    "translationVi": "Phép cường hóa",
     "category": "Kỹ năng / Chức năng",
     "description": "Tùy chọn Siêu Ma Pháp của Phù Thủy, cho phép dùng Điểm Phép để tăng sức mạnh phép thuật.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Phép thuật tăng cường",
-    "hostileVi": "Phép thuật tăng cường",
-    "indifferentVi": "Phép thuật tăng cường",
+    "friendlyVi": "Phép cường hóa",
+    "hostileVi": "Phép cường hóa",
+    "indifferentVi": "Phép cường hóa",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Phép tăng cường"
+      "Phép tăng cường",
+      "Phép thuật tăng cường"
     ]
   },
   {
@@ -103764,7 +103873,7 @@
     "termEnZh": "Dread Iron Ambush",
     "translationVi": "Phục kích sắt kinh hoàng",
     "category": "Kỹ năng / Chức năng",
-    "description": "Đặc tính bị động do Dread Iron Dagger ban cho, tăng thêm 1d6 sát thương hoại tử khi người sử dụng đang ẩn mình. Đây là tên đặc tính vũ khí, không phải hành động phục kích thông thường. ([bg3.wiki](https://bg3.wiki/wiki/Dread_Iron_Ambush?utm_source=openai))",
+    "description": "Kỹ năng nội tại do Dread Iron Dagger ban cho, tăng thêm 1d6 sát thương hoại tử khi người sử dụng đang ẩn mình. Đây là tên đặc tính vũ khí, không phải hành động phục kích thông thường. ([bg3.wiki](https://bg3.wiki/wiki/Dread_Iron_Ambush?utm_source=openai))",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Phục kích sắt kinh hoàng",
     "hostileVi": "Phục kích sắt kinh hoàng",
@@ -104170,16 +104279,19 @@
   {
     "id": "prescan-1793922162870-3fsu",
     "termEnZh": "Quickened Spell",
-    "translationVi": "Phép thuật tăng tốc",
+    "translationVi": "Phép tức thời",
     "category": "Kỹ năng / Chức năng",
     "description": "Một Metamagic cho phép pháp sư rút ngắn thời gian thi triển phép, thường biến phép cần Hành động thành Bonus Action theo cơ chế D&D 5e.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Phép thuật tăng tốc",
-    "hostileVi": "Phép thuật tăng tốc",
-    "indifferentVi": "Phép thuật tăng tốc",
+    "friendlyVi": "Phép tức thời",
+    "hostileVi": "Phép tức thời",
+    "indifferentVi": "Phép tức thời",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Phép thuật tăng tốc"
+    ]
   },
   {
     "id": "prescan-1793922162870-4u1s",
@@ -105101,18 +105213,19 @@
   {
     "id": "prescan-1793922927107-hm1l",
     "termEnZh": "Alturiak",
-    "translationVi": "Alturiak",
+    "translationVi": "Tháng Alturiak",
     "friendlyVi": "tháng Alturiak",
     "hostileVi": "cái tháng Alturiak giá buốt ấy",
-    "indifferentVi": "Alturiak",
+    "indifferentVi": "Tháng Alturiak",
     "category": "Xưng hô / Thành ngữ",
     "description": "Tên tháng thứ hai trong Lịch Harptos của Faerûn, biệt danh 'The Claw of Winter' (Vuốt Mùa Đông). Chuỗi 'Alturiak 1477' là dòng đề ngày trên thư từ, sổ sách hoặc nhật ký tìm thấy trong game, tính theo Dale Reckoning – tức khoảng mười lăm năm trước mốc thời gian 1492 DR của BG3, cho thấy đây là tài liệu cũ. Giữ nguyên danh từ riêng Alturiak, chỉ thêm chú giải khi ngữ cảnh cần.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
-      "Alturiak (tháng thứ hai – Vuốt Mùa Đông)"
+      "Alturiak (tháng thứ hai – Vuốt Mùa Đông)",
+      "Alturiak"
     ],
     "reviewNote": "QA v2: ten_rieng"
   },
@@ -106435,14 +106548,14 @@
     "termEnZh": "Fist Drillmaster",
     "translationVi": "Huấn luyện viên nắm đấm",
     "friendlyVi": "Huấn luyện viên",
-    "hostileVi": "Tên huấn luyện viên Thiết Quyền",
+    "hostileVi": "Tên huấn luyện viên Nắm Đấm Lửa",
     "indifferentVi": "Huấn luyện viên nắm đấm",
     "category": "Xưng hô / Thành ngữ",
     "description": "Chức danh của người huấn luyện thành viên Nắm Đấm Lửa; cách gọi thay đổi theo thái độ của người nói.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Huấn luyện viên Thiết Quyền",
       "Huấn Luyện Viên Nắm Đấm Lửa"
@@ -108953,11 +109066,11 @@
     "hostileVi": "lão Đề đốc rởm",
     "indifferentVi": "vị Đề đốc",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Danh hiệu chỉ huy hải quân/hạm đội, dùng để gọi nhân vật nắm quyền trên biển hoặc tại cảng Baldur's Gate. Thuộc hạ và dân thường gọi kính cẩn 'ngài Đề đốc'; đối thủ dùng giọng nhạo báng; văn bản trung lập giữ 'vị Đề đốc'.",
+    "description": "Danh hiệu chỉ huy hải quân/hạm đội, dùng để gọi nhân vật nắm quyền trên biển hoặc tại cảng Baldur's Gate. Cấp dưới và dân thường gọi kính cẩn 'ngài Đề đốc'; đối thủ dùng giọng nhạo báng; văn bản trung lập giữ 'vị Đề đốc'.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793925808413-6h2g",
@@ -110911,12 +111024,12 @@
     "category": "Vật phẩm",
     "description": "Nguyên liệu giả kim được tạo từ Weavemoss, xuất hiện trong công thức hoặc giao diện chế tạo; dịch theo cấu trúc tên nguyên liệu, không biến thành tên nhân vật.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Vitriol rêu dệt phép",
-    "hostileVi": "Vitriol rêu dệt phép",
-    "indifferentVi": "Vitriol rêu dệt phép",
+    "friendlyVi": "Dịch axit rêu lưới ma pháp",
+    "hostileVi": "Dịch axit rêu lưới ma pháp",
+    "indifferentVi": "Dịch axit rêu lưới ma pháp",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": []
   },
   {
@@ -111939,16 +112052,19 @@
   {
     "id": "prescan-1793928809681-meji",
     "termEnZh": "Mantle of Majesty: Drop",
-    "translationVi": "Uy nghi hoàng gia: Buông vũ khí",
+    "translationVi": "Áo choàng uy nghi: Buông vũ khí",
     "category": "Kỹ năng / Chức năng",
     "description": "Mệnh lệnh thuộc năng lực Uy Nghi Vương Giả, buộc mục tiêu buông vũ khí đang cầm; không phải tên áo choàng.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Uy nghi hoàng gia: Buông vũ khí",
-    "hostileVi": "Uy nghi hoàng gia: Buông vũ khí",
-    "indifferentVi": "Uy nghi hoàng gia: Buông vũ khí",
+    "friendlyVi": "Áo choàng uy nghi: Buông vũ khí",
+    "hostileVi": "Áo choàng uy nghi: Buông vũ khí",
+    "indifferentVi": "Áo choàng uy nghi: Buông vũ khí",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Uy nghi hoàng gia: Buông vũ khí"
+    ]
   },
   {
     "id": "prescan-1793928809681-6gc2",
@@ -113123,12 +113239,12 @@
     "category": "Vật phẩm",
     "description": "Vật phẩm Illithid cấp cao nhất trong BG3, bị thấm đẫm năng lượng Astral Plane. Tiêu thụ nó sẽ mở khóa tầng Năng lực Ấu Trùng mạnh nhất trên Bảng Illithid, đồng thời đẩy nhân vật thêm một bước về phía biến đổi thành Mind Flayer. Dịch giữ cụm 'Chạm Cõi Tinh Vân' để phân biệt với ấu trùng thường.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Nòng nọc chạm Tinh Giới",
-    "hostileVi": "Nòng nọc chạm Tinh Giới",
-    "indifferentVi": "Nòng nọc chạm Tinh Giới",
+    "friendlyVi": "Ấu trùng nhuốm Tinh Giới",
+    "hostileVi": "Ấu trùng nhuốm Tinh Giới",
+    "indifferentVi": "Ấu trùng nhuốm Tinh Giới",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Nòng Nọc Chạm Cõi Tinh Vân",
       "Ấu trùng chạm Tinh Giới"
@@ -113952,14 +114068,14 @@
     "termEnZh": "Cloak of Elemental Absorption",
     "translationVi": "Áo choàng hấp thụ nguyên tố",
     "category": "Vật phẩm",
-    "description": "Áo choàng phép thuật cho phép người mang hút lấy một phần sát thương nguyên tố (lửa, băng, lôi điện, axit) trúng vào mình và chuyển thành lợi thế tạm thời. Trang bị ở ô Áo Choàng.",
+    "description": "Áo choàng phép thuật cho phép người mang hút lấy một phần sát thương nguyên tố (lửa, băng, sét, axit) trúng vào mình và chuyển thành lợi thế tạm thời. Trang bị ở ô Áo Choàng.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Áo choàng hấp thụ nguyên tố",
     "hostileVi": "Áo choàng hấp thụ nguyên tố",
     "indifferentVi": "Áo choàng hấp thụ nguyên tố",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793930532456-cj7i",
@@ -114008,14 +114124,14 @@
     "termEnZh": "Electrocuted",
     "translationVi": "Bị điện giật",
     "category": "Kỹ năng / Chức năng",
-    "description": "Trạng thái (Condition) khi sinh vật trúng sát thương Lôi Điện lúc đang Ướt (Wet) hoặc đứng trong vùng nước nhiễm điện: cơ thể tê cứng, mất khả năng hành động và không thể dùng Phản Ứng (Reaction) cho tới khi hiệu ứng tan.",
+    "description": "Trạng thái (Condition) khi sinh vật trúng sát thương sét lúc đang Ướt (Wet) hoặc đứng trong vùng nước nhiễm điện: cơ thể tê cứng, mất khả năng hành động và không thể dùng Phản Ứng (Reaction) cho tới khi hiệu ứng tan.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Bị điện giật",
     "hostileVi": "Bị điện giật",
     "indifferentVi": "Bị điện giật",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793930532456-d4uf",
@@ -114229,16 +114345,19 @@
   {
     "id": "prescan-1793930701304-ib85",
     "termEnZh": "Extended Spell",
-    "translationVi": "Phép thuật kéo dài",
+    "translationVi": "Phép kéo dài",
     "category": "Kỹ năng / Chức năng",
     "description": "Tùy chọn Siêu ma thuật của Pháp sư, cho phép kéo dài thời lượng của một số phép thuật.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Phép thuật kéo dài",
-    "hostileVi": "Phép thuật kéo dài",
-    "indifferentVi": "Phép thuật kéo dài",
+    "friendlyVi": "Phép kéo dài",
+    "hostileVi": "Phép kéo dài",
+    "indifferentVi": "Phép kéo dài",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
+    "deprecatedVi": [
+      "Phép thuật kéo dài"
+    ]
   },
   {
     "id": "prescan-1793930701304-lxsh",
@@ -114467,14 +114586,14 @@
     "termEnZh": "Constable of the Flaming Fist",
     "translationVi": "Quan trị an Nắm Đấm Lửa",
     "friendlyVi": "Ngài Thanh tra",
-    "hostileVi": "Tên tay sai Thiết Quyền",
+    "hostileVi": "Tên tay sai Nắm Đấm Lửa",
     "indifferentVi": "Quan trị an Nắm Đấm Lửa",
     "category": "Xưng hô / Thành ngữ",
     "description": "Danh hiệu chức vụ thuộc tổ chức Flaming Fist, chỉ viên chức chịu trách nhiệm điều tra hoặc giữ trật tự; không phải tên riêng, nên xưng hô theo chức danh và sắc thái quan hệ.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Thanh tra Nắm Đấm Lửa"
     ],
@@ -114914,11 +115033,11 @@
     "hostileVi": "Con quỷ con Quasit",
     "indifferentVi": "Quasit",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Chủng ác quỷ hạ đẳng thuộc Vực Thẳm, thường làm thuộc hạ hoặc linh vật khế ước cho pháp sư hắc đạo; hình hài nhỏ bé, biết biến hình và ẩn mình. Giữ nguyên danh xưng gốc, thêm tiền tố \"tiểu quỷ\" khi cần nhấn giọng khinh thị.",
+    "description": "Chủng ác quỷ hạ đẳng thuộc Vực Thẳm, thường làm tay sai hoặc linh vật khế ước cho pháp sư hắc đạo; hình hài nhỏ bé, biết biến hình và ẩn mình. Giữ nguyên danh xưng gốc, thêm tiền tố \"tiểu quỷ\" khi cần nhấn giọng khinh thị.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Quasit (Tiểu quỷ Quasit)"
     ],
@@ -115225,18 +115344,19 @@
   {
     "id": "prescan-1793931638271-gbhe",
     "termEnZh": "Moonrise Towers Rooftop",
-    "translationVi": "Sân thượng tháp trăng lên",
+    "translationVi": "Sân thượng Tháp Trăng Mọc",
     "category": "Địa danh",
     "description": "Khu vực sân thượng của Tháp Trăng Mọc; là địa điểm cụ thể, phân biệt với toàn bộ tòa tháp đã có trong bảng thuật ngữ. ([bg3.wiki](https://bg3.wiki/wiki/File%3AMoonrise_Towers_Rooftop.jpg?utm_source=openai))",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Sân thượng tháp trăng lên",
-    "hostileVi": "Sân thượng tháp trăng lên",
-    "indifferentVi": "Sân thượng tháp trăng lên",
+    "friendlyVi": "Sân thượng Tháp Trăng Mọc",
+    "hostileVi": "Sân thượng Tháp Trăng Mọc",
+    "indifferentVi": "Sân thượng Tháp Trăng Mọc",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C+E Sync)",
     "deprecatedVi": [
-      "Sân Thượng Tháp Trăng Mọc"
+      "Sân Thượng Tháp Trăng Mọc",
+      "Sân thượng tháp trăng lên"
     ]
   },
   {
@@ -116306,18 +116426,18 @@
   {
     "id": "prescan-1793932674057-vtp3",
     "termEnZh": "Arcane Shot: Beguiling Arrow",
-    "translationVi": "Bắn tầm xa bí thuật: Mũi tên mê hoặc",
+    "translationVi": "Phát bắn bí thuật: Mũi tên mê hoặc",
     "category": "Kỹ năng / Chức năng",
     "description": "Tùy chọn Phát Bắn Bí Thuật của lớp Chiến Binh nhánh Cung Thủ Huyền Bí; mũi tên gây sát thương tâm linh và có thể mê hoặc mục tiêu.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Bắn tầm xa bí thuật: Mũi tên mê hoặc",
-    "hostileVi": "Bắn tầm xa bí thuật: Mũi tên mê hoặc",
-    "indifferentVi": "Bắn tầm xa bí thuật: Mũi tên mê hoặc",
+    "friendlyVi": "Phát bắn bí thuật: Mũi tên mê hoặc",
+    "hostileVi": "Phát bắn bí thuật: Mũi tên mê hoặc",
+    "indifferentVi": "Phát bắn bí thuật: Mũi tên mê hoặc",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)",
     "deprecatedVi": [
-      "Phát bắn bí thuật: Mũi tên mê hoặc"
+      "Bắn tầm xa bí thuật: Mũi tên mê hoặc"
     ]
   },
   {
@@ -116922,7 +117042,7 @@
   {
     "id": "prescan-1793933773627-nx80",
     "termEnZh": "Deepwinter",
-    "translationVi": "Deepwinter",
+    "translationVi": "Tháng trọng đông",
     "friendlyVi": "tiết Deepwinter",
     "hostileVi": "cái mùa Deepwinter chết tiệt",
     "indifferentVi": "tháng Deepwinter",
@@ -116931,9 +117051,10 @@
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
-      "Deepwinter (tháng Hammer – tiết đông sâu)"
+      "Deepwinter (tháng Hammer – tiết đông sâu)",
+      "Deepwinter"
     ],
     "reviewNote": "QA v2: ten_rieng"
   },
@@ -117447,11 +117568,11 @@
     "hostileVi": "kẻ mị dân",
     "indifferentVi": "người của nhân dân",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Danh hiệu tuyên truyền gán cho Enver Gortash, đi kèm 'kẻ bảo hộ Thành Baldur', nhằm dựng hình ảnh Đại Công Tước thân dân. Thuộc hạ Steel Watch và dân bị tẩy não gọi đầy ngưỡng mộ; phe kháng chiến dùng với hàm ý châm biếm.",
+    "description": "Danh hiệu tuyên truyền gán cho Enver Gortash, đi kèm 'kẻ bảo hộ Thành Baldur', nhằm dựng hình ảnh Đại Công Tước thân dân. Lực lượng Đội Cảnh Vệ Thép và dân bị tẩy não gọi đầy ngưỡng mộ; phe kháng chiến dùng với hàm ý châm biếm.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793934876200-w08g",
@@ -117866,14 +117987,14 @@
     "termEnZh": "Vocal Component",
     "translationVi": "Thành phần lời niệm",
     "category": "Kỹ năng / Chức năng",
-    "description": "Thành phần phép thuật cần lời nói; trong câu này, những từ ma thuật điều khiển trường lực ngăn mọi người chạm vào vật phẩm.",
+    "description": "Thành phần phép thuật cần lời nói; trong câu này, những từ ma thuật điều khiển lực trường ngăn mọi người chạm vào vật phẩm.",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Thành phần lời niệm",
     "hostileVi": "Thành phần lời niệm",
     "indifferentVi": "Thành phần lời niệm",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793935910198-dj33",
@@ -118747,14 +118868,14 @@
     "termEnZh": "Illithid Breeding-Stock",
     "translationVi": "Nguồn giống Illithid",
     "friendlyVi": "những tù nhân bị dùng làm vật chủ",
-    "hostileVi": "lũ gia súc nuôi nòng nọc",
+    "hostileVi": "lũ gia súc nuôi ấu trùng",
     "indifferentVi": "nguồn vật chủ Illithid",
     "category": "Xưng hô / Thành ngữ",
     "description": "Cách Illithid gọi đám tù nhân bị giam trong pod để làm vật chủ cho ấu trùng và quá trình ceremorphosis. Trong văn bản, việc thí nghiệm bừa bãi trên nguồn giống này bị tính vào bản cáo trạng tội lỗi. Giọng Illithid dùng từ lạnh lẽo như nói về hàng hóa, nạn nhân và đồng minh gọi bằng giọng xót xa.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Nguồn Giống Illithid (vật chủ nuôi nòng nọc)"
     ],
@@ -119233,12 +119354,12 @@
     "category": "Kỹ năng / Chức năng",
     "description": "Trạng thái bị ấu trùng Illithid cấy vào hốc mắt và ký sinh trong não, nền tảng mở khóa toàn bộ Năng Lực Illithid cùng khả năng giao tiếp tâm trí trong Baldur's Gate 3. Nhân vật thiếu dấu hiệu lây nhiễm sẽ bị các thực thể và cơ chế liên quan đến Lăng Kính Thiên Giới chối bỏ, không được phép bước vào.",
     "addedAt": "Pre-Scan Engine",
-    "friendlyVi": "Nhiễm nòng nọc Illithid",
-    "hostileVi": "Nhiễm nòng nọc Illithid",
-    "indifferentVi": "Nhiễm nòng nọc Illithid",
+    "friendlyVi": "Nhiễm ấu trùng Illithid",
+    "hostileVi": "Nhiễm ấu trùng Illithid",
+    "indifferentVi": "Nhiễm ấu trùng Illithid",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793939433070-k7ip",
@@ -121040,11 +121161,11 @@
     "hostileVi": "lão Chúa Xương",
     "indifferentVi": "Chúa tể xương",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Danh hiệu của Mystic Carrion, pháp sư tử linh cổ đại ngụ tại Hạ Thành Baldur's Gate. Thuộc hạ và dân chúng dùng danh hiệu này thay vì tên thật; đồng minh gọi kính cẩn 'Ngài Chúa Tể Xương', kẻ thù gọi khinh miệt 'lão Chúa Xương', người ngoài dùng dạng trung tính.",
+    "description": "Danh hiệu của Mystic Carrion, pháp sư tử linh cổ đại ngụ tại Hạ Thành Baldur's Gate. cấp dưới và dân chúng dùng danh hiệu này thay vì tên thật; đồng minh gọi kính cẩn 'Ngài Chúa Tể Xương', kẻ thù gọi khinh miệt 'lão Chúa Xương', người ngoài dùng dạng trung tính.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-11-29 (Batch C+E Sync)"
   },
   {
     "id": "prescan-1793944683430-jrld",
@@ -122459,14 +122580,14 @@
     "termEnZh": "Vin'iisk",
     "translationVi": "Vin'iisk",
     "category": "Xưng hô / Thành ngữ",
-    "description": "Từ tiếng Githyanki dùng để chỉ 'Cấp dưới / Thuộc hạ' ('Underling').",
+    "description": "Từ tiếng Githyanki dùng để chỉ 'Cấp dưới / Tay sai' ('Underling').",
     "addedAt": "Pre-Scan Engine",
     "friendlyVi": "Cấp dưới Vin'iisk",
     "hostileVi": "Tên dưới quyền Vin'iisk",
     "indifferentVi": "Vin'iisk",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Vin'iisk (Thuộc hạ)"
     ],
@@ -124022,15 +124143,15 @@
     "id": "prescan-1793950897463-mku2",
     "termEnZh": "Tadpole, the",
     "translationVi": "Ấu trùng",
-    "friendlyVi": "Nòng nọc",
-    "hostileVi": "Nòng nọc",
-    "indifferentVi": "Nòng nọc",
+    "friendlyVi": "Ấu trùng",
+    "hostileVi": "Ấu trùng",
+    "indifferentVi": "Ấu trùng",
     "category": "Kỹ năng / Chức năng",
     "description": "Những ấu trùng Illithid trong não của người chơi, cung cấp những năng lực huyền bí độc đáo. Có thể được sử dụng để tấn công, nhìn thấy những bí mật, hoặc kết nối với The Absolute.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Tadpole"
     ],
@@ -124249,7 +124370,7 @@
     "id": "prescan-1793951279715-f0e9",
     "termEnZh": "Fist Recruit",
     "translationVi": "Tân binh nắm đấm",
-    "friendlyVi": "Tân binh dũng cảm của Thiết Quyền",
+    "friendlyVi": "Tân binh dũng cảm của Nắm Đấm Lửa",
     "hostileVi": "Lũ lính quèn Vệ Quyền",
     "indifferentVi": "Tân binh nắm đấm",
     "category": "Xưng hô / Thành ngữ",
@@ -124257,7 +124378,7 @@
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-21 (Phase 7 Modernize)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Tân Binh Vệ Quyền",
       "Tân Binh Nắm Đấm Lửa"
@@ -126345,11 +126466,11 @@
     "hostileVi": "Đền Thờ Plumgully",
     "indifferentVi": "Đền Thờ Plumgully",
     "category": "Địa danh",
-    "description": "Một đền thờ nơi các thầy tu tu luyện kỹ năng chiến đấu bằng lửa thông qua các phép soi thấu và quan sát.",
+    "description": "Một đền thờ nơi các thầy tu rèn luyện kỹ năng chiến đấu bằng lửa thông qua các phép soi thấu và quan sát.",
     "addedAt": "Pre-Scan Engine",
     "priority": "standard",
     "uiFixed": false,
-    "updatedAt": "2026-11-08 (QA v2)"
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "id": "prescan-1793957427008-4uqk",
@@ -127551,19 +127672,19 @@
   {
     "id": "core-modifier",
     "termEnZh": "Modifier",
-    "translationVi": "Chỉ số điều chỉnh",
-    "friendlyVi": "Chỉ số điều chỉnh",
-    "hostileVi": "Chỉ số điều chỉnh",
-    "indifferentVi": "Chỉ số điều chỉnh",
+    "translationVi": "Hệ số điều chỉnh",
+    "friendlyVi": "Hệ số điều chỉnh",
+    "hostileVi": "Hệ số điều chỉnh",
+    "indifferentVi": "Hệ số điều chỉnh",
     "category": "Kỹ năng / Chức năng",
-    "description": "Thuật ngữ cốt lõi (nhóm mechanic). Dùng cố định: Chỉ Số Điều Chỉnh.",
+    "description": "Thuật ngữ cốt lõi (nhóm mechanic). Dùng cố định: Hệ Số Điều Chỉnh.",
     "addedAt": "2026-11-08 (QA v2)",
     "priority": "core",
     "uiFixed": true,
     "deprecatedVi": [
-      "Hệ Số Điều Chỉnh"
+      "Chỉ số điều chỉnh"
     ],
-    "updatedAt": "2026-11-21 (Phase 6 Caps)"
+    "updatedAt": "2026-12-03 (Tooltip Terms QA)"
   },
   {
     "id": "core-weave",
@@ -127645,22 +127766,26 @@
   },
   {
     "id": "bg3-8265",
-    "termEnZh": "Elven Weapon Training / 精灵武器训练",
+    "termEnZh": "Elven Weapon Training",
     "translationVi": "Huấn luyện vũ khí Elf",
-    "category": "Nội tại / Kỹ năng chủng tộc",
+    "category": "Kỹ năng / Chức năng",
     "description": "Nội tại chủng tộc Elf: thông thạo Kiếm Dài, Kiếm Ngắn, Cung Ngắn, Cung Dài.",
     "priority": "core",
     "uiFixed": true,
-    "updatedAt": "2026-11-21 (Phase 6 Caps)",
+    "updatedAt": "2026-11-29 (Batch C QA)",
     "deprecatedVi": [
       "Huấn luyện vũ khí tộc tiên"
-    ]
+    ],
+    "friendlyVi": "Huấn luyện vũ khí Elf",
+    "hostileVi": "Huấn luyện vũ khí Elf",
+    "indifferentVi": "Huấn luyện vũ khí Elf",
+    "addedAt": "Bổ sung QA"
   },
   {
     "id": "bg3-lightning-damage",
     "termEnZh": "Lightning Damage",
     "translationVi": "Sát thương sét",
-    "category": "Cơ chế & Phép thuật",
+    "category": "Kỹ năng / Chức năng",
     "priority": "core",
     "deprecatedVi": [
       "Sát thương sấm sét",
@@ -127668,17 +127793,31 @@
       "Sát thương tia chớp",
       "Sát thương lôi điện",
       "Sát thương sấm sét Điện"
-    ]
+    ],
+    "description": "Một trong 13 hệ sát thương chuẩn trong Baldur's Gate 3 (D&D 5e). Luôn dịch thống nhất là 'Sát thương sét'.",
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "friendlyVi": "Sát thương sét",
+    "hostileVi": "Sát thương sét",
+    "indifferentVi": "Sát thương sét",
+    "addedAt": "Bổ sung QA",
+    "uiFixed": true
   },
   {
     "id": "bg3-school-illusion",
     "termEnZh": "Illusion",
     "translationVi": "Ảo ảnh",
-    "category": "Cơ chế & Phép thuật",
+    "category": "Kỹ năng / Chức năng",
     "priority": "core",
     "deprecatedVi": [
       "Ảo thuật"
-    ]
+    ],
+    "description": "Một trong 8 trường phái phép thuật chuẩn trong D&D 5e và Baldur's Gate 3, chuyên đánh lừa giác quan và tâm trí mục tiêu.",
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "friendlyVi": "Ảo ảnh",
+    "hostileVi": "Ảo ảnh",
+    "indifferentVi": "Ảo ảnh",
+    "addedAt": "Bổ sung QA",
+    "uiFixed": true
   },
   {
     "id": "bg3-subclass-hexblade",
@@ -127689,7 +127828,14 @@
     "deprecatedVi": [
       "Hexblade",
       "Pháp kiếm sư"
-    ]
+    ],
+    "description": "Phân nhánh (Subclass) của Pháp Sư Khế Ước (Patch 8), lập khế ước với thực thể vũ khí bóng tối từ Cõi Bóng Tối (Shadowfell).",
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "friendlyVi": "Kiếm ma",
+    "hostileVi": "Kiếm ma",
+    "indifferentVi": "Kiếm ma",
+    "addedAt": "Bổ sung QA",
+    "uiFixed": true
   },
   {
     "id": "bg3-r3-1",
@@ -127706,12 +127852,15 @@
       "Độ thông thạo giáp",
       "Thông thạo áo giáp"
     ],
-    "updatedAt": "2026-11-24 (Round 3)"
+    "updatedAt": "2026-11-29 (Batch C QA)",
+    "friendlyVi": "Thông thạo giáp",
+    "hostileVi": "Thông thạo giáp",
+    "indifferentVi": "Thông thạo giáp"
   },
   {
     "id": "bg3-r3-2",
     "termEnZh": "Ability Modifier",
-    "translationVi": "Chỉ số điều chỉnh",
+    "translationVi": "Hệ số điều chỉnh",
     "category": "Kỹ năng / Chức năng",
     "description": "Giá trị cộng/trừ tính từ chỉ số gốc (ví dụ 16 điểm = +3), cộng vào đổ xúc xắc tấn công, kiểm tra kỹ năng và sát thương.",
     "addedAt": "Round 3",
@@ -127720,9 +127869,13 @@
     "deprecatedVi": [
       "Bộ điều chỉnh",
       "Điểm điều chỉnh",
-      "Chỉ số điều chỉnh thuộc tính"
+      "Chỉ số điều chỉnh thuộc tính",
+      "Chỉ số điều chỉnh"
     ],
-    "updatedAt": "2026-11-24 (Round 3)"
+    "updatedAt": "2026-12-03 (Tooltip Terms QA)",
+    "friendlyVi": "Hệ số điều chỉnh",
+    "hostileVi": "Hệ số điều chỉnh",
+    "indifferentVi": "Hệ số điều chỉnh"
   },
   {
     "termEnZh": "Acolyte",
@@ -127735,7 +127888,12 @@
       "Thị thần"
     ],
     "description": "Xuất thân (Background) dành cho người từng phụng sự tại đền thờ; cộng thông thạo Soi Thấu và Tôn Giáo.",
-    "id": "core-acolyte"
+    "id": "core-acolyte",
+    "friendlyVi": "Tín đồ tập sự",
+    "hostileVi": "Tín đồ tập sự",
+    "indifferentVi": "Tín đồ tập sự",
+    "addedAt": "Bổ sung QA",
+    "updatedAt": "2026-11-29 (Batch C QA)"
   },
   {
     "termEnZh": "The Fiend",
@@ -127747,6 +127905,98 @@
       "Ác ma"
     ],
     "description": "Phân nhánh (Subclass) của Pháp Sư Khế Ước lập khế ước với thế lực Ác Quỷ từ Chín Tầng Địa Ngục.",
-    "id": "core-the-fiend"
+    "id": "core-the-fiend",
+    "friendlyVi": "Ác quỷ",
+    "hostileVi": "Ác quỷ",
+    "indifferentVi": "Ác quỷ",
+    "addedAt": "Bổ sung QA",
+    "updatedAt": "2026-11-29 (Batch C QA)"
+  },
+  {
+    "id": "bg3-wildheart-bear",
+    "termEnZh": "Bear Heart",
+    "translationVi": "Trái tim gấu",
+    "friendlyVi": "Trái tim gấu",
+    "hostileVi": "Trái tim gấu",
+    "indifferentVi": "Trái tim gấu",
+    "category": "Kỹ năng / Chức năng",
+    "description": "Trái tim dã thú (Cuồng chiến sĩ Trái tim hoang dã): đồng bộ 'Trái tim [thú]', không dùng Hán-Việt.",
+    "addedAt": "2026-12-04",
+    "priority": "core",
+    "uiFixed": true,
+    "deprecatedVi": [
+      "Trái tim của gấu",
+      "Hùng tâm"
+    ],
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)"
+  },
+  {
+    "id": "bg3-wildheart-eagle",
+    "termEnZh": "Eagle Heart",
+    "translationVi": "Trái tim đại bàng",
+    "friendlyVi": "Trái tim đại bàng",
+    "hostileVi": "Trái tim đại bàng",
+    "indifferentVi": "Trái tim đại bàng",
+    "category": "Kỹ năng / Chức năng",
+    "description": "Trái tim dã thú (Cuồng chiến sĩ Trái tim hoang dã): đồng bộ 'Trái tim [thú]', không dùng Hán-Việt.",
+    "addedAt": "2026-12-04",
+    "priority": "core",
+    "uiFixed": true,
+    "deprecatedVi": [
+      "Ưng tâm"
+    ],
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)"
+  },
+  {
+    "id": "bg3-wildheart-elk",
+    "termEnZh": "Elk Heart",
+    "translationVi": "Trái tim nai sừng tấm",
+    "friendlyVi": "Trái tim nai sừng tấm",
+    "hostileVi": "Trái tim nai sừng tấm",
+    "indifferentVi": "Trái tim nai sừng tấm",
+    "category": "Kỹ năng / Chức năng",
+    "description": "Trái tim dã thú (Cuồng chiến sĩ Trái tim hoang dã): đồng bộ 'Trái tim [thú]', không dùng Hán-Việt.",
+    "addedAt": "2026-12-04",
+    "priority": "core",
+    "uiFixed": true,
+    "deprecatedVi": [
+      "Lộc tâm"
+    ],
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)"
+  },
+  {
+    "id": "bg3-wildheart-tiger",
+    "termEnZh": "Tiger Heart",
+    "translationVi": "Trái tim hổ",
+    "friendlyVi": "Trái tim hổ",
+    "hostileVi": "Trái tim hổ",
+    "indifferentVi": "Trái tim hổ",
+    "category": "Kỹ năng / Chức năng",
+    "description": "Trái tim dã thú (Cuồng chiến sĩ Trái tim hoang dã): đồng bộ 'Trái tim [thú]', cấm dùng 'Hổ tâm'.",
+    "addedAt": "2026-12-04",
+    "priority": "core",
+    "uiFixed": true,
+    "deprecatedVi": [
+      "Hổ tâm"
+    ],
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)"
+  },
+  {
+    "id": "bg3-wildheart-wolf",
+    "termEnZh": "Wolf Heart",
+    "translationVi": "Trái tim sói",
+    "friendlyVi": "Trái tim sói",
+    "hostileVi": "Trái tim sói",
+    "indifferentVi": "Trái tim sói",
+    "category": "Kỹ năng / Chức năng",
+    "description": "Trái tim dã thú (Cuồng chiến sĩ Trái tim hoang dã): đồng bộ 'Trái tim [thú]', cấm dùng 'Lang tâm' / 'Trái tim loài sói'.",
+    "addedAt": "2026-12-04",
+    "priority": "core",
+    "uiFixed": true,
+    "deprecatedVi": [
+      "Trái tim loài sói",
+      "Lang tâm"
+    ],
+    "updatedAt": "2026-12-04 (Wildheart & UI Sets Sync)"
   }
 ]

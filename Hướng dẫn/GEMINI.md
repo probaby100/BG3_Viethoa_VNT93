@@ -23,6 +23,7 @@ Khi dịch bất kỳ nội dung nào của Baldur's Gate 3, bạn BẮT BUỘC 
    - BẮT BUỘC DỊCH phần chữ hiển thị ở giữa (`Inner Text`) sang tiếng Việt chuẩn thuật ngữ.
    - Thẻ tự đóng `<LSTag Type="Image" Info="..."/>` giữ nguyên vị trí.
    - Số lượng cặp thẻ trong bản dịch phải khớp tuyệt đối với `enText`.
+   - *(Lưu ý XML)*: Khi ghi trực tiếp vào tệp `.xml` của LSLib bên trong `<content>...</content>`, các thẻ `<LSTag ...>`, `</LSTag>`, `<hl>`, `</hl>` cũng BẮT BUỘC được escape thành `&lt;LSTag ...&gt;`, `&lt;/LSTag&gt;`, `&lt;hl&gt;`, `&lt;/hl&gt;`.
 2. **Thẻ HTML/UI khác & Định dạng Escaped Entities (CỰC KỲ QUAN TRỌNG)**:
    - Trong tệp XML của Larian, toàn bộ các thẻ định dạng nội dung bên trong `<content>...</content>` BẮT BUỘC giữ nguyên dạng escaped entities: `&lt;i&gt;...&lt;/i&gt;`, `&lt;b&gt;...&lt;/b&gt;`, `&lt;u&gt;...&lt;/u&gt;`, `&lt;br&gt;`.
    - TUYỆT ĐỐI KHÔNG chuyển thành thẻ HTML thô (`<i>`, `<b>`, `<br>`) vì engine của game sẽ coi đó là cấu trúc XML bị lỗi và gây crash/lỗi hiển thị.
@@ -62,7 +63,7 @@ Khi dịch bất kỳ nội dung nào của Baldur's Gate 3, bạn BẮT BUỘC 
    - `The wearer` -> `"Người trang bị / Người mặc"`.
    - `The wielder` -> `"Người cầm / Người sử dụng"`.
    - `The spellcaster / caster` -> `"Người thi triển"`.
-2. **Lời Người Dẫn Chuyện (`*...*`)**:
+2. **Lời Người Dẫn Truyện (`*...*`)**:
    - Giữ nguyên cặp dấu sao `*...*`.
    - **BẮT BUỘC dùng `"bạn / của bạn / chính mình"`** — **CẤM TUYỆT ĐỐI dùng `"ngươi"`**.
    - Giọng văn: Western Dark Fantasy u tối, cuốn hút, giàu sức gợi.
@@ -95,7 +96,7 @@ Khi dịch bất kỳ nội dung nào của Baldur's Gate 3, bạn BẮT BUỘC 
 
 ## 6. THƯ VIỆN THUẬT NGỮ CHUẨN (`BG3_Glossary_ThuVienChuan.json`)
 Luôn luôn tra cứu và đồng bộ tuyệt đối với thư viện thuật ngữ v2 (mỗi mục một tên chuẩn; mục `priority: core` thắng mọi nguồn khác; không dùng các cách dịch trong `deprecatedVi`). Xem bảng lõi ở mục 0 của `quy_tac_dich_bg3_google_antigravity.md`. File:
-`c:\Users\tuyen\OneDrive\Desktop\3 Baldur's Gate 3\BG3_Glossary_ThuVienChuan.json`
+`Hướng dẫn\BG3_Glossary_ThuVienChuan.json` (kèm bảng tra cứu Excel cho người chơi tại `Hướng dẫn\BG3_Tra_Cuu_Thuat_Ngu_Viet_Anh.xlsx`).
 - 6 chỉ số: Sức Mạnh / Khéo Léo / Thể Chất / Trí Tuệ / Thông Thái / Sức Hút
 - 12 lớp: Cuồng Chiến Sĩ, Thi Sĩ, Giáo Sĩ, Druid, Chiến Binh, Tu Sĩ, Hiệp Sĩ Thánh, Kiểm Lâm, Kẻ Trộm, Phù Thủy, Pháp Sư Khế Ước, Pháp Sư *(phân nhánh Thief -> **Siêu Trộm**, The Fiend -> **Ác Quỷ**, xuất thân Acolyte -> **Tín Đồ Tập Sự**)*
 - Underdark -> **Thế Giới Ngầm** · Flaming Fist -> **Nắm Đấm Lửa** · Weave -> **Mạng Lưới Ma Pháp** · Shadowfell -> **Cõi Bóng Tối**
@@ -127,6 +128,9 @@ Luôn luôn tra cứu và đồng bộ tuyệt đối với thư viện thuật 
 - `Dazed / Stunned` -> **Hoa Mắt / Choáng Váng** *(TUYỆT ĐỐI không dịch trùng cả hai là Choáng Váng)*
 - `Darkvision / Difficult Terrain / Find Familiar / Magic Missile` -> **Nhìn Trong Bóng Tối / Địa Hình Khó Đi / Triệu Hồi Thú Đồng Hành / Mũi Tên Ma Thuật**
 - `Channel Divinity / Channel Oath / Non-Lethal` -> **Dẫn Truyền Thần Lực / Dẫn Truyền Lời Thề / Không Gây Chết Người**
+- `Eldritch Blast / Agonising Blast / Repelling Blast` -> **Tia Huyền Bí / Tia Huyền Bí Thống Khổ / Tia Huyền Bí Đẩy Lùi**
+- `Bestial Heart (Bear / Eagle / Elk / Tiger / Wolf Heart)` -> **Trái Tim Dã Thú (Trái tim gấu / đại bàng / nai sừng tấm / hổ / sói)** *(cấm Hán-Việt "Hổ tâm / Ưng tâm / Lang tâm" và không thêm "của / loài")* · `Aspect of the Beast` -> **Hiện Thân Dã Thú** *(bỏ "Khía cạnh dã thú")*
+- `Passive Feature / Passive` -> **Kỹ Năng Nội Tại / Nội Tại** *(bỏ "Đặc tính bị động")* · `Ability Modifier / Modifier` -> **Hệ Số Điều Chỉnh** *(bỏ "Chỉ số điều chỉnh")*
 
 ---
 
@@ -138,6 +142,10 @@ Luôn luôn tra cứu và đồng bộ tuyệt đối với thư viện thuật 
 5. **Chống lặp từ vô nghĩa**.
 6. **Định dạng XML chuẩn LSLib**: Khi xuất trực tiếp file XML, escape đúng `&amp;`, `&lt;`, `&gt;`, `&quot;`, `&apos;`.
 
+---
+
+## 8. CHUẨN HÓA THUẬT NGỮ BỔ SUNG & CHÍNH TẢ VIẾT HOA (VÒNG 7)
+
 - **6 nhóm chiết xuất Giả kim (Alchemy Extracts) thống nhất 100% tiếng Việt dễ hiểu:** `Ashes` = **Tro / Tro tàn**, `Salts` = **Muối**, `Essence` = **Tinh chất**, `Suspension` = **Dung dịch** *(tuyệt đối bỏ từ Hán-Việt khó hiểu "Huyền phù")*, `Vitriol` = **Dịch axit** *(không để nguyên tiếng Anh "Vitriol")*, `Sublimate` = **Tinh chất tinh lọc** *(bỏ "Thăng hoa" trong tên chiết xuất)*.
 
 - **13 loại Sát thương thống nhất 100% giữa dòng xúc xắc và mô tả kỹ năng/kháng:** `Fire` = **Lửa** *(cấm "sát thương hỏa")*, `Cold` = **Băng** *(bỏ "băng giá / lạnh / hàn" trong tên sát thương & kháng)*, `Lightning` = **Sét** *(bỏ "điện / lôi điện")*, `Thunder` = **Sấm** *(bỏ "sấm sét")*, `Acid` = **Axit**, `Poison` = **Độc** *(bỏ "độc tố" trong tên sát thương)*, `Radiant` = **Thánh Quang** *(bỏ "quang diệu / ánh sáng")*, `Necrotic` = **Hoại Tử**, `Psychic` = **Tâm Linh**, `Force` = **Lực Trường** *(bỏ đảo chữ "trường lực")*, `Slashing` = **Chém**, `Piercing` = **Đâm** *(bỏ "đâm xuyên / xuyên thấu / xuyên phá")*, `Bludgeoning` = **Đập** *(bỏ "đập bẹp / đập bầm / va đập")*.
@@ -147,11 +155,16 @@ Luôn luôn tra cứu và đồng bộ tuyệt đối với thư viện thuật 
 - **Chính tả viết hoa chuẩn tiếng Việt (Vòng 7):** TUYỆT ĐỐI không sao chép kiểu Title Case giữa câu của tiếng Anh. Giữa câu văn, **viết thường toàn bộ từ không phải danh từ riêng**: 6 chỉ số (*sức mạnh, khéo léo, thể chất, trí tuệ, thông thái, sức hút*), 18 kỹ năng (*nhanh tay, ẩn nấp, nhận thức, thuyết phục...*), 13 hệ sát thương (*lửa, băng, sét, sấm, axit, độc, thánh quang, hoại tử, tâm linh, lực trường, chém, đâm, đập*), đơn vị (*cấp, lượt, hiệp, lần*), cơ chế & trạng thái (*kiểm tra, lợi thế, bất lợi, hành động phụ, nghỉ dài, ô phép, ngã sấp, choáng váng, chế độ theo lượt...*) và lớp nhân vật tiếng Việt (*pháp sư, giáo sĩ, thi sĩ...*). Chỉ viết hoa **chữ cái đầu câu / tiêu đề độc lập** và **danh từ riêng thật sự** (tên nhân vật, thần linh, địa danh, phe phái, tổ chức, bảo vật như *Nắm Đấm Lửa, Tháp Trăng Mọc, Hội Hạc Cầm, Tháp Bí Thuật, Quyền năng Đánh Lừa*).
 
 
-## Lồng Tiếng Người Dẫn Truyện Tiếng Việt (AI Voice-Over — Hoàn Tất 100% Toàn Game)
-- **Phạm vi & Tệp triển khai (`7.630` tệp `.wem` / `19,13 giờ`):**
-  - Âm thanh Wwise Vorbis Mono 48 kHz (`-q 7`, chuẩn hóa `Active Speech RMS = -19,20 dB`, đỉnh `<= -2,00 dB`) đặt tại `Data\Mods\Gustav\Localization\English\Soundbanks\vNARRATOR_*.wem` cùng bảng thời lượng `NARRATOR.lsf` (`9.447 / 9.448` MapKeys).
-  - Đồng bộ thời gian hiển thị phụ đề & pha cắt cảnh trên **`1.747` tệp Timeline** tại `Data\Public\Gustav\Timeline\Generated\*.lsf` và `Data\Public\GustavDev\Timeline\Generated\*.lsf` (kéo dài `TLVoice.EndTime` kèm biên an toàn `+0,25s`).
+## 9. Cấu Trúc Đóng Gói 4 Thư Mục & Lồng Tiếng Người Dẫn Truyện Tiếng Việt (AI Voice-Over — Hoàn Tất 100% Toàn Game)
+- **Cấu trúc 4 thư mục phân phối chuẩn:**
+  - `Dịch 50\Data\`: Bản Việt hóa giữ nguyên thuật ngữ gốc Tiếng Anh (trang bị, kỹ năng, lớp nhân vật, chủng loài, chỉ số D&D, địa danh, thế lực, tên nhiệm vụ), không kèm âm thanh lồng tiếng.
+  - `Dịch 100\Data\`: Bản Việt hóa toàn diện 100%, không kèm âm thanh lồng tiếng.
+  - `Lồng tiếng\Data\`: Gói âm thanh lồng tiếng Việt độc lập cho Người Dẫn Truyện (chép đè vào thư mục gốc cài game khi người chơi muốn bật giọng đọc tiếng Việt).
+  - `Hướng dẫn\`: Chứa quy tắc dịch thuật AI (`GEMINI.md`, `quy_tac_dich_bg3_google_antigravity.md`), thư viện chuẩn (`BG3_Glossary_ThuVienChuan.json`), bảng Excel tra cứu (`BG3_Tra_Cuu_Thuat_Ngu_Viet_Anh.xlsx`) và hướng dẫn cài đặt (`HUONG_DAN_CAI_DAT_NGUOI_CHOI.md`).
+- **Phạm vi & Tệp triển khai trong `Lồng tiếng\Data\` (`7.631` tệp `.wem` / `9.448 / 9.448` MapKeys — 100%):**
+  - Âm thanh Wwise Vorbis Mono 48 kHz (`-q 7`, chuẩn hóa `Active Speech RMS = -19,20 dB`, đỉnh `<= -2,00 dB`) đặt tại `Lồng tiếng\Data\Mods\Gustav\Localization\English\Soundbanks\vNARRATOR_*.wem` cùng bảng thời lượng `NARRATOR.lsf` (`9.448 / 9.448` MapKeys).
+  - Đồng bộ thời gian hiển thị phụ đề & pha cắt cảnh trên **`1.756` tệp Timeline** (`419` `Gustav` + `1.328` `GustavDev` + `9` `Shared`) tại `Lồng tiếng\Data\Public\Gustav\Timeline\Generated\*.lsf`, `Lồng tiếng\Data\Public\GustavDev\Timeline\Generated\*.lsf`, và `Lồng tiếng\Data\Public\Shared\Timeline\Generated\*.lsf` (kéo dài `TLVoice.EndTime` kèm biên an toàn `+0,25s`).
 - **Chuẩn nhịp ngắt dấu câu `1,5x` (Pause Aligner v3 — đếm âm tiết tiếng Việt):**
   - `. / ? / !` = `1,20s` | `...` = `1,17s` | `—` = `0,96s` | `:` = `0,84s` | `;` = `0,81s` | `,` = `0,66s` (lọc chống cắt âm tắc cuối `-p/-t/-c/-ch`, bỏ qua dấu `...` đầu câu, chuyển tiếp cosine fade `15ms`).
 - **Quy tắc đồng bộ Phụ đề ⇄ Lồng tiếng:** Toàn bộ `632` nhóm câu dùng chung tệp `.wem` (`1.695` UID phụ trong `01_Narrator_and_Player_Actions.loca`) được giữ đồng nhất 100% từng chữ với câu chuẩn đã lồng tiếng. Khi sửa bất kỳ câu dẫn truyện nào thuộc nhóm dùng chung `.wem`, phải cập nhật đồng bộ tất cả các UID cùng trỏ về `.wem` đó.
-- **Khôi phục giọng gốc tiếng Anh:** Chỉ cần xóa 3 thư mục `Data\Mods\Gustav\Localization\English\Soundbanks`, `Data\Public\Gustav\Timeline`, và `Data\Public\GustavDev\Timeline` (giữ nguyên `Data\Localization` và `Data\Public\Game`).
+- **Khôi phục giọng gốc tiếng Anh (trong thư mục cài game):** Chỉ cần xóa **4** thư mục `Data\Mods\Gustav\Localization\English\Soundbanks`, `Data\Public\Gustav\Timeline`, `Data\Public\GustavDev\Timeline`, và `Data\Public\Shared\Timeline` (giữ nguyên `Data\Localization\Vietnamese`, `Data\Localization\language.lsx` và `Data\Public\Game\GUI`; tuyệt đối không xóa cả thư mục `Data\Localization`).

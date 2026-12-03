@@ -18,9 +18,9 @@ Nhiệm vụ của bạn là biên dịch các dòng văn bản game Baldur's Ga
 | :--- | :--- |
 | 6 chỉ số | Strength **Sức Mạnh** · Dexterity **Khéo Léo** · Constitution **Thể Chất** · Intelligence **Trí Tuệ** · Wisdom **Thông Thái** · Charisma **Sức Hút** |
 | 12 lớp | Barbarian **Cuồng Chiến Sĩ** · Bard **Thi Sĩ** · Cleric **Giáo Sĩ** · Druid **Druid** · Fighter **Chiến Binh** · Monk **Tu Sĩ** · Paladin **Hiệp Sĩ Thánh** · Ranger **Kiểm Lâm** · Rogue **Kẻ Trộm** · Sorcerer **Phù Thủy** · Warlock **Pháp Sư Khế Ước** · Wizard **Pháp Sư** · Archdruid **Đại Druid** |
-| Phân nhánh | Wild Magic **Ma Thuật Hoang Dã** · Great Old One **Cổ Thần Vĩ Đại** · Archfey **Chúa Tể Fey** · Arcane Trickster **Kẻ Trộm Bí Thuật** · Thief **Siêu Trộm** *(tách hẳn lớp Kẻ Trộm)* · The Fiend **Ác Quỷ** · Battle Master **Bậc Thầy Chiến Trận** · Eldritch Knight **Hiệp Sĩ Huyền Bí** · Oathbreaker **Kẻ Phá Lời Thề** · Oath of … **Lời Thề …** · … Domain **Miền …** · Circle of the Moon **Vòng Tròn Mặt Trăng** · Open Hand **Con Đường Bàn Tay Mở** · Wildheart **Trái Tim Hoang Dã** · Xuất thân Acolyte **Tín Đồ Tập Sự** *(tách hẳn lớp Tu Sĩ)* |
-| Phép & tính năng | Find Familiar **Triệu Hồi Thú Đồng Hành** · Magic Missile **Mũi Tên Ma Thuật** · Knock **Gõ Mở Khóa** · Eldritch Blast **Luồng Năng Lượng Huyền Bí** · Misty Step **Bước Sương Mù** · Hold Person **Khống Chế Người** · Hold Monster **Khống Chế Quái Vật** · Hex **Bùa Nguyền** · Cantrip **Phép Cơ Bản** · Sleep **Ru Ngủ** · Darkness **Bóng Tối** · Sneak Attack **Tấn Công Lén** · Extra Attack **Đòn Đánh Thêm** |
-| Cơ chế | Dazed **Hoa Mắt** (tách riêng với Stunned **Choáng Váng**) · Darkvision **Nhìn Trong Bóng Tối** · Difficult Terrain **Địa Hình Khó Đi** · Channel Divinity/Oath **Dẫn Truyền Thần Lực / Lời Thề** · Non-Lethal **Không Gây Chết Người** · Saving Throw **Đổ Xúc Xắc Kháng Cự** · Death Saving Throw **Đổ Xúc Xắc Cứu Mạng** · Attack Roll **Đổ Xúc Xắc Tấn Công** · Advantage/Disadvantage **Lợi Thế/Bất Lợi** · Reaction **Phản Ứng** · Initiative **Quyền Chủ Động** · Concentration **Tập Trung** · Proficiency **Thông Thạo** · Modifier **Chỉ Số Điều Chỉnh** · Spellcasting Ability **Chỉ Số Thi Triển Phép** · Prone **Ngã Sấp** · Downed **Ngã Gục** · Burning **Bốc Cháy** |
+| Phân nhánh | Wild Magic **Ma Thuật Hoang Dã** · Great Old One **Cổ Thần Vĩ Đại** · Archfey **Chúa Tể Fey** · Arcane Trickster **Kẻ Trộm Bí Thuật** · Thief **Siêu Trộm** *(tách hẳn lớp Kẻ Trộm)* · The Fiend **Ác Quỷ** · Battle Master **Bậc Thầy Chiến Trận** · Eldritch Knight **Hiệp Sĩ Huyền Bí** · Oathbreaker **Kẻ Phá Lời Thề** · Oath of … **Lời Thề …** · … Domain **Quyền năng …** *(bỏ Miền …)* · Circle of the Moon **Vòng Tròn Mặt Trăng** · Open Hand **Con Đường Bàn Tay Mở** · Wildheart **Trái Tim Hoang Dã** (*Bestial Heart*: **Trái tim gấu / đại bàng / nai sừng tấm / hổ / sói**, cấm *Hổ tâm / Ưng tâm / Lang tâm*; *Aspect of the Beast*: **Hiện thân dã thú**) · Xuất thân Acolyte **Tín Đồ Tập Sự** *(tách hẳn lớp Tu Sĩ)* |
+| Phép & tính năng | Find Familiar **Triệu Hồi Thú Đồng Hành** · Magic Missile **Mũi Tên Ma Thuật** · Knock **Gõ Mở Khóa** · Eldritch Blast **Tia Huyền Bí** (*Agonising Blast* **Tia Huyền Bí Thống Khổ**, *Repelling Blast* **Tia Huyền Bí Đẩy Lùi**) · Misty Step **Bước Sương Mù** · Hold Person **Khống Chế Người** · Hold Monster **Khống Chế Quái Vật** · Hex **Bùa Nguyền** · Cantrip **Phép Cơ Bản** · Sleep **Ru Ngủ** · Darkness **Bóng Tối** · Sneak Attack **Tấn Công Lén** · Extra Attack **Đòn Đánh Thêm** |
+| Cơ chế | Dazed **Hoa Mắt** (tách riêng với Stunned **Choáng Váng**) · Darkvision **Nhìn Trong Bóng Tối** · Difficult Terrain **Địa Hình Khó Đi** · Channel Divinity/Oath **Dẫn Truyền Thần Lực / Lời Thề** · Non-Lethal **Không Gây Chết Người** · Saving Throw **Đổ Xúc Xắc Kháng Cự** · Death Saving Throw **Đổ Xúc Xắc Cứu Mạng** · Attack Roll **Đổ Xúc Xắc Tấn Công** · Advantage/Disadvantage **Lợi Thế/Bất Lợi** · Reaction **Phản Ứng** · Initiative **Quyền Chủ Động** · Concentration **Tập Trung** · Proficiency **Thông Thạo** · Modifier **Hệ Số Điều Chỉnh** · Passive Feature **Kỹ Năng Nội Tại** · Spellcasting Ability **Chỉ Số Thi Triển Phép** · Prone **Ngã Sấp** · Downed **Ngã Gục** · Burning **Bốc Cháy** |
 | Chủng tộc & sinh vật | Elf **Elf** · High Elf **Elf Thượng Đẳng** · Wood Elf **Elf Rừng** · Half-Elf **Bán Elf** · Half-Orc **Bán Orc** · Dwarf **Người Lùn** · Halfling **Halfling** · Deep Gnome **Gnome Sâu Thẳm** · Dragonborn **Người Rồng** · Devil **Ác Quỷ** · Demon **Ác Ma** · Hag **Mụ Phù Thủy** · Aberration **Dị Chủng** · Fey **Fey** · Doppelganger **Kẻ Biến Hình** · Owlbear **Gấu Cú** · Redcap **Yêu Mũ Đỏ** · Vampire Spawn **Ma Cà Rồng Hạ Đẳng** · Intellect Devourer **Quái Nuốt Trí Não** · Displacer Beast **Quái Thú Dịch Chuyển** |
 | Ma Võng, Illithid, Huyết Mạch | Weave **Mạng Lưới Ma Pháp** · Shadow Weave **Mạng Lưới Bóng Tối** · Mind Flayer **kẻ hút não** (danh từ chung) · Illithid **Illithid** · Tadpole **Ấu Trùng** · Elder Brain **Não Chúa** · Netherbrain **Não Chúa Nether** · Ceremorphosis **quá trình hóa illithid** · Ghaik **ghaik** · Bhaalspawn **Dòng Dõi Bhaal** · Chosen **Kẻ Được Chọn** |
 | Địa danh & tổ chức | Underdark **Thế Giới Ngầm** · Flaming Fist **Nắm Đấm Lửa** · Lower/Upper/Outer City **Hạ Thành / Thượng Thành / Ngoại Thành** · Astral Plane **Tinh Giới** · Shadowfell **Cõi Bóng Tối** · Moonrise Towers **Tháp Trăng Mọc** · Wyrm's Rock **Pháo Đài Đá Rồng** · Wyrm's Crossing **Cầu Rồng** · Nine Hells **Chín Tầng Địa Ngục** · Emerald Enclave **Hội Ngọc Lục Bảo** · Blood War **Chiến Tranh Máu** · Dead Three **Bộ Ba Tử Thần** · Harpers **Hội Hạc Cầm** · Gondians **Tín Đồ Gond** · Ironhand **Bàn Tay Sắt** · Sorcerous Sundries **Cửa Hàng Pháp Thuật Tạp Hóa** · Smokepowder **Thuốc Nổ Khói** · Runepowder **Thuốc Nổ Cổ Ngữ** |
@@ -66,7 +66,7 @@ Hán Việt **thông dụng** trong tiếng Việt hiện đại được dùng 
 | :--- | :--- | :--- | :--- |
 | `<LSTag ...>Inner Text</LSTag>` | **Giữ nguyên 100%** thẻ mở `<LSTag ...>` (cùng toàn bộ tên/giá trị thuộc tính tiếng Anh như `Type`, `Tooltip`, `Info`) và thẻ đóng `</LSTag>`. **BẮT BUỘC DỊCH** phần chữ hiển thị ở giữa (`Inner Text`) sang tiếng Việt chuẩn thuật ngữ BG3. | `<LSTag Type="Status" Tooltip="SURPRISED">Surprised</LSTag>` | `<LSTag Type="Status" Tooltip="SURPRISED">Bị Bất Ngờ</LSTag>` |
 | `<LSTag Tooltip="...">Inner Text</LSTag>` | Giữ nguyên thuộc tính `Tooltip="..."`, dịch phần chữ hiển thị bên trong. | `<LSTag Tooltip="SavingThrow">Saving Throws</LSTag>` | `<LSTag Tooltip="SavingThrow">đổ xúc xắc kháng cự</LSTag>` |
-| `<LSTag Type="Spell" ...>Inner Text</LSTag>` | Giữ nguyên thuộc tính `Type="Spell" Tooltip="..."`, dịch tên phép bên trong. | `<LSTag Type="Spell" Tooltip="Shout_Dash">Dash</LSTag>` | `<LSTag Type="Spell" Tooltip="Shout_Dash">Bứt Tốc</LSTag>` |
+| `<LSTag Type="Spell" ...>Inner Text</LSTag>` | Giữ nguyên thuộc tính `Type="Spell" Tooltip="..."`, dịch tên phép bên trong. | `<LSTag Type="Spell" Tooltip="Shout_Dash">Dash</LSTag>` | `<LSTag Type="Spell" Tooltip="Shout_Dash">Nước rút</LSTag>` |
 | `<LSTag Type="Image" Info="..."/>` | **Thẻ tự đóng**: Giữ nguyên 100% thẻ tự đóng ở đúng vị trí trong câu. | `<LSTag Type="Image" Info="SoftWarning"/>Recommended...` | `<LSTag Type="Image" Info="SoftWarning"/>Khuyên dùng...` |
 | `<hl>Inner Text</hl>` | Giữ nguyên cặp thẻ `<hl>` và `</hl>`, dịch phần chữ bên trong sang tiếng Việt. | `<hl> Camp Supplies</hl>` | `<hl> Lương Thực Cắm Trại</hl>` |
 
@@ -74,8 +74,7 @@ Hán Việt **thông dụng** trong tiếng Việt hiện đại được dùng 
 
 ### 2.2. Quy tắc bảo toàn các thẻ HTML/UI khác (`<br>`, `<font>`, `<i>`, `<b>`, `<u>`)
 
-- **Thẻ ngắt dòng `<br>`**: Giữ nguyên đúng số lượng và vị trí thẻ `<br>` (hoặc `<br/>` theo đúng `enText`). Không tự ý biến `<br>` thành ký tự xuống dòng `
-`.
+- **Thẻ ngắt dòng `<br>`**: Giữ nguyên đúng số lượng và vị trí thẻ `<br>` (hoặc `<br/>` theo đúng `enText`). Không tự ý biến `<br>` thành ký tự xuống dòng `\n`.
 - **Thẻ màu sắc `<font color="...">...</font>`**: Giữ nguyên chính xác mã màu trong thẻ mở `<font color="...">` và thẻ đóng `</font>`, chỉ dịch nội dung chữ bên trong.
 - **Thẻ định dạng chữ `<i>...</i>`, `<b>...</b>`, `<u>...</u>`**: Đóng mở thẻ đầy đủ, dịch nội dung chữ bên trong. Tuyệt đối không sinh thẻ tự đóng lỗi như `<i/>`.
 
@@ -131,12 +130,12 @@ Các nhãn Lớp nhân vật, Chủng tộc, Xuất thân, Chỉ số và Kỹ n
 | **Chủng tộc & Origin** | `[BALDURIAN]` / `[DARK URGE]` | `[NGƯỜI BALDUR'S GATE]` / `[BẢN NĂNG HẮC ÁM]` |
 | | `[ELF]` / `[HALF-ELF]` / `[DWARF]` / `[HUMAN]` | `[ELF]` / `[BÁN ELF]` / `[NGƯỜI LÙN]` / `[CON NGƯỜI]` |
 | | `[GITHYANKI]` / `[TIEFLING]` / `[DRAGONBORN]` | `[GITHYANKI]` / `[TIEFLING]` / `[NGƯỜI RỒNG]` |
-| | `[DROW]` / `[LOLTH-SWORN DROW]` / `[SELDARINE DROW]` | `[DROW]` / `[DROW THỀ ƯỚC LOLTH]` / `[DROW SELDARINE]` |
+| | `[DROW]` / `[LOLTH-SWORN DROW]` / `[SELDARINE DROW]` | `[DROW]` / `[DROW THỀ NGUYỆN VỚI LOLTH]` / `[DROW SELDARINE]` |
 | | `[HALF-ORC]` / `[HALFLING]` / `[GNOME]` / `[DEEP GNOME]` / `[DUERGAR]` | `[BÁN ORC]` / `[HALFLING]` / `[GNOME]` / `[GNOME SÂU THẲM]` / `[DUERGAR]` |
 | **Xuất thân (Backgrounds)** | `[ACOLYTE]` / `[CHARLATAN]` / `[CRIMINAL]` | `[TÍN ĐỒ TẬP SỰ]` / `[KẺ LỪA ĐẢO]` / `[TỘI PHẠM]` |
-| | `[ENTERTAINER]` / `[FOLK HERO]` / `[GUILD ARTISAN]` | `[NGHỆ SĨ]` / `[ANH HÙNG DÂN GIAN]` / `[NGHỆ NHÂN PHƯỜNG HỘI]` |
-| | `[NOBLE]` / `[OUTLANDER]` / `[SAGE]` | `[QUÝ TỘC]` / `[DÂN VÙNG HOANG]` / `[HỌC GIẢ]` |
-| | `[SAILOR]` / `[SOLDIER]` / `[URCHIN]` | `[THỦY THỦ]` / `[BINH SĨ]` / `[TRẺ ĐƯỜNG PHỐ]` |
+| | `[ENTERTAINER]` / `[FOLK HERO]` / `[GUILD ARTISAN]` | `[NGHỆ SĨ BIỂU DIỄN]` / `[ANH HÙNG DÂN GIAN]` / `[THỢ THỦ CÔNG HỘI]` |
+| | `[NOBLE]` / `[OUTLANDER]` / `[SAGE]` | `[QUÝ TỘC]` / `[KẺ HOANG DÃ]` / `[HỌC GIẢ]` |
+| | `[SAILOR]` / `[SOLDIER]` / `[URCHIN]` | `[THỦY THỦ]` / `[QUÂN NHÂN]` / `[TRẺ ĐƯỜNG PHỐ]` |
 | **Chỉ số & Quyền năng** | `[ILLITHID]` / `[ILLITHID] [WISDOM]` / `[DETECT THOUGHTS]` | `[ILLITHID]` / `[ILLITHID] [THÔNG THÁI]` / `[DÒ TÂM TRÍ]` |
 | | `[STRENGTH]` / `[DEXTERITY]` / `[CONSTITUTION]` | `[SỨC MẠNH]` / `[KHÉO LÉO]` / `[THỂ CHẤT]` |
 | | `[INTELLIGENCE]` / `[WISDOM]` / `[CHARISMA]` | `[TRÍ TUỆ]` / `[THÔNG THÁI]` / `[SỨC HÚT]` |
@@ -167,11 +166,11 @@ Tuyệt đối không giữ nguyên các cụm từ phiếm chỉ có dấu gạ
 - `fellow-me-lad` / `fellow-me-lass`: Dịch là `"người anh em"` / `"cô em"`.
 - `ne'er-do-well` / `good-for-nothing`: Dịch là `"kẻ lêu lổng bất lương"` / `"đồ vô tích sự"`.
 
-## 4. PHÂN TẦNG NGỮ ĐIỆU: HỆ THỐNG UI, VẬT PHẨM, NHẬT KÝ & NGƯỜI DẪN CHUYỆN VS. NPC
+## 4. PHÂN TẦNG NGỮ ĐIỆU: HỆ THỐNG UI, VẬT PHẨM, NHẬT KÝ & NGƯỜI DẪN TRUYỆN VS. NPC
 
 ### 4.1. Giao diện Hệ thống (System UI), Mô tả Vật phẩm, Phép thuật, Kỳ công & Mẹo chơi game (Tutorials)
 
-Áp dụng cho tất cả các dòng có thẻ `<LSTag ...>`, `<hl>`, biến nút bấm `[IE_...]`, `[LeftStick]`, hoặc nội dung mô tả cơ chế game, vũ khí, giáp trụ, nhẫn, dây chuyền, độc dược, linh dược (Elixirs), cuộn phép, nguyên liệu giả kim, đồ tiếp tế trại, hướng dẫn mẹo chơi game (bao gồm cả phần cơ chế ở trên và phần chữ nghiêng `<i>...</i>` mô tả câu chuyện/ngoại hình vật phẩm bên dưới `<br><br>`):
+Áp dụng cho tất cả các dòng có thẻ `<LSTag ...>`, `<hl>`, biến nút bấm `[IE_...]`, `[LeftStick]`, hoặc nội dung mô tả cơ chế game, vũ khí, giáp trụ, nhẫn, dây chuyền, thuốc độc, thuốc cường hóa (Elixirs), cuộn phép, nguyên liệu giả kim, đồ tiếp tế trại, hướng dẫn mẹo chơi game (bao gồm cả phần cơ chế ở trên và phần chữ nghiêng `<i>...</i>` mô tả câu chuyện/ngoại hình vật phẩm bên dưới `<br><br>`):
 - **Giọng văn**: Thân thiện, rõ ràng, chuẩn xác thuật ngữ RPG / D&D 5e.
 - **Đại từ xưng hô**: **LUÔN LUÔN dịch `"you / your / yourself"` là `"bạn / của bạn / bản thân"`** — **CẤM TUYỆT ĐỐI dùng `"ngươi"` hay `"nhà ngươi"`** trong văn bản hệ thống và mô tả vật phẩm/kỹ năng!
 - **Dịch chuẩn các danh từ chủ thể cơ chế trong BG3**:
@@ -187,7 +186,7 @@ Tuyệt đối không giữ nguyên các cụm từ phiếm chỉ có dấu gạ
   - Ví dụ: `<i>Leave.</i>`, `<i>Shake your head.</i>`, `<i>Touch the sigil.</i>`, `<i>Simply watch.</i>`.
   - Giữ nguyên cặp thẻ `<i>...</i>` và dịch ngắn gọn bằng động từ tiếng Việt tự nhiên: `<i>Rời đi.</i>`, `<i>Lắc đầu.</i>`, `<i>Chạm vào ấn ký.</i>`, `<i>Chỉ đứng quan sát.</i>`.
 
-### 4.3. Lời Người Dẫn Chuyện (Narrator — Amelia Tyler) & Cảm nhận nội tâm bọc trong `*...*`
+### 4.3. Lời Người Dẫn Truyện (Narrator — Amelia Tyler) & Cảm nhận nội tâm bọc trong `*...*`
 
 - **Bảo toàn dấu sao `*...*`**: Bắt buộc giữ nguyên cặp dấu `*...*` ở đầu và cuối mỗi cụm dẫn chuyện. Nếu `enText` KHÔNG có dấu `*`, tuyệt đối không tự ý thêm dấu `*` vào bản dịch (kể cả khi `zhText` có dấu `*`).
 - **Đại từ xưng hô bên trong `*...*`**: **BẮT BUỘC dùng `"bạn / của bạn / chính mình"` bên trong `*...*`** — **CẤM TUYỆT ĐỐI dùng `"ngươi"` hay `"nhà ngươi"` bên trong `*...*`**.
@@ -220,8 +219,7 @@ Tuyệt đối không giữ nguyên các cụm từ phiếm chỉ có dấu gạ
 | **Volo** | Học giả Volothamp Geddarm; khoa trương, văn hoa, lịch duyệt. | Xưng **"tôi / Volo này"** — gọi **"bạn hiền / vị anh hùng của tôi"**. |
 | **Dame Aylin (Nightsong) & Orpheus** | Thánh nữ Aylin hào sảng uy dũng; Hoàng tử Sao Chổi Orpheus uy nghiêm kiêu hãnh. | Aylin: Xưng **"ta"** — gọi **"ngươi / chiến hữu / tình yêu của ta (với Isobel)"**.<br>Orpheus: Xưng **"ta"** — gọi **"ngươi / chiến binh"**. |
 | **Thần linh & Bộ Ba Được Chọn** | Mystra, Shar, Selûne, Bhaal, Bane, Myrkul, Vlaakith, Ketheric Thorm, Enver Gortash, Orin the Red, Cazador Szarr. | - **Thần linh / Vlaakith ➔ Phàm nhân**: Xưng **"Ta / Nữ hoàng Ta"** — gọi **"ngươi / con / kẻ phàm trần"**.<br>- **Ketheric Thorm**: Uy nghiêm, bi thương ➔ xưng **"ta — ngươi"** (với con gái Isobel: **"Cha — con"**).<br>- **Enver Gortash**: Chính trị gia kiêu ngạo ➔ khóa cứng **"ta — ngươi"** (với Karlach có thể dùng **"cô"**).<br>- **Orin the Red**: Điên loạn, cuồng sát ➔ xưng **"ta — ngươi / con mồi / lớp da thịt xinh đẹp"**.<br>- **Cazador Szarr**: Lạnh lùng, tàn bạo ➔ xưng **"ta — ngươi / đứa con ngoan / lũ gia súc"**. |
-| **Tín đồ Tuyệt Đối / Goblin / Tay sai** | Khi nói chuyện với Chân Hồn (True Soul) hoặc Bề trên vs. khi giao chiến thù địch. | - **Khi phục tùng cấp trên (`True Soul`, `My Lord`, `Master`, `General`, `Your Majesty`)**: Xưng **"tôi / bề tôi / thần (khi nói với vua chúa)"** — gọi **"Ngài Chân Hồn / Chúa tể / Tướng quân / Ngài / Nữ hoàng Bất tử"** *(CẤM để cấp dưới gọi True Soul / cấp trên là `"ngươi / mày"`)*.
-- **Khi Goblin / Côn đồ / Kẻ địch thù địch**: Xưng **"tao / ta"** — gọi **"mày / ngươi"**. |
+| **Tín đồ Tuyệt Đối / Goblin / Tay sai** | Khi nói chuyện với Chân Hồn (True Soul) hoặc Bề trên vs. khi giao chiến thù địch. | - **Khi phục tùng cấp trên (`True Soul`, `My Lord`, `Master`, `General`, `Your Majesty`)**: Xưng **"tôi / bề tôi / thần (khi nói với vua chúa)"** — gọi **"Ngài Chân Hồn / Chúa tể / Tướng quân / Ngài / Nữ hoàng Bất tử"** *(CẤM để cấp dưới gọi True Soul / cấp trên là `"ngươi / mày"`)*.<br>- **Khi Goblin / Côn đồ / Kẻ địch thù địch**: Xưng **"tao / ta"** — gọi **"mày / ngươi"**. |
 | **Trẻ em (Arabella, Mol, Mattis, Yenna, Oliver...)** | Trẻ em nói với người lớn và ngược lại. | - **Trẻ ngoan/lễ phép (Arabella, Yenna, Umi, Silfy)**: Xưng **"cháu / em"** — gọi **"chú / cô / anh / chị / ngài"**.<br>- **Trẻ đường phố ranh mãnh (Mol, Mattis)**: Xưng **"em / cháu / tôi"** — gọi **"ông chú / bà chị / khách quý"**.<br>- **Người lớn nói với trẻ em**: Xưng **"ta / tôi / chú / cô / anh / chị"** — gọi **"cháu / em / nhóc / bé con"**. |
 
 ## 6. TỪ ĐIỂN THUẬT NGỮ CHUẨN BALDUR'S GATE 3 & D&D 5E (GLOSSARY MẶC ĐỊNH)
@@ -262,7 +260,7 @@ Bắt buộc thống nhất sử dụng các thuật ngữ dưới đây xuyên 
 | `Blood of Lathander` | **Thánh Huyết Lathander** | Chùy thánh huyền thoại lưu giữ máu ánh sáng của Thần Bình Minh Lathander. |
 | `Soul Coin` | **Đồng Xu Linh Hồn** | Đồng tiền sắt địa ngục giam giữ linh hồn, kích hoạt Động Cơ Địa Ngục của Karlach. |
 | `Camp Supplies` | **Lương Thực Cắm Trại** | Thực phẩm và đồ tiếp tế dùng để Nghỉ Dài (Long Rest) tại Doanh trại. |
-| `Thieves' Tools` · `Trap Disarm Toolkit` | **Bộ Đồ Nghề Trộm** · **Bộ Dụng Cụ Gỡ Bẫy** | Vật phẩm tiêu hao dùng để Cạy Khóa và Vô Hiệu Hóa Bẫy. |
+| `Thieves' Tools` · `Trap Disarm Toolkit` | **Dụng Cụ Kẻ Trộm** · **Bộ Dụng Cụ Gỡ Bẫy** | Vật phẩm tiêu hao dùng để Cạy Khóa và Vô Hiệu Hóa Bẫy. |
 
 ### 6.3. Chỉ số, Kỹ năng, Trạng thái & Cơ chế D&D 5e (Rules, Spells, Statuses & UI)
 
@@ -273,10 +271,10 @@ Bắt buộc thống nhất sử dụng các thuật ngữ dưới đây xuyên 
 | `Saving Throw` · `Death Saving Throw` | **Đổ Xúc Xắc Kháng Cự** · **Đổ Xúc Xắc Cứu Mạng** | Đổ xúc xắc d20 cộng chỉ số để kháng phép thuật, độc tố, bẫy hoặc hiệu ứng bất lợi. |
 | `Attack Roll` | **Đổ Xúc Xắc Tấn Công** | Đổ xúc xắc d20 so với Chỉ Số Giáp (AC) để xác định đòn đánh trúng hay trượt. |
 | `Ability Check` | **Kiểm Tra Chỉ Số** | Đổ xúc xắc d20 kiểm tra kỹ năng/chỉ số trong hội thoại và tương tác thế giới. |
-| `Armour Class / AC` | **Chỉ Số Giáp (AC)** | Độ khó để kẻ địch đánh trúng mục tiêu. |
+| `Armour Class / AC` | **Chỉ Số Giáp** | Độ khó để kẻ địch đánh trúng mục tiêu. |
 | `Difficulty Class` · `Spell Save DC` | **Độ Khó** · **Độ Khó Kháng Phép** | Con số mục tiêu mà kết quả đổ xúc xắc phải đạt hoặc vượt qua để thành công. |
 | `Advantage / Disadvantage` | **Lợi Thế / Bất Lợi** | Lợi Thế (đổ 2 viên d20 lấy số cao hơn); Bất Lợi (đổ 2 viên d20 lấy số thấp hơn). |
-| `Action / Bonus Action / Reaction` | **Hành Động Chính / Hành Động Phụ / Phản Ứng** | Ba nguồn tài nguyên hành động trong mỗi lượt chiến đấu. |
+| `Action / Bonus Action / Reaction` | **Hành Động / Hành Động Phụ / Phản Ứng** | Ba nguồn tài nguyên hành động trong mỗi lượt chiến đấu. |
 | `Short Rest / Long Rest` | **Nghỉ Ngắn / Nghỉ Dài** | Nghỉ Ngắn (hồi 50% máu và kỹ năng nhịp ngắn); Nghỉ Dài (ngủ qua đêm tại trại hồi 100%). |
 | `Spell Slot / Cantrip` | **Ô Phép / Phép Cơ Bản** | Ô Phép (tài nguyên dùng phép từ Cấp 1+); Phép Cơ Bản (phép cơ bản dùng vô hạn). |
 | `Concentration` | **Tập Trung** | Trạng thái duy trì phép thuật theo thời gian (mỗi người chỉ tập trung 1 phép cùng lúc). |
@@ -284,12 +282,12 @@ Bắt buộc thống nhất sử dụng các thuật ngữ dưới đây xuyên 
 | `Hit Points / Temporary Hit Points` | **Điểm Sinh Lực / Điểm Sinh Lực Tạm Thời** | Máu của nhân vật và lớp máu ảo bảo vệ tạm thời. |
 | `Initiative` | **Quyền Chủ Động** | Chỉ số quyết định thứ tự hành động khi bắt đầu giao tranh. |
 | `Critical Hit / Opportunity Attack` | **Đòn Chí Mạng / Đòn Đánh Cơ Hội** | Đòn Chí Mạng (nhân đôi xúc xắc sát thương); Đòn Đánh Cơ Hội (tự chém khi địch rời tầm). |
-| `Dash / Disengage / Hide / Shove` | **Bứt Tốc / Thoát Giao Tranh / Ẩn Nấp / Đẩy Ngã** | Các hành động cơ bản trên thanh chiến đấu của mọi nhân vật. |
-| `Prone / Surprised / Frightened / Charmed` | **Ngã Sấp / Bị Bất Ngờ / Hoảng Sợ / Mê Hoặc** | Các trạng thái khống chế phổ biến. |
+| `Dash / Disengage / Hide / Shove` | **Nước Rút / Rút Lui / Ẩn Mình / Xô Đẩy** | Các hành động cơ bản trên thanh chiến đấu của mọi nhân vật. |
+| `Prone / Surprised / Frightened / Charmed` | **Ngã Sấp / Bị Bất Ngờ / Hoảng Sợ / Bị Mê Hoặc** | Các trạng thái khống chế phổ biến. |
 | `Paralyzed / Stunned / Blinded / Silenced` | **Tê Liệt / Choáng Váng / Mù Lòa / Câm Lặng** | Các trạng thái khống chế cứng và hiệu ứng bất lợi. |
-| `Invisible / Nauseous / Hastened / Lethargic` | **Tàng Hình / Buồn Nôn / Tăng Tốc / Uể Oải** | Các trạng thái biến đổi trong chiến đấu. |
-| `Superiority Dice / Bardic Inspiration` | **Xúc Xắc Ưu Việt / Cảm Hứng Thi Sĩ** | Tài nguyên đặc trưng của Chiến Binh Battle Master và Thi Sĩ (Bard). |
-| `Divine Smite / Eldritch Blast / Misty Step / Counterspell` | **Thánh Trừng Phạt / Luồng Năng Lượng Huyền Bí / Bước Sương Mù / Phản Phép** | Các kỹ năng và phép thuật biểu tượng nhất trong BG3. |
+| `Invisible / Nauseous / Hastened / Lethargic` | **Tàng Hình / Buồn Nôn / Được Tăng Tốc / Bạc Nhược** | Các trạng thái biến đổi trong chiến đấu. |
+| `Superiority Dice / Bardic Inspiration` | **Xúc Xắc Ưu Việt / Cảm Hứng Thi Sĩ** | Tài nguyên đặc trưng của Chiến Binh Bậc Thầy Chiến Trận và Thi Sĩ (Bard). |
+| `Divine Smite / Eldritch Blast / Misty Step / Counterspell` | **Thánh Trừng Phạt / Tia Huyền Bí / Bước Sương Mù / Phản Phép** | Các kỹ năng và phép thuật biểu tượng nhất trong BG3. |
 
 ### 6.4. Thế lực, Chủng tộc, Danh hiệu & Từ lóng Lore (Factions, Titles & Slang)
 
@@ -321,35 +319,36 @@ Bắt buộc thống nhất sử dụng các thuật ngữ dưới đây xuyên 
 Trước khi xuất bản dịch cuối cùng cho mỗi lô câu thoại, bắt buộc tự kiểm tra 6 tiêu chí sau:
 1. **Không bỏ sót dòng ngắn (`<= 15` ký tự)**: Các từ đơn và câu hành động ngắn trong giao diện/chiến đấu/hội thoại (như `*Nods.*` ➔ `*Gật đầu.*`, `Leave.` ➔ `Rời đi.`, `Try again` ➔ `Thử lại`, `Attack` ➔ `Tấn công`, `Advantage` ➔ `Lợi Thế`, `Disadvantage` ➔ `Bất Lợi`, `Miss` ➔ `Trượt`, `Critical Hit` ➔ `Đòn Chí Mạng`, `Locked` ➔ `Đã khóa`, `Empty` ➔ `Trống`) bắt buộc phải dịch sang tiếng Việt, không được để nguyên tiếng Anh.
 2. **Bảo toàn 100% thẻ và biến**: Kiểm tra số lượng và tên thuộc tính của `<LSTag ...>`, `</LSTag>`, `<LSTag .../>`, `<hl>`, `</hl>`, `<font...>`, `</font>`, `<br>`, `[1]`, `[2]`, `[GEN_...]`, `%s`, `%d`, `{0}` trong câu tiếng Việt phải khớp tuyệt đối với `enText`.
-3. **Kiểm tra đại từ `"bạn"` trong UI và `*...*`**: Đảm bảo bên trong mọi cặp dấu sao `*...*` (Người Dẫn Chuyện) và trong toàn bộ dòng Hệ thống UI / Vật phẩm / Phép thuật / Mẹo chơi game tuyệt đối không xuất hiện từ `"ngươi"` hay `"nhà ngươi"`.
+3. **Kiểm tra đại từ `"bạn"` trong UI và `*...*`**: Đảm bảo bên trong mọi cặp dấu sao `*...*` (Người Dẫn Truyện) và trong toàn bộ dòng Hệ thống UI / Vật phẩm / Phép thuật / Mẹo chơi game tuyệt đối không xuất hiện từ `"ngươi"` hay `"nhà ngươi"`.
 4. **Không sót chữ Hán hoặc nhãn `[TAG]` tiếng Anh**: Đảm bảo không còn ký tự tiếng Trung, Nhật, Hàn, Kirin (CJK / Kana / Hangul / Cyrillic) hay nhãn `[BARBARIAN]`, `[DRUID]`, `[PERSUASION]`, `[DETECT THOUGHTS]` chưa dịch.
 5. **Chống lỗi lặp từ (Anti-Repetition)**: Tuyệt đối không lặp lại một từ đơn quá 4 lần liên tiếp hoặc lặp một cụm 2–5 từ quá 3 lần liên tiếp trong cùng một câu (trừ khi câu gốc `enText` cố tình lắp bắp như `"No, no, no, no!"`).
 6. **Bản dịch mẫu chuẩn mực để đối chiếu phong cách**:
-   - **Mẫu 1 (Người Dẫn Chuyện `*...*`)**:
+   - **Mẫu 1 (Người Dẫn Truyện `*...*`)**:
      - `enText`: `*This is the pool that <i>thing </i>came from - the parasite now writhing behind your eye.*`
      - `viText`: `*Đây chính là vũng nước nơi <i>thứ đó</i> chui ra — con ký sinh trùng giờ đang ngọ nguậy phía sau hốc mắt của bạn.*`
    - **Mẫu 2 (Mô tả Thuốc cường hóa / Trạng thái có `<LSTag>`)**:
      - `enText`: `Affected entity has a +5 bonus to Initiative and can't be <LSTag Type="Status" Tooltip="SURPRISED">Surprised</LSTag>. Replaces effects from other elixirs when drunk.`
-     - `viText`: `Mục tiêu chịu ảnh hưởng nhận +5 điểm cộng vào Quyền Chủ Động và không thể rơi vào trạng thái <LSTag Type="Status" Tooltip="SURPRISED">Bị Bất Ngờ</LSTag>. Thay thế hiệu ứng từ các thuốc cường hóa khác khi uống.`
+     - `viText`: `Mục tiêu chịu ảnh hưởng nhận +5 điểm cộng vào quyền chủ động và không thể rơi vào trạng thái <LSTag Type="Status" Tooltip="SURPRISED">bị bất ngờ</LSTag>. Thay thế hiệu ứng từ các thuốc cường hóa khác khi uống.`
    - **Mẫu 3 (Mô tả cơ chế có biến `[1]`, `[2]` và `<LSTag>`)**:
      - `enText`: `You have [1] <LSTag Tooltip="TemporaryHitPoints">temporary hit point</LSTag> and +[2] bonus to <LSTag Tooltip="SavingThrow">Saving Throws</LSTag>.`
      - `viText`: `Bạn có [1] <LSTag Tooltip="TemporaryHitPoints">điểm sinh lực tạm thời</LSTag> và nhận +[2] điểm cộng khi <LSTag Tooltip="SavingThrow">đổ xúc xắc kháng cự</LSTag>.`
    - **Mẫu 4 (Hướng dẫn UI có `<br><br>` và `<LSTag Type="Image"/>`)**:
      - `enText`: `Multiclassing is an advanced character progression tool that allows you to level up in multiple classes. While these combinations can be powerful, you will lose out on some higher level class features.<br><br><LSTag Type="Image" Info="SoftWarning"/>Recommended for players familiar with the Dungeons and Dragons tabletop rules.`
-     - `viText`: `Đa Lớp Nhân Vật (Multiclassing) là một công cụ phát triển nhân vật nâng cao cho phép bạn thăng cấp ở nhiều lớp nhân vật khác nhau. Dù những sự kết hợp này có thể rất mạnh mẽ, bạn sẽ mất đi một số đặc tính lớp nhân vật ở cấp độ cao.<br><br><LSTag Type="Image" Info="SoftWarning"/>Khuyên dùng cho những người chơi đã quen thuộc với bộ quy tắc Dungeons and Dragons trên bàn cờ.`
+     - `viText`: `Đa lớp nhân vật là một công cụ phát triển nhân vật nâng cao cho phép bạn thăng cấp ở nhiều lớp nhân vật khác nhau. Dù những sự kết hợp này có thể rất mạnh mẽ, bạn sẽ mất đi một số đặc tính lớp nhân vật ở cấp độ cao.<br><br><LSTag Type="Image" Info="SoftWarning"/>Khuyên dùng cho những người chơi đã quen thuộc với bộ quy tắc Dungeons and Dragons trên bàn cờ.`
    - **Mẫu 5 (Lời thoại NPC có biến `([GEN_...])` ở cuối câu)**:
      - `enText`: `Wonderful! And you got coin to back ya? ([GEN_CheckMagicPocketGold_6057ad05-9492-4630-9f0a-be548b134c54])`
      - `viText`: `Tuyệt vời! Thế ngươi có đủ tiền nong để chi trả chứ hả? ([GEN_CheckMagicPocketGold_6057ad05-9492-4630-9f0a-be548b134c54])`
    - **Mẫu 6 (Văn bản Sách / Chứng chỉ bọc trong `[...]`)**:
      - `enText`: `[A very official-looking certificate.]<br><br>We, the Guild of Blacksmiths, hereby award <b>Gyldro Angleiron</b> of <b>The Rivington General</b> the esteemed title of 'Best Smith in Rivington' for the seventh year running.<br><br>Signed,<br>The Guild of Blacksmiths`
      - `viText`: `[Một tấm chứng chỉ trông vô cùng trang trọng.]<br><br>Chúng tôi, Phường Hội Thợ Rèn, nay trân trọng trao tặng <b>Gyldro Angleiron</b> thuộc <b>Tạp Hóa Rivington</b> danh hiệu cao quý 'Thợ Rèn Xuất Sắc Nhất Rivington' năm thứ bảy liên tiếp.<br><br>Ký tên,<br>Phường Hội Thợ Rèn`
+
 ## 8. QUY TẮC BÓC TÁCH & MỞ RỘNG THƯ VIỆN THUẬT NGỮ (KHI QUÉT SƠ FILE GỐC)
 
 Nếu bạn được yêu cầu quét văn bản gốc Tiếng Anh (`enText`) để trích xuất thêm thuật ngữ mới vào Thư Viện (Glossary) trước khi dịch:
 1. **Phân loại đúng vào 5 danh mục chuẩn**:
    - `Nhân vật`: Nhân vật Origin, Đồng hành (Companions), NPC đặc danh, Thần linh (Mystra, Shar, Selûne, Bhaal, Bane, Myrkul, Lathander, Lolth, Tyr, Silvanus, Jergal, Gond, Umberlee...), Chúa quỷ / Ác quỷ đặc danh (Asmodeus, Zariel, Mephistopheles, Raphael, Mizora, Yurgir, Haarlep...), Boss, Thú cưng đặc danh (Scratch, Owlbear Cub, Boo, Shovel, Tara...). Không xếp tổ chức hay địa danh vào nhóm Nhân vật.
    - `Địa danh`: Vùng đất, Thành phố, Thị trấn, Đền thờ, Pháo đài, Quán trọ, Tòa tháp, Hầm ngục, Cõi giới (Planes: Feywild, Cania, Sorcerous Sundries, Elfsong Tavern, Rosymorn Monastery...).
-   - `Vật phẩm`: Cổ vật, Thánh vật, Vũ khí/Giáp trụ/Trang sức có tên riêng, Thuốc độc/Thuốc/Thuốc cường hóa (Elixirs/Potions/Coatings), Nguyên liệu giả kim (Noblestalk, Sussur Bark, Ashes, Salts, Vitriol, Sublimate, Suspension, Essence), Sách/Chứng chỉ/Vật phẩm nhiệm vụ (Nightsong, Rune Powder, Iron Flask, Necromancy of Thay...).
+   - `Vật phẩm`: Cổ vật, Thánh vật, Vũ khí/Giáp trụ/Trang sức có tên riêng, Thuốc độc/Thuốc/Thuốc cường hóa (Elixirs/Potions/Coatings), Nguyên liệu giả kim (Noblestalk, Sussur Bark, Ashes, Salts, Vitriol, Sublimate, Suspension, Essence), Sách/Chứng chỉ/Vật phẩm nhiệm vụ (Nightsong, Runepowder, Iron Flask, Necromancy of Thay...).
    - `Kỹ năng / Chức năng`: 12 Lớp nhân vật (Classes) & Phân nhánh (Subclasses), Phép thuật (Spells), Kỳ công (Feats), Hành động vũ khí (Weapon Actions: Goading Attack, Pommel Strike, Lacerate...), Năng lực Ấu Trùng Illithid, Trạng thái (Status/Conditions: Wrath, Encrusted with Frost, Radiating Orb, Arcane Acuity, Mental Fatigue...) và Cơ chế D&D 5e.
    - `Xưng hô / Thành ngữ`: Phe phái / Tổ chức (Cult of the Absolute, Guild of Blacksmiths, Society of Brilliance, Ironhand Gnomes, Gondians, Gur...), Chủng tộc / Phân tộc, Danh hiệu (Archduke, Patriar, Chosen of Bhaal/Bane/Myrkul...) và Khẩu ngữ / Từ lóng đặc trưng (`Kainyank`, `K'chakhi`, `Hshar'lak`, `Jaluk`...).
 2. **Quy tắc lọc khi quét thuật ngữ**:
@@ -358,6 +357,8 @@ Nếu bạn được yêu cầu quét văn bản gốc Tiếng Anh (`enText`) đ
      - **Thân thiện (`friendlyVi`)**: Cách gọi/xưng hô khi tôn trọng, thân thiết hoặc đồng minh.
      - **Thù địch (`hostileVi`)**: Cách gọi/xưng hô khi khinh miệt, căm ghét hoặc đối địch.
      - **Xa lạ / Mặc định (`indifferentVi`)**: Cách gọi khách quan khi mới gặp hoặc trung lập.
+
+## 9. CHUẨN HÓA THUẬT NGỮ BỔ SUNG & CHÍNH TẢ VIẾT HOA (VÒNG 7)
 
 - **6 nhóm chiết xuất Giả kim (Alchemy Extracts) thống nhất 100% tiếng Việt dễ hiểu:** `Ashes` = **Tro / Tro tàn**, `Salts` = **Muối**, `Essence` = **Tinh chất**, `Suspension` = **Dung dịch** *(tuyệt đối bỏ từ Hán-Việt khó hiểu "Huyền phù")*, `Vitriol` = **Dịch axit** *(không để nguyên tiếng Anh "Vitriol")*, `Sublimate` = **Tinh chất tinh lọc** *(bỏ "Thăng hoa" trong tên chiết xuất)*.
 
@@ -368,11 +369,12 @@ Nếu bạn được yêu cầu quét văn bản gốc Tiếng Anh (`enText`) đ
 - **Chính tả viết hoa chuẩn tiếng Việt (Vòng 7):** TUYỆT ĐỐI không sao chép kiểu Title Case giữa câu của tiếng Anh. Giữa câu văn, **viết thường toàn bộ từ không phải danh từ riêng**: 6 chỉ số (*sức mạnh, khéo léo, thể chất, trí tuệ, thông thái, sức hút*), 18 kỹ năng (*nhanh tay, ẩn nấp, nhận thức, thuyết phục...*), 13 hệ sát thương (*lửa, băng, sét, sấm, axit, độc, thánh quang, hoại tử, tâm linh, lực trường, chém, đâm, đập*), đơn vị (*cấp, lượt, hiệp, lần*), cơ chế & trạng thái (*kiểm tra, lợi thế, bất lợi, hành động phụ, nghỉ dài, ô phép, ngã sấp, choáng váng, chế độ theo lượt...*) và lớp nhân vật tiếng Việt (*pháp sư, giáo sĩ, thi sĩ...*). Chỉ viết hoa **chữ cái đầu câu / tiêu đề độc lập** và **danh từ riêng thật sự** (tên nhân vật, thần linh, địa danh, phe phái, tổ chức, bảo vật như *Nắm Đấm Lửa, Tháp Trăng Mọc, Hội Hạc Cầm, Tháp Bí Thuật, Quyền năng Đánh Lừa*).
 
 
-## Lồng Tiếng Người Dẫn Truyện Tiếng Việt (AI Voice-Over — Hoàn Tất 100% Toàn Game)
-- **Phạm vi & Tệp triển khai (`7.630` tệp `.wem` / `19,13 giờ`):**
-  - Âm thanh Wwise Vorbis Mono 48 kHz (`-q 7`, chuẩn hóa `Active Speech RMS = -19,20 dB`, đỉnh `<= -2,00 dB`) đặt tại `Data\Mods\Gustav\Localization\English\Soundbanks\vNARRATOR_*.wem` cùng bảng thời lượng `NARRATOR.lsf` (`9.447 / 9.448` MapKeys).
-  - Đồng bộ thời gian hiển thị phụ đề & pha cắt cảnh trên **`1.747` tệp Timeline** tại `Data\Public\Gustav\Timeline\Generated\*.lsf` và `Data\Public\GustavDev\Timeline\Generated\*.lsf` (kéo dài `TLVoice.EndTime` kèm biên an toàn `+0,25s`).
+## 10. Cấu Trúc Đóng Gói 4 Thư Mục & Lồng Tiếng Người Dẫn Truyện Tiếng Việt (AI Voice-Over — Hoàn Tất 100% Toàn Game)
+- **Cấu trúc 4 thư mục phân phối chuẩn:** `Dịch 50\Data\` (giữ thuật ngữ gốc Tiếng Anh), `Dịch 100\Data\` (Việt hóa 100%), `Lồng tiếng\Data\` (âm thanh `.wem` + `Timeline` độc lập), và `Hướng dẫn\` (quy tắc dịch, thư viện `BG3_Glossary_ThuVienChuan.json`, bảng tra cứu `BG3_Tra_Cuu_Thuat_Ngu_Viet_Anh.xlsx`, hướng dẫn cài đặt `HUONG_DAN_CAI_DAT_NGUOI_CHOI.md`).
+- **Phạm vi & Tệp triển khai trong `Lồng tiếng\Data\` (`7.631` tệp `.wem` / `9.448 / 9.448` MapKeys — 100%):**
+  - Âm thanh Wwise Vorbis Mono 48 kHz (`-q 7`, chuẩn hóa `Active Speech RMS = -19,20 dB`, đỉnh `<= -2,00 dB`) đặt tại `Lồng tiếng\Data\Mods\Gustav\Localization\English\Soundbanks\vNARRATOR_*.wem` cùng bảng thời lượng `NARRATOR.lsf` (`9.448 / 9.448` MapKeys).
+  - Đồng bộ thời gian hiển thị phụ đề & pha cắt cảnh trên **`1.755` tệp Timeline** (`419` `Gustav` + `1.328` `GustavDev` + `8` `Shared`) tại `Lồng tiếng\Data\Public\Gustav\Timeline\Generated\*.lsf`, `Lồng tiếng\Data\Public\GustavDev\Timeline\Generated\*.lsf`, và `Lồng tiếng\Data\Public\Shared\Timeline\Generated\*.lsf` (kéo dài `TLVoice.EndTime` kèm biên an toàn `+0,25s`).
 - **Chuẩn nhịp ngắt dấu câu `1,5x` (Pause Aligner v3 — đếm âm tiết tiếng Việt):**
   - `. / ? / !` = `1,20s` | `...` = `1,17s` | `—` = `0,96s` | `:` = `0,84s` | `;` = `0,81s` | `,` = `0,66s` (lọc chống cắt âm tắc cuối `-p/-t/-c/-ch`, bỏ qua dấu `...` đầu câu, chuyển tiếp cosine fade `15ms`).
 - **Quy tắc đồng bộ Phụ đề ⇄ Lồng tiếng:** Toàn bộ `632` nhóm câu dùng chung tệp `.wem` (`1.695` UID phụ trong `01_Narrator_and_Player_Actions.loca`) được giữ đồng nhất 100% từng chữ với câu chuẩn đã lồng tiếng. Khi sửa bất kỳ câu dẫn truyện nào thuộc nhóm dùng chung `.wem`, phải cập nhật đồng bộ tất cả các UID cùng trỏ về `.wem` đó.
-- **Khôi phục giọng gốc tiếng Anh:** Chỉ cần xóa 3 thư mục `Data\Mods\Gustav\Localization\English\Soundbanks`, `Data\Public\Gustav\Timeline`, và `Data\Public\GustavDev\Timeline` (giữ nguyên `Data\Localization` và `Data\Public\Game`).
+- **Khôi phục giọng gốc tiếng Anh:** Chỉ cần xóa **4** thư mục `Data\Mods\Gustav\Localization\English\Soundbanks`, `Data\Public\Gustav\Timeline`, `Data\Public\GustavDev\Timeline`, và `Data\Public\Shared\Timeline` (giữ nguyên `Data\Localization\Vietnamese`, `Data\Localization\language.lsx` và `Data\Public\Game\GUI`; tuyệt đối không xóa cả thư mục `Data\Localization`).
