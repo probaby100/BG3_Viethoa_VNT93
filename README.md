@@ -1,6 +1,10 @@
 # Việt Hóa Baldur's Gate 3 — Toàn Diện Song Bản 100 / 50 (v4.1.1.7631656.26 • VNT93)
 
 <p align="center">
+  <img src="Hướng%20dẫn/Media/BG3_VietHoa_Banner.png" alt="Việt Hóa Baldur's Gate 3 — Song Bản 100 / 50 (VNT93)" width="100%">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.1.1.7631656.26-2ea44f?style=flat-square" alt="Phiên bản: v4.1.1.7631656.26">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-Patch%208%20%E2%80%A2%20DX11%20%26%20Vulkan-0969da?style=flat-square" alt="Tương thích: Patch 8 • DX11 & Vulkan">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-232.878%20Chu%E1%BB%97i%20%E2%80%A2%20100%25-8250df?style=flat-square" alt="Độ phủ: 232.878 Chuỗi • 100%">
@@ -103,6 +107,8 @@ Lần đầu vào Menu chính, bảng chọn sẽ tự hiện 1 lần để bạ
 │           ├── fonts/bevietnampro/                    # Bộ 6 phông Be Vietnam Pro (và nơi thả thêm phông ngoài)
 │           └── vfs/Public/Game/GUI/                   # 21 phông gốc BG3 Việt hóa, XAML, FallbackFonts & 3 LoadingScreen
 └── Hướng dẫn/
+    ├── Media/
+    │   └── BG3_VietHoa_Banner.png                     # Ảnh giới thiệu tối giản (1300×372) cho GitHub
     ├── BG3_Tra_Cuu_Thuat_Ngu_Viet_Anh.xlsx            # Bảng Excel tra cứu thuật ngữ Việt – Anh (8 tab)
     ├── BG3_Glossary_ThuVienChuan.json                 # Thư viện 8.295 thuật ngữ chuẩn (JSON)
     ├── GEMINI.md                                      # Quy chuẩn cốt lõi dịch BG3 cho AI
