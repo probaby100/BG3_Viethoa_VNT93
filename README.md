@@ -1,7 +1,7 @@
-# Việt Hóa Baldur's Gate 3 — Toàn Diện Song Bản 100 / 50 (v4.1.1.7631656.25 • VNT93)
+# Việt Hóa Baldur's Gate 3 — Toàn Diện Song Bản 100 / 50 (v4.1.1.7631656.26 • VNT93)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.1.1.7631656.25-2ea44f?style=flat-square" alt="Phiên bản: v4.1.1.7631656.25">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.1.1.7631656.26-2ea44f?style=flat-square" alt="Phiên bản: v4.1.1.7631656.26">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-Patch%208%20%E2%80%A2%20DX11%20%26%20Vulkan-0969da?style=flat-square" alt="Tương thích: Patch 8 • DX11 & Vulkan">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-232.878%20Chu%E1%BB%97i%20%E2%80%A2%20100%25-8250df?style=flat-square" alt="Độ phủ: 232.878 Chuỗi • 100%">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-Kh%C3%B4ng%20ghi%20%C4%91%C3%A8%20Data%5C-1f883d?style=flat-square" alt="An toàn: Không ghi đè Data\">
@@ -30,7 +30,7 @@
 
 ## ✨ Tính năng nổi bật
 
-- **Đại tu văn phong toàn diện (`v4.1.1.7631656.25`):** Rà soát và tinh chỉnh trọn bộ `232.878` dòng hội thoại, mô tả phép thuật/vật phẩm, sách truyện và giao diện với nhịp thoại gọn sắc, tự nhiên chuẩn bối cảnh *Forgotten Realms / D&D 5e*, loại bỏ triệt để văn phong dịch máy và kiếm hiệp Hán-Việt, đồng thời chuẩn hóa lại xưng hô cho các nhóm NPC trẻ em.
+- **Đại tu văn phong & sắc thái thoại toàn diện (`v4.1.1.7631656.25 – .26`):** Rà soát và tinh chỉnh trọn bộ `232.878` dòng hội thoại, mô tả phép thuật/vật phẩm, sách truyện và giao diện theo chuẩn *Forgotten Realms / D&D 5e*; chuẩn hóa vai vế/cấp bậc, thán từ cảm xúc, số nhiều ngôi thứ hai, xưng hô NPC trẻ em và khắc phục triệt để lỗi dịch nhầm từ đồng âm trên giao diện/phím bấm.
 - **Tích hợp 3 chế độ ngôn ngữ — Đổi nóng tức thì ngay trong game (`Ctrl + F10` / `F9`):**
   - **`TIẾNG VIỆT 100`:** Việt hóa trọn vẹn 100% toàn bộ văn bản (hội thoại, cốt truyện, phép thuật, vật phẩm, kỹ năng, địa danh, nhiệm vụ).
   - **`TIẾNG VIỆT 50`:** Cốt truyện, hội thoại và mô tả bằng tiếng Việt; giữ nguyên tên phép thuật, trang bị, nội tại (`Feats`), trạng thái (`Statuses`), lớp nhân vật, chủng loài, địa danh, thế lực và cơ chế D&D gốc tiếng Anh để tiện tra cứu Wiki/Build.
@@ -124,8 +124,11 @@ Thư mục `Data\` gốc của game chưa từng bị chỉnh sửa nên game l�
 ## 📋 Lịch sử cập nhật
 
 <details open>
-<summary>Xem chi tiết các phiên bản gần nhất (v4.1.1.7631656.22 → v4.1.1.7631656.25)</summary>
+<summary>Xem chi tiết các phiên bản gần nhất (v4.1.1.7631656.22 → v4.1.1.7631656.26)</summary>
 
+- **v4.1.1.7631656.26 (24-12-2026 — Rà soát sắc thái thoại & sửa triệt để từ đồng âm giao diện):**
+  - Rà soát ngữ dụng chuyên sâu trên `3.827` câu thoại trọng điểm và nâng cấp **`889` dòng gốc + `4` dòng giới tính** (`0` lỗi QA): chuẩn hóa sắc thái vai vế/cấp bậc (`410` dòng), phục hồi thán từ & nhịp cảm xúc tự nhiên (`240` dòng), phân biệt chính xác đại từ ngôi thứ hai số nhiều (`127` dòng), tinh chỉnh khí chất/tính khí (`100` dòng), độ tuổi (`7` dòng) và chuyển giọng nổi giận (`5` dòng).
+  - Sửa triệt để **`16` lỗi từ đồng âm giao diện & tên phím** (đồng bộ cả `TIẾNG VIỆT 100` & `TIẾNG VIỆT 50`): `Performance` trong cài đặt Đồ họa/DLSS (*Biểu diễn* → **`Hiệu năng`**), `Steam Cloud` (*Mây hơi nước* → **`Steam Cloud`**), `Scroll` (*Cuộn phép* → **`Cuộn`**), `Plant` (*Thực vật* → **`Đặt vào`**), `Size` (*Kích cỡ* → **`Dung lượng`**), cùng các phím `Return`, `Esc`, `Command`, `Option`, `Insert`, `Gạch chéo` (`Slash`), `Dấu nháy` (`Quote`) và ``Phím ` `` (`Grave`).
 - **v4.1.1.7631656.25 (24-12-2026 — Đại tu toàn bộ bản dịch v3 & tối ưu gói phát hành):**
   - Đại tu văn phong và chuẩn hóa toàn bộ **`232.878` chuỗi + `1.484` dòng giới tính** (cả **`TIẾNG VIỆT 100`** và **`TIẾNG VIỆT 50`**), đưa nhịp thoại về độ gọn tự nhiên (`~1,05–1,14×` tiếng Anh) với `0` lỗi kỹ thuật/QA.
   - Tinh chỉnh chọn lọc **`2.390` dòng hội thoại & thơ ca** và đồng bộ **`17` dòng giới tính** đối chiếu với bản dịch tay tham khảo; chuẩn hóa lại **`357` dòng + `60` dòng giới tính** xưng hô cho các nhóm NPC trẻ em (*Mol, Chessa, Paperboys, Meli, Fig, StrayKids*).
