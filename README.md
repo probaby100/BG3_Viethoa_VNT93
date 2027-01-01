@@ -68,6 +68,20 @@
    WINEDLLOVERRIDES="version=n,b" %command%
    ```
 
+### macOS (Steam)
+
+Hỗ trợ **Việt 100** và **Việt 50** cho bản Steam cài ở vị trí mặc định trên Mac. Lần đầu cài Việt hóa cần kết nối Internet.
+
+1. Giữ ngôn ngữ game trong Steam là **English**. Nếu mới cài game, mở đến menu chính một lần. **Thoát hẳn game** trước khi cài Việt hóa.
+2. Trên GitHub, chọn **Code → Download ZIP** rồi giải nén toàn bộ. Trong Finder, mở thư mục **`macOS`** và nhấp đúp **`Chay-Viet-Hoa.command`**.
+3. Gõ **`1`** hoặc **`2`** rồi nhấn **Enter**. Cả hai bản đều dịch cốt truyện, hội thoại và mô tả sang tiếng Việt.
+   - **`1` – Việt 100** (mặc định) dịch cả tên phép, kỹ năng và trang bị, ví dụ *Cầu lửa* và *Đại kiếm*.
+   - **`2` – Việt 50** giữ nhiều tên tiếng Anh như *Fireball* và *Greatsword* để tiện tra cứu.
+4. Terminal sẽ hỏi bạn có muốn mở game ngay, sau đó hỏi có muốn đóng cửa sổ Terminal. Với mỗi câu hỏi, gõ **`Y`** (Yes) hoặc **`N`** (No) rồi nhấn **Enter**. Chỉ nhấn **Enter** là chọn **`Y`**.
+5. Nhấn **PLAY**. Khi thấy **“Nhấn phím bất kỳ để tiếp tục”** trong game là bạn đã cài thành công.
+
+Trên Mac, hãy thoát game rồi nhấp đúp **`Chay-Viet-Hoa.command`** để đổi bản hoặc **`Go-Viet-Hoa.command`** để gỡ Việt hóa.
+
 ---
 
 ## ⌨️ Phím tắt & Tùy chỉnh trong game
